@@ -1,0 +1,3095 @@
+[
+ {
+  "topic": "syllogism",
+  "question": "Statements: No birds is bags. Some bags are cups.\nConclusions:\nI. No birds is cups.\nII. No bags is cups.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 3,
+  "explanation": "Draw the statements as Venn diagrams: No birds is bags. Some bags are cups.\nConclusion I (No birds is cups.) fails in at least one possible diagram, so it does not follow.\nConclusion II (No bags is cups.) fails in at least one possible diagram, so it does not follow.\nAnswer: Neither conclusion I nor II follows."
+ },
+ {
+  "topic": "inequality",
+  "question": "Statements: C < T = P ≥ Q\nConclusions:\nI. Q < T\nII. T ≥ Q",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 1,
+  "explanation": "Read the chain C < T = P ≥ Q from Q to T and from T to Q. A mix of > and < (or ≥ and ≤) between two letters breaks the link.\nI: Q < T can fail (e.g. Q = 1, T = 1 fits every statement), so it does not follow.\nII: T ≥ Q always holds in the chain, so it follows.\nAnswer: Only conclusion II follows."
+ },
+ {
+  "topic": "coding-decoding",
+  "question": "In a certain code, MONEY is written as QSRIC. How will BOARD be written in that code?",
+  "options": [
+   "XKWNZ",
+   "FSEVH",
+   "GTFWI",
+   "DRAOB"
+  ],
+  "answer": 1,
+  "explanation": "Compare MONEY with QSRIC letter by letter: M→Q (+4), O→S (+4), N→R (+4), E→I (+4), Y→C (+4).\nRule: each letter moved 4 place(s) forward.\nApply it to BOARD: B→F, O→S, A→E, R→V, D→H, giving FSEVH."
+ },
+ {
+  "topic": "coding-decoding",
+  "question": "In a certain code, TABLE is written as ELBAT. How will CODE be written in that code?",
+  "options": [
+   "DPEF",
+   "EDOC",
+   "CODE",
+   "ODEC"
+  ],
+  "answer": 1,
+  "explanation": "TABLE → ELBAT: the same letters, written in reverse order.\nSo CODE → EDOC."
+ },
+ {
+  "topic": "number-series",
+  "question": "Find the missing number: 9, 14, 24, ?, 59, 84",
+  "options": [
+   "49",
+   "36",
+   "39",
+   "20"
+  ],
+  "answer": 2,
+  "explanation": "The differences grow by 5: 5, 10, 15, 20, 25.\nSo the missing term (position 4) is 39.\nCheck: the full series is 9, 14, 24, 39, 59, 84."
+ },
+ {
+  "topic": "direction-sense",
+  "question": "A person starts walking towards West and covers 10 km, then turns left and walks 11 km. In which direction is the person now with respect to the starting point?",
+  "options": [
+   "North",
+   "South-East",
+   "North-East",
+   "South-West"
+  ],
+  "answer": 3,
+  "explanation": "Use east as +x and north as +y. 10 km West: (-10, 0).\nTurn left to face South, 11 km: (-10, -11).\nNet: 10 km west, 11 km south.\nSo the person is to the South-West of the start."
+ },
+ {
+  "topic": "inequality",
+  "question": "Statements: M < Z = Y < W\nConclusions:\nI. M < Y\nII. Y > Z",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 0,
+  "explanation": "Read the chain M < Z = Y < W from M to Y and from Y to Z. A mix of > and < (or ≥ and ≤) between two letters breaks the link.\nI: M < Y always holds in the chain, so it follows.\nII: Y > Z can fail (e.g. Y = 1, Z = 1 fits every statement), so it does not follow.\nAnswer: Only conclusion I follows."
+ },
+ {
+  "topic": "syllogism",
+  "question": "Statements: All roads are chairs. All chairs are bags.\nConclusions:\nI. Some bags are not roads.\nII. No roads is chairs.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 3,
+  "explanation": "Draw the statements as Venn diagrams: All roads are chairs. All chairs are bags.\nConclusion I (Some bags are not roads.) fails in at least one possible diagram, so it does not follow.\nConclusion II (No roads is chairs.) fails in at least one possible diagram, so it does not follow.\nAnswer: Neither conclusion I nor II follows."
+ },
+ {
+  "topic": "ranking",
+  "question": "In a class of 60 students, Deepa ranks 23th from the top. What is the rank from the bottom?",
+  "options": [
+   "30",
+   "38",
+   "48",
+   "32"
+  ],
+  "answer": 1,
+  "explanation": "22 students are above, so 60 − 23 = 37 are below.\nRank from the bottom = 37 + 1 = 38."
+ },
+ {
+  "topic": "direction-sense",
+  "question": "A person starts walking towards West and covers 11 km, then turns right and walks 3 km, then turns left and walks 6 km. In which direction is the person now with respect to the starting point?",
+  "options": [
+   "North-West",
+   "South",
+   "North-East",
+   "East"
+  ],
+  "answer": 0,
+  "explanation": "Use east as +x and north as +y. 11 km West: (-11, 0).\nTurn right to face North, 3 km: (-11, 3).\nTurn left to face West, 6 km: (-17, 3).\nNet: 17 km west, 3 km north.\nSo the person is to the North-West of the start."
+ },
+ {
+  "topic": "inequality",
+  "question": "Statements: S ≥ E ≥ V < H\nConclusions:\nI. E ≤ H\nII. H < E",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 2,
+  "explanation": "Read the chain S ≥ E ≥ V < H from E to H and from H to E. A mix of > and < (or ≥ and ≤) between two letters breaks the link.\nI: E ≤ H can fail (e.g. E = 2, H = 1 fits every statement), so it does not follow.\nII: H < E can fail (e.g. H = 1, E = 0 fits every statement), so it does not follow.\nI and II compare the same two letters and together cover every case, so either follows.\nAnswer: Either conclusion I or II follows."
+ },
+ {
+  "topic": "syllogism",
+  "question": "Statements: All keys are boxes. No boxes is chairs.\nConclusions:\nI. Some keys are not boxes.\nII. Some boxes are not keys.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 3,
+  "explanation": "Draw the statements as Venn diagrams: All keys are boxes. No boxes is chairs.\nConclusion I (Some keys are not boxes.) fails in at least one possible diagram, so it does not follow.\nConclusion II (Some boxes are not keys.) fails in at least one possible diagram, so it does not follow.\nAnswer: Neither conclusion I nor II follows."
+ },
+ {
+  "topic": "coding-decoding",
+  "question": "In a certain code, STOCK is written as TUPDL. How will LOAN be written in that code?",
+  "options": [
+   "KNZM",
+   "NQCP",
+   "MPBO",
+   "NAOL"
+  ],
+  "answer": 2,
+  "explanation": "Compare STOCK with TUPDL letter by letter: S→T (+1), T→U (+1), O→P (+1), C→D (+1), K→L (+1).\nRule: each letter moved 1 place(s) forward.\nApply it to LOAN: L→M, O→P, A→B, N→O, giving MPBO."
+ },
+ {
+  "topic": "ranking",
+  "question": "In a class of 59 students, Amit ranks 23th from the top. What is the rank from the bottom?",
+  "options": [
+   "37",
+   "39",
+   "32",
+   "44"
+  ],
+  "answer": 0,
+  "explanation": "22 students are above, so 59 − 23 = 36 are below.\nRank from the bottom = 36 + 1 = 37."
+ },
+ {
+  "topic": "ranking",
+  "question": "Bhavna ranks 23th from the top and 8th from the bottom in a class. How many students are in the class?",
+  "options": [
+   "30",
+   "26",
+   "25",
+   "32"
+  ],
+  "answer": 0,
+  "explanation": "Counting from the top (23) and from the bottom (8) counts this student twice.\nTotal = 23 + 8 − 1 = 30."
+ },
+ {
+  "topic": "syllogism",
+  "question": "Statements: No keys is tables. All tables are clocks.\nConclusions:\nI. All keys are clocks.\nII. No keys is clocks.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 3,
+  "explanation": "Draw the statements as Venn diagrams: No keys is tables. All tables are clocks.\nConclusion I (All keys are clocks.) fails in at least one possible diagram, so it does not follow.\nConclusion II (No keys is clocks.) fails in at least one possible diagram, so it does not follow.\nAnswer: Neither conclusion I nor II follows."
+ },
+ {
+  "topic": "ranking",
+  "question": "In a class of 36 students, Jaya ranks 18th from the top. What is the rank from the bottom?",
+  "options": [
+   "17",
+   "20",
+   "19",
+   "14"
+  ],
+  "answer": 2,
+  "explanation": "17 students are above, so 36 − 18 = 18 are below.\nRank from the bottom = 18 + 1 = 19."
+ },
+ {
+  "topic": "direction-sense",
+  "question": "A person starts walking towards North and covers 5 km, then turns left and walks 2 km. In which direction is the person now with respect to the starting point?",
+  "options": [
+   "South",
+   "North-East",
+   "North",
+   "North-West"
+  ],
+  "answer": 3,
+  "explanation": "Use east as +x and north as +y. 5 km North: (0, 5).\nTurn left to face West, 2 km: (-2, 5).\nNet: 2 km west, 5 km north.\nSo the person is to the North-West of the start."
+ },
+ {
+  "topic": "ranking",
+  "question": "Yash ranks 23th from the top and 21th from the bottom in a class. How many students are in the class?",
+  "options": [
+   "42",
+   "38",
+   "32",
+   "43"
+  ],
+  "answer": 3,
+  "explanation": "Counting from the top (23) and from the bottom (21) counts this student twice.\nTotal = 23 + 21 − 1 = 43."
+ },
+ {
+  "topic": "ranking",
+  "question": "In a class of 31 students, Neha ranks 6th from the top. What is the rank from the bottom?",
+  "options": [
+   "26",
+   "32",
+   "29",
+   "13"
+  ],
+  "answer": 0,
+  "explanation": "5 students are above, so 31 − 6 = 25 are below.\nRank from the bottom = 25 + 1 = 26."
+ },
+ {
+  "topic": "direction-sense",
+  "question": "A person starts walking towards South and covers 2 km, then turns right and walks 5 km, then turns right and walks 11 km. In which direction is the person now with respect to the starting point?",
+  "options": [
+   "South-East",
+   "North-West",
+   "South",
+   "East"
+  ],
+  "answer": 1,
+  "explanation": "Use east as +x and north as +y. 2 km South: (0, -2).\nTurn right to face West, 5 km: (-5, -2).\nTurn right to face North, 11 km: (-5, 9).\nNet: 5 km west, 9 km north.\nSo the person is to the North-West of the start."
+ },
+ {
+  "topic": "direction-sense",
+  "question": "A person starts walking towards West and covers 8 km, then turns left and walks 5 km, then turns left and walks 4 km. In which direction is the person now with respect to the starting point?",
+  "options": [
+   "South",
+   "West",
+   "North-West",
+   "South-West"
+  ],
+  "answer": 3,
+  "explanation": "Use east as +x and north as +y. 8 km West: (-8, 0).\nTurn left to face South, 5 km: (-8, -5).\nTurn left to face East, 4 km: (-4, -5).\nNet: 4 km west, 5 km south.\nSo the person is to the South-West of the start."
+ },
+ {
+  "topic": "ranking",
+  "question": "In a class of 50 students, Jaya ranks 13th from the top. What is the rank from the bottom?",
+  "options": [
+   "40",
+   "35",
+   "38",
+   "41"
+  ],
+  "answer": 2,
+  "explanation": "12 students are above, so 50 − 13 = 37 are below.\nRank from the bottom = 37 + 1 = 38."
+ },
+ {
+  "topic": "syllogism",
+  "question": "Statements: All boxes are bags. All bags are flowers.\nConclusions:\nI. Some boxes are flowers.\nII. Some boxes are not flowers.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 3,
+  "explanation": "Draw the statements as Venn diagrams: All boxes are bags. All bags are flowers.\nConclusion I (Some boxes are flowers.) fails in at least one possible diagram, so it does not follow.\nConclusion II (Some boxes are not flowers.) fails in at least one possible diagram, so it does not follow.\nAnswer: Neither conclusion I nor II follows."
+ },
+ {
+  "topic": "syllogism",
+  "question": "Statements: All bags are books. All books are tables.\nConclusions:\nI. Some tables are bags.\nII. No bags is tables.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 2,
+  "explanation": "Draw the statements as Venn diagrams: All bags are books. All books are tables.\nConclusion I (Some tables are bags.) fails in at least one possible diagram, so it does not follow.\nConclusion II (No bags is tables.) fails in at least one possible diagram, so it does not follow.\nI and II are about the same pair and between them cover every case, so either I or II follows.\nAnswer: Either conclusion I or II follows."
+ },
+ {
+  "topic": "syllogism",
+  "question": "Statements: Some doors are not stones. Some stones are not shirts.\nConclusions:\nI. Some shirts are not stones.\nII. Some stones are not doors.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 3,
+  "explanation": "Draw the statements as Venn diagrams: Some doors are not stones. Some stones are not shirts.\nConclusion I (Some shirts are not stones.) fails in at least one possible diagram, so it does not follow.\nConclusion II (Some stones are not doors.) fails in at least one possible diagram, so it does not follow.\nAnswer: Neither conclusion I nor II follows."
+ },
+ {
+  "topic": "direction-sense",
+  "question": "A person starts walking towards North and covers 10 km, then turns left and walks 2 km, then turns left and walks 11 km. In which direction is the person now with respect to the starting point?",
+  "options": [
+   "South-West",
+   "East",
+   "North-East",
+   "North-West"
+  ],
+  "answer": 0,
+  "explanation": "Use east as +x and north as +y. 10 km North: (0, 10).\nTurn left to face West, 2 km: (-2, 10).\nTurn left to face South, 11 km: (-2, -1).\nNet: 2 km west, 1 km south.\nSo the person is to the South-West of the start."
+ },
+ {
+  "topic": "inequality",
+  "question": "Statements: R ≥ D = V > F\nConclusions:\nI. R ≥ V\nII. D > V",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 0,
+  "explanation": "Read the chain R ≥ D = V > F from R to V and from D to V. A mix of > and < (or ≥ and ≤) between two letters breaks the link.\nI: R ≥ V always holds in the chain, so it follows.\nII: D > V can fail (e.g. D = 1, V = 1 fits every statement), so it does not follow.\nAnswer: Only conclusion I follows."
+ },
+ {
+  "topic": "direction-sense",
+  "question": "A person starts walking towards East and covers 12 km, then turns left and walks 7 km. In which direction is the person now with respect to the starting point?",
+  "options": [
+   "South",
+   "North-East",
+   "North-West",
+   "South-East"
+  ],
+  "answer": 1,
+  "explanation": "Use east as +x and north as +y. 12 km East: (12, 0).\nTurn left to face North, 7 km: (12, 7).\nNet: 12 km east, 7 km north.\nSo the person is to the North-East of the start."
+ },
+ {
+  "topic": "ranking",
+  "question": "Lata ranks 18th from the top and 18th from the bottom in a class. How many students are in the class?",
+  "options": [
+   "28",
+   "36",
+   "40",
+   "35"
+  ],
+  "answer": 3,
+  "explanation": "Counting from the top (18) and from the bottom (18) counts this student twice.\nTotal = 18 + 18 − 1 = 35."
+ },
+ {
+  "topic": "coding-decoding",
+  "question": "In a certain code, SCORE is written as UEQTG. How will TRADE be written in that code?",
+  "options": [
+   "RPYBC",
+   "WUDGH",
+   "EDART",
+   "VTCFG"
+  ],
+  "answer": 3,
+  "explanation": "Compare SCORE with UEQTG letter by letter: S→U (+2), C→E (+2), O→Q (+2), R→T (+2), E→G (+2).\nRule: each letter moved 2 place(s) forward.\nApply it to TRADE: T→V, R→T, A→C, D→F, E→G, giving VTCFG."
+ },
+ {
+  "topic": "coding-decoding",
+  "question": "In a certain code, PLAN is written as NALP. How will PRICE be written in that code?",
+  "options": [
+   "QSJDF",
+   "PRICE",
+   "RICEP",
+   "ECIRP"
+  ],
+  "answer": 3,
+  "explanation": "PLAN → NALP: the same letters, written in reverse order.\nSo PRICE → ECIRP."
+ },
+ {
+  "topic": "direction-sense",
+  "question": "A person starts walking towards East and covers 11 km, then turns left and walks 8 km. In which direction is the person now with respect to the starting point?",
+  "options": [
+   "East",
+   "North-East",
+   "North",
+   "North-West"
+  ],
+  "answer": 1,
+  "explanation": "Use east as +x and north as +y. 11 km East: (11, 0).\nTurn left to face North, 8 km: (11, 8).\nNet: 11 km east, 8 km north.\nSo the person is to the North-East of the start."
+ },
+ {
+  "topic": "coding-decoding",
+  "question": "In a certain code, NOTE is written as PQVG. How will CODE be written in that code?",
+  "options": [
+   "AMBC",
+   "FRGH",
+   "EQFG",
+   "EDOC"
+  ],
+  "answer": 2,
+  "explanation": "Compare NOTE with PQVG letter by letter: N→P (+2), O→Q (+2), T→V (+2), E→G (+2).\nRule: each letter moved 2 place(s) forward.\nApply it to CODE: C→E, O→Q, D→F, E→G, giving EQFG."
+ },
+ {
+  "topic": "inequality",
+  "question": "Statements: G < V = A > F\nConclusions:\nI. F = A\nII. V > G",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 1,
+  "explanation": "Read the chain G < V = A > F from F to A and from V to G. A mix of > and < (or ≥ and ≤) between two letters breaks the link.\nI: F = A can fail (e.g. F = 0, A = 1 fits every statement), so it does not follow.\nII: V > G always holds in the chain, so it follows.\nAnswer: Only conclusion II follows."
+ },
+ {
+  "topic": "syllogism",
+  "question": "Statements: No cups is clocks. No clocks is stones.\nConclusions:\nI. Some cups are clocks.\nII. Some cups are not stones.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 3,
+  "explanation": "Draw the statements as Venn diagrams: No cups is clocks. No clocks is stones.\nConclusion I (Some cups are clocks.) fails in at least one possible diagram, so it does not follow.\nConclusion II (Some cups are not stones.) fails in at least one possible diagram, so it does not follow.\nAnswer: Neither conclusion I nor II follows."
+ },
+ {
+  "topic": "number-series",
+  "question": "Find the missing number: 1, 5, 13, ?, 41, 61",
+  "options": [
+   "29",
+   "25",
+   "31",
+   "21"
+  ],
+  "answer": 1,
+  "explanation": "The differences grow by 4: 4, 8, 12, 16, 20.\nSo the missing term (position 4) is 25.\nCheck: the full series is 1, 5, 13, 25, 41, 61."
+ },
+ {
+  "topic": "syllogism",
+  "question": "Statements: Some flowers are tables. All tables are doors.\nConclusions:\nI. Some doors are flowers.\nII. All flowers are tables.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 0,
+  "explanation": "Draw the statements as Venn diagrams: Some flowers are tables. All tables are doors.\nConclusion I (Some doors are flowers.) is true in every diagram the statements allow, so it follows.\nConclusion II (All flowers are tables.) fails in at least one possible diagram, so it does not follow.\nAnswer: Only conclusion I follows."
+ },
+ {
+  "topic": "syllogism",
+  "question": "Statements: Some books are not chairs. Some chairs are birds.\nConclusions:\nI. Some chairs are books.\nII. All birds are chairs.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 3,
+  "explanation": "Draw the statements as Venn diagrams: Some books are not chairs. Some chairs are birds.\nConclusion I (Some chairs are books.) fails in at least one possible diagram, so it does not follow.\nConclusion II (All birds are chairs.) fails in at least one possible diagram, so it does not follow.\nAnswer: Neither conclusion I nor II follows."
+ },
+ {
+  "topic": "inequality",
+  "question": "Statements: T > G < B ≤ K\nConclusions:\nI. B > G\nII. T ≥ G",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 4,
+  "explanation": "Read the chain T > G < B ≤ K from B to G and from T to G. A mix of > and < (or ≥ and ≤) between two letters breaks the link.\nI: B > G always holds in the chain, so it follows.\nII: T ≥ G always holds in the chain, so it follows.\nAnswer: Both conclusions I and II follow."
+ },
+ {
+  "topic": "coding-decoding",
+  "question": "In a certain code, BOARD is written as DRAOB. How will TRADE be written in that code?",
+  "options": [
+   "USBEF",
+   "EDART",
+   "TRADE",
+   "RADET"
+  ],
+  "answer": 1,
+  "explanation": "BOARD → DRAOB: the same letters, written in reverse order.\nSo TRADE → EDART."
+ },
+ {
+  "topic": "syllogism",
+  "question": "Statements: No coins is tables. Some tables are roads.\nConclusions:\nI. Some tables are roads.\nII. All tables are roads.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 0,
+  "explanation": "Draw the statements as Venn diagrams: No coins is tables. Some tables are roads.\nConclusion I (Some tables are roads.) is true in every diagram the statements allow, so it follows.\nConclusion II (All tables are roads.) fails in at least one possible diagram, so it does not follow.\nAnswer: Only conclusion I follows."
+ },
+ {
+  "topic": "syllogism",
+  "question": "Statements: All tables are doors. All doors are lamps.\nConclusions:\nI. Some tables are not doors.\nII. No tables is doors.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 3,
+  "explanation": "Draw the statements as Venn diagrams: All tables are doors. All doors are lamps.\nConclusion I (Some tables are not doors.) fails in at least one possible diagram, so it does not follow.\nConclusion II (No tables is doors.) fails in at least one possible diagram, so it does not follow.\nAnswer: Neither conclusion I nor II follows."
+ },
+ {
+  "topic": "number-series",
+  "question": "Find the missing number: 15, 22, 36, ?, 85, 120",
+  "options": [
+   "57",
+   "59",
+   "51",
+   "52"
+  ],
+  "answer": 0,
+  "explanation": "The differences grow by 7: 7, 14, 21, 28, 35.\nSo the missing term (position 4) is 57.\nCheck: the full series is 15, 22, 36, 57, 85, 120."
+ },
+ {
+  "topic": "number-series",
+  "question": "Find the missing number: 24, 29, 34, ?, 44, 49",
+  "options": [
+   "44",
+   "37",
+   "39",
+   "33"
+  ],
+  "answer": 2,
+  "explanation": "Each term is 5 more than the one before.\nSo the missing term (position 4) is 39.\nCheck: the full series is 24, 29, 34, 39, 44, 49."
+ },
+ {
+  "topic": "direction-sense",
+  "question": "A person starts walking towards North and covers 10 km, then turns right and walks 8 km. In which direction is the person now with respect to the starting point?",
+  "options": [
+   "South-East",
+   "North-East",
+   "West",
+   "North-West"
+  ],
+  "answer": 1,
+  "explanation": "Use east as +x and north as +y. 10 km North: (0, 10).\nTurn right to face East, 8 km: (8, 10).\nNet: 8 km east, 10 km north.\nSo the person is to the North-East of the start."
+ },
+ {
+  "topic": "inequality",
+  "question": "Statements: Z > N ≥ W > U\nConclusions:\nI. Z ≥ N\nII. W > U",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 4,
+  "explanation": "Read the chain Z > N ≥ W > U from Z to N and from W to U. A mix of > and < (or ≥ and ≤) between two letters breaks the link.\nI: Z ≥ N always holds in the chain, so it follows.\nII: W > U always holds in the chain, so it follows.\nAnswer: Both conclusions I and II follow."
+ },
+ {
+  "topic": "direction-sense",
+  "question": "A person starts walking towards South and covers 9 km, then turns right and walks 10 km, then turns left and walks 3 km. In which direction is the person now with respect to the starting point?",
+  "options": [
+   "South-West",
+   "North",
+   "North-West",
+   "East"
+  ],
+  "answer": 0,
+  "explanation": "Use east as +x and north as +y. 9 km South: (0, -9).\nTurn right to face West, 10 km: (-10, -9).\nTurn left to face South, 3 km: (-10, -12).\nNet: 10 km west, 12 km south.\nSo the person is to the South-West of the start."
+ },
+ {
+  "topic": "ranking",
+  "question": "Manoj ranks 7th from the top and 11th from the bottom in a class. How many students are in the class?",
+  "options": [
+   "14",
+   "17",
+   "27",
+   "7"
+  ],
+  "answer": 1,
+  "explanation": "Counting from the top (7) and from the bottom (11) counts this student twice.\nTotal = 7 + 11 − 1 = 17."
+ },
+ {
+  "topic": "number-series",
+  "question": "Find the missing number: 3, 11, 19, 27, ?, 43",
+  "options": [
+   "32",
+   "40",
+   "35",
+   "36"
+  ],
+  "answer": 2,
+  "explanation": "Each term is 8 more than the one before.\nSo the missing term (position 5) is 35.\nCheck: the full series is 3, 11, 19, 27, 35, 43."
+ },
+ {
+  "topic": "syllogism",
+  "question": "Statements: Some birds are not stones. Some stones are not flowers.\nConclusions:\nI. No flowers is birds.\nII. Some flowers are stones.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 3,
+  "explanation": "Draw the statements as Venn diagrams: Some birds are not stones. Some stones are not flowers.\nConclusion I (No flowers is birds.) fails in at least one possible diagram, so it does not follow.\nConclusion II (Some flowers are stones.) fails in at least one possible diagram, so it does not follow.\nAnswer: Neither conclusion I nor II follows."
+ },
+ {
+  "topic": "inequality",
+  "question": "Statements: V ≤ N = Z < P\nConclusions:\nI. Z < P\nII. V > P",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 0,
+  "explanation": "Read the chain V ≤ N = Z < P from Z to P and from V to P. A mix of > and < (or ≥ and ≤) between two letters breaks the link.\nI: Z < P always holds in the chain, so it follows.\nII: V > P can fail (e.g. V = 0, P = 1 fits every statement), so it does not follow.\nAnswer: Only conclusion I follows."
+ },
+ {
+  "topic": "inequality",
+  "question": "Statements: Q ≥ T > H ≥ G\nConclusions:\nI. T ≤ Q\nII. Q = G",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 0,
+  "explanation": "Read the chain Q ≥ T > H ≥ G from T to Q and from Q to G. A mix of > and < (or ≥ and ≤) between two letters breaks the link.\nI: T ≤ Q always holds in the chain, so it follows.\nII: Q = G can fail (e.g. Q = 1, G = 0 fits every statement), so it does not follow.\nAnswer: Only conclusion I follows."
+ },
+ {
+  "topic": "syllogism",
+  "question": "Statements: No books is doors. Some doors are not birds.\nConclusions:\nI. No books is doors.\nII. Some books are not birds.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 0,
+  "explanation": "Draw the statements as Venn diagrams: No books is doors. Some doors are not birds.\nConclusion I (No books is doors.) is true in every diagram the statements allow, so it follows.\nConclusion II (Some books are not birds.) fails in at least one possible diagram, so it does not follow.\nAnswer: Only conclusion I follows."
+ },
+ {
+  "topic": "number-series",
+  "question": "Find the missing number: 7, 12, 17, 22, 27, ?",
+  "options": [
+   "34",
+   "32",
+   "38",
+   "48"
+  ],
+  "answer": 1,
+  "explanation": "Each term is 5 more than the one before.\nSo the missing term (position 6) is 32.\nCheck: the full series is 7, 12, 17, 22, 27, 32."
+ },
+ {
+  "topic": "syllogism",
+  "question": "Statements: All boxes are clocks. Some clocks are not flowers.\nConclusions:\nI. Some clocks are not boxes.\nII. Some boxes are not flowers.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 3,
+  "explanation": "Draw the statements as Venn diagrams: All boxes are clocks. Some clocks are not flowers.\nConclusion I (Some clocks are not boxes.) fails in at least one possible diagram, so it does not follow.\nConclusion II (Some boxes are not flowers.) fails in at least one possible diagram, so it does not follow.\nAnswer: Neither conclusion I nor II follows."
+ },
+ {
+  "topic": "inequality",
+  "question": "Statements: N ≥ M = C < U\nConclusions:\nI. U > C\nII. N < C",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 0,
+  "explanation": "Read the chain N ≥ M = C < U from U to C and from N to C. A mix of > and < (or ≥ and ≤) between two letters breaks the link.\nI: U > C always holds in the chain, so it follows.\nII: N < C can fail (e.g. N = 0, C = 0 fits every statement), so it does not follow.\nAnswer: Only conclusion I follows."
+ },
+ {
+  "topic": "number-series",
+  "question": "Find the missing number: 15, 19, 27, ?, 55, 75",
+  "options": [
+   "34",
+   "39",
+   "45",
+   "47"
+  ],
+  "answer": 1,
+  "explanation": "The differences grow by 4: 4, 8, 12, 16, 20.\nSo the missing term (position 4) is 39.\nCheck: the full series is 15, 19, 27, 39, 55, 75."
+ },
+ {
+  "topic": "inequality",
+  "question": "Statements: Z < S < A ≤ X\nConclusions:\nI. X ≥ S\nII. A ≤ Z",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 0,
+  "explanation": "Read the chain Z < S < A ≤ X from X to S and from A to Z. A mix of > and < (or ≥ and ≤) between two letters breaks the link.\nI: X ≥ S always holds in the chain, so it follows.\nII: A ≤ Z can fail (e.g. A = 2, Z = 0 fits every statement), so it does not follow.\nAnswer: Only conclusion I follows."
+ },
+ {
+  "topic": "number-series",
+  "question": "Find the missing number: 13, 16, 19, 22, 25, ?",
+  "options": [
+   "29",
+   "25",
+   "28",
+   "26"
+  ],
+  "answer": 2,
+  "explanation": "Each term is 3 more than the one before.\nSo the missing term (position 6) is 28.\nCheck: the full series is 13, 16, 19, 22, 25, 28."
+ },
+ {
+  "topic": "syllogism",
+  "question": "Statements: Some lamps are flowers. All flowers are bags.\nConclusions:\nI. Some flowers are bags.\nII. All bags are lamps.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 0,
+  "explanation": "Draw the statements as Venn diagrams: Some lamps are flowers. All flowers are bags.\nConclusion I (Some flowers are bags.) is true in every diagram the statements allow, so it follows.\nConclusion II (All bags are lamps.) fails in at least one possible diagram, so it does not follow.\nAnswer: Only conclusion I follows."
+ },
+ {
+  "topic": "direction-sense",
+  "question": "A person starts walking towards West and covers 11 km, then turns left and walks 7 km. In which direction is the person now with respect to the starting point?",
+  "options": [
+   "East",
+   "North",
+   "South-East",
+   "South-West"
+  ],
+  "answer": 3,
+  "explanation": "Use east as +x and north as +y. 11 km West: (-11, 0).\nTurn left to face South, 7 km: (-11, -7).\nNet: 11 km west, 7 km south.\nSo the person is to the South-West of the start."
+ },
+ {
+  "topic": "ranking",
+  "question": "In a class of 44 students, Eshan ranks 22th from the top. What is the rank from the bottom?",
+  "options": [
+   "34",
+   "12",
+   "23",
+   "24"
+  ],
+  "answer": 2,
+  "explanation": "21 students are above, so 44 − 22 = 22 are below.\nRank from the bottom = 22 + 1 = 23."
+ },
+ {
+  "topic": "inequality",
+  "question": "Statements: M ≤ P > S = Q\nConclusions:\nI. P ≥ M\nII. Q = S",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 4,
+  "explanation": "Read the chain M ≤ P > S = Q from P to M and from Q to S. A mix of > and < (or ≥ and ≤) between two letters breaks the link.\nI: P ≥ M always holds in the chain, so it follows.\nII: Q = S always holds in the chain, so it follows.\nAnswer: Both conclusions I and II follow."
+ },
+ {
+  "topic": "number-series",
+  "question": "Find the missing number: 5, 9, ?, 17, 21, 25",
+  "options": [
+   "20",
+   "8",
+   "12",
+   "13"
+  ],
+  "answer": 3,
+  "explanation": "Each term is 4 more than the one before.\nSo the missing term (position 3) is 13.\nCheck: the full series is 5, 9, 13, 17, 21, 25."
+ },
+ {
+  "topic": "inequality",
+  "question": "Statements: S = W = Y < H\nConclusions:\nI. S > Y\nII. W ≥ S",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 1,
+  "explanation": "Read the chain S = W = Y < H from S to Y and from W to S. A mix of > and < (or ≥ and ≤) between two letters breaks the link.\nI: S > Y can fail (e.g. S = 0, Y = 0 fits every statement), so it does not follow.\nII: W ≥ S always holds in the chain, so it follows.\nAnswer: Only conclusion II follows."
+ },
+ {
+  "topic": "syllogism",
+  "question": "Statements: Some chairs are lamps. No lamps is rivers.\nConclusions:\nI. All lamps are rivers.\nII. Some lamps are rivers.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 3,
+  "explanation": "Draw the statements as Venn diagrams: Some chairs are lamps. No lamps is rivers.\nConclusion I (All lamps are rivers.) fails in at least one possible diagram, so it does not follow.\nConclusion II (Some lamps are rivers.) fails in at least one possible diagram, so it does not follow.\nAnswer: Neither conclusion I nor II follows."
+ },
+ {
+  "topic": "number-series",
+  "question": "Find the missing number: 7, 9, 11, 13, 15, ?",
+  "options": [
+   "18",
+   "26",
+   "19",
+   "17"
+  ],
+  "answer": 3,
+  "explanation": "Each term is 2 more than the one before.\nSo the missing term (position 6) is 17.\nCheck: the full series is 7, 9, 11, 13, 15, 17."
+ },
+ {
+  "topic": "ranking",
+  "question": "In a row of 45 people, P is 11th from the left and Q is 6th from the right. How many people are between them?",
+  "options": [
+   "34",
+   "28",
+   "35",
+   "29"
+  ],
+  "answer": 1,
+  "explanation": "P and everyone to P's left: 11. Q and everyone to Q's right: 6.\nSince 11 + 6 < 45, they don't overlap. Between them: 45 − (11 + 6) = 28."
+ },
+ {
+  "topic": "inequality",
+  "question": "Statements: G ≥ W < V = C\nConclusions:\nI. C > W\nII. W ≤ G",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 4,
+  "explanation": "Read the chain G ≥ W < V = C from C to W and from W to G. A mix of > and < (or ≥ and ≤) between two letters breaks the link.\nI: C > W always holds in the chain, so it follows.\nII: W ≤ G always holds in the chain, so it follows.\nAnswer: Both conclusions I and II follow."
+ },
+ {
+  "topic": "ranking",
+  "question": "Farah ranks 10th from the top and 8th from the bottom in a class. How many students are in the class?",
+  "options": [
+   "12",
+   "17",
+   "8",
+   "26"
+  ],
+  "answer": 1,
+  "explanation": "Counting from the top (10) and from the bottom (8) counts this student twice.\nTotal = 10 + 8 − 1 = 17."
+ },
+ {
+  "topic": "direction-sense",
+  "question": "A person starts walking towards North and covers 6 km, then turns left and walks 3 km, then turns left and walks 3 km. In which direction is the person now with respect to the starting point?",
+  "options": [
+   "North-West",
+   "South-West",
+   "South-East",
+   "North-East"
+  ],
+  "answer": 0,
+  "explanation": "Use east as +x and north as +y. 6 km North: (0, 6).\nTurn left to face West, 3 km: (-3, 6).\nTurn left to face South, 3 km: (-3, 3).\nNet: 3 km west, 3 km north.\nSo the person is to the North-West of the start."
+ },
+ {
+  "topic": "ranking",
+  "question": "In a row of 27 people, P is 10th from the left and Q is 15th from the right. How many people are between them?",
+  "options": [
+   "5",
+   "12",
+   "4",
+   "2"
+  ],
+  "answer": 3,
+  "explanation": "P and everyone to P's left: 10. Q and everyone to Q's right: 15.\nSince 10 + 15 < 27, they don't overlap. Between them: 27 − (10 + 15) = 2."
+ },
+ {
+  "topic": "direction-sense",
+  "question": "A person starts walking towards West and covers 2 km, then turns left and walks 6 km. In which direction is the person now with respect to the starting point?",
+  "options": [
+   "West",
+   "South-West",
+   "North",
+   "South"
+  ],
+  "answer": 1,
+  "explanation": "Use east as +x and north as +y. 2 km West: (-2, 0).\nTurn left to face South, 6 km: (-2, -6).\nNet: 2 km west, 6 km south.\nSo the person is to the South-West of the start."
+ },
+ {
+  "topic": "direction-sense",
+  "question": "A person starts walking towards South and covers 12 km, then turns right and walks 7 km, then turns right and walks 10 km. In which direction is the person now with respect to the starting point?",
+  "options": [
+   "South-East",
+   "North-West",
+   "East",
+   "South-West"
+  ],
+  "answer": 3,
+  "explanation": "Use east as +x and north as +y. 12 km South: (0, -12).\nTurn right to face West, 7 km: (-7, -12).\nTurn right to face North, 10 km: (-7, -2).\nNet: 7 km west, 2 km south.\nSo the person is to the South-West of the start."
+ },
+ {
+  "topic": "ranking",
+  "question": "In a class of 48 students, Bhavna ranks 22th from the top. What is the rank from the bottom?",
+  "options": [
+   "23",
+   "37",
+   "34",
+   "27"
+  ],
+  "answer": 3,
+  "explanation": "21 students are above, so 48 − 22 = 26 are below.\nRank from the bottom = 26 + 1 = 27."
+ },
+ {
+  "topic": "direction-sense",
+  "question": "A person starts walking towards West and covers 5 km, then turns left and walks 8 km, then turns left and walks 6 km. In which direction is the person now with respect to the starting point?",
+  "options": [
+   "East",
+   "North-West",
+   "South",
+   "South-East"
+  ],
+  "answer": 3,
+  "explanation": "Use east as +x and north as +y. 5 km West: (-5, 0).\nTurn left to face South, 8 km: (-5, -8).\nTurn left to face East, 6 km: (1, -8).\nNet: 1 km east, 8 km south.\nSo the person is to the South-East of the start."
+ },
+ {
+  "topic": "coding-decoding",
+  "question": "In a certain code, LOAN is written as PSER. How will PLAN be written in that code?",
+  "options": [
+   "LHWJ",
+   "UQFS",
+   "TPER",
+   "NALP"
+  ],
+  "answer": 2,
+  "explanation": "Compare LOAN with PSER letter by letter: L→P (+4), O→S (+4), A→E (+4), N→R (+4).\nRule: each letter moved 4 place(s) forward.\nApply it to PLAN: P→T, L→P, A→E, N→R, giving TPER."
+ },
+ {
+  "topic": "number-series",
+  "question": "Find the missing number: 5, 9, 17, ?, 45, 65",
+  "options": [
+   "29",
+   "30",
+   "23",
+   "33"
+  ],
+  "answer": 0,
+  "explanation": "The differences grow by 4: 4, 8, 12, 16, 20.\nSo the missing term (position 4) is 29.\nCheck: the full series is 5, 9, 17, 29, 45, 65."
+ },
+ {
+  "topic": "number-series",
+  "question": "Find the missing number: 13, 20, 34, 55, 83, ?",
+  "options": [
+   "118",
+   "128",
+   "136",
+   "116"
+  ],
+  "answer": 0,
+  "explanation": "The differences grow by 7: 7, 14, 21, 28, 35.\nSo the missing term (position 6) is 118.\nCheck: the full series is 13, 20, 34, 55, 83, 118."
+ },
+ {
+  "topic": "direction-sense",
+  "question": "A person starts walking towards North and covers 2 km, then turns left and walks 4 km, then turns right and walks 4 km. In which direction is the person now with respect to the starting point?",
+  "options": [
+   "South",
+   "East",
+   "North-West",
+   "South-West"
+  ],
+  "answer": 2,
+  "explanation": "Use east as +x and north as +y. 2 km North: (0, 2).\nTurn left to face West, 4 km: (-4, 2).\nTurn right to face North, 4 km: (-4, 6).\nNet: 4 km west, 6 km north.\nSo the person is to the North-West of the start."
+ },
+ {
+  "topic": "number-series",
+  "question": "Find the missing number: 1, 7, ?, 37, 61, 91",
+  "options": [
+   "21",
+   "10",
+   "19",
+   "9"
+  ],
+  "answer": 2,
+  "explanation": "The differences grow by 6: 6, 12, 18, 24, 30.\nSo the missing term (position 3) is 19.\nCheck: the full series is 1, 7, 19, 37, 61, 91."
+ },
+ {
+  "topic": "number-series",
+  "question": "Find the missing number: 13, 21, 29, ?, 45, 53",
+  "options": [
+   "28",
+   "37",
+   "30",
+   "43"
+  ],
+  "answer": 1,
+  "explanation": "Each term is 8 more than the one before.\nSo the missing term (position 4) is 37.\nCheck: the full series is 13, 21, 29, 37, 45, 53."
+ },
+ {
+  "topic": "number-series",
+  "question": "Find the missing number: 18, 22, ?, 42, 58, 78",
+  "options": [
+   "35",
+   "22",
+   "30",
+   "36"
+  ],
+  "answer": 2,
+  "explanation": "The differences grow by 4: 4, 8, 12, 16, 20.\nSo the missing term (position 3) is 30.\nCheck: the full series is 18, 22, 30, 42, 58, 78."
+ },
+ {
+  "topic": "number-series",
+  "question": "Find the missing number: 29, 39, 49, 59, ?, 79",
+  "options": [
+   "69",
+   "79",
+   "64",
+   "59"
+  ],
+  "answer": 0,
+  "explanation": "Each term is 10 more than the one before.\nSo the missing term (position 5) is 69.\nCheck: the full series is 29, 39, 49, 59, 69, 79."
+ },
+ {
+  "topic": "number-series",
+  "question": "Find the missing number: 2, 4, 8, 16, ?, 64",
+  "options": [
+   "32",
+   "42",
+   "30",
+   "16"
+  ],
+  "answer": 0,
+  "explanation": "Each term is double the one before.\nSo the missing term (position 5) is 32.\nCheck: the full series is 2, 4, 8, 16, 32, 64."
+ },
+ {
+  "topic": "inequality",
+  "question": "Statements: U ≤ S < M ≤ E\nConclusions:\nI. U ≤ S\nII. U ≤ M",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 4,
+  "explanation": "Read the chain U ≤ S < M ≤ E from U to S and from U to M. A mix of > and < (or ≥ and ≤) between two letters breaks the link.\nI: U ≤ S always holds in the chain, so it follows.\nII: U ≤ M always holds in the chain, so it follows.\nAnswer: Both conclusions I and II follow."
+ },
+ {
+  "topic": "direction-sense",
+  "question": "A person starts walking towards South and covers 9 km, then turns left and walks 8 km. In which direction is the person now with respect to the starting point?",
+  "options": [
+   "South-West",
+   "North",
+   "South-East",
+   "West"
+  ],
+  "answer": 2,
+  "explanation": "Use east as +x and north as +y. 9 km South: (0, -9).\nTurn left to face East, 8 km: (8, -9).\nNet: 8 km east, 9 km south.\nSo the person is to the South-East of the start."
+ },
+ {
+  "topic": "coding-decoding",
+  "question": "In a certain code, STOCK is written as KCOTS. How will FUND be written in that code?",
+  "options": [
+   "GVOE",
+   "FUND",
+   "UNDF",
+   "DNUF"
+  ],
+  "answer": 3,
+  "explanation": "STOCK → KCOTS: the same letters, written in reverse order.\nSo FUND → DNUF."
+ },
+ {
+  "topic": "number-series",
+  "question": "Find the missing number: 13, 18, 23, 28, ?, 38",
+  "options": [
+   "33",
+   "32",
+   "23",
+   "28"
+  ],
+  "answer": 0,
+  "explanation": "Each term is 5 more than the one before.\nSo the missing term (position 5) is 33.\nCheck: the full series is 13, 18, 23, 28, 33, 38."
+ },
+ {
+  "topic": "syllogism",
+  "question": "Statements: All lamps are clocks. Some clocks are trees.\nConclusions:\nI. All trees are lamps.\nII. Some clocks are not trees.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 3,
+  "explanation": "Draw the statements as Venn diagrams: All lamps are clocks. Some clocks are trees.\nConclusion I (All trees are lamps.) fails in at least one possible diagram, so it does not follow.\nConclusion II (Some clocks are not trees.) fails in at least one possible diagram, so it does not follow.\nAnswer: Neither conclusion I nor II follows."
+ },
+ {
+  "topic": "inequality",
+  "question": "Statements: A ≤ R ≤ V < P\nConclusions:\nI. V < A\nII. R ≥ A",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 1,
+  "explanation": "Read the chain A ≤ R ≤ V < P from V to A and from R to A. A mix of > and < (or ≥ and ≤) between two letters breaks the link.\nI: V < A can fail (e.g. V = 0, A = 0 fits every statement), so it does not follow.\nII: R ≥ A always holds in the chain, so it follows.\nAnswer: Only conclusion II follows."
+ },
+ {
+  "topic": "coding-decoding",
+  "question": "In a certain code, BOARD is written as DRAOB. How will SHARE be written in that code?",
+  "options": [
+   "TIBSF",
+   "ERAHS",
+   "SHARE",
+   "HARES"
+  ],
+  "answer": 1,
+  "explanation": "BOARD → DRAOB: the same letters, written in reverse order.\nSo SHARE → ERAHS."
+ },
+ {
+  "topic": "number-series",
+  "question": "Find the missing number: 20, 25, 30, 35, ?, 45",
+  "options": [
+   "38",
+   "50",
+   "20",
+   "40"
+  ],
+  "answer": 3,
+  "explanation": "Each term is 5 more than the one before.\nSo the missing term (position 5) is 40.\nCheck: the full series is 20, 25, 30, 35, 40, 45."
+ },
+ {
+  "topic": "inequality",
+  "question": "Statements: G ≤ J = E > V\nConclusions:\nI. G = J\nII. V > J",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 3,
+  "explanation": "Read the chain G ≤ J = E > V from G to J and from V to J. A mix of > and < (or ≥ and ≤) between two letters breaks the link.\nI: G = J can fail (e.g. G = 0, J = 1 fits every statement), so it does not follow.\nII: V > J can fail (e.g. V = 0, J = 1 fits every statement), so it does not follow.\nAnswer: Neither conclusion I nor II follows."
+ },
+ {
+  "topic": "inequality",
+  "question": "Statements: D < Q ≤ U > L\nConclusions:\nI. U < D\nII. U > D",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 1,
+  "explanation": "Read the chain D < Q ≤ U > L from U to D and from U to D. A mix of > and < (or ≥ and ≤) between two letters breaks the link.\nI: U < D can fail (e.g. U = 1, D = 0 fits every statement), so it does not follow.\nII: U > D always holds in the chain, so it follows.\nAnswer: Only conclusion II follows."
+ },
+ {
+  "topic": "number-series",
+  "question": "Find the missing number: 30, 32, 34, 36, 38, ?",
+  "options": [
+   "36",
+   "35",
+   "42",
+   "40"
+  ],
+  "answer": 3,
+  "explanation": "Each term is 2 more than the one before.\nSo the missing term (position 6) is 40.\nCheck: the full series is 30, 32, 34, 36, 38, 40."
+ },
+ {
+  "topic": "inequality",
+  "question": "Statements: M ≤ C < Q = E\nConclusions:\nI. Q > C\nII. C ≤ Q",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 4,
+  "explanation": "Read the chain M ≤ C < Q = E from Q to C and from C to Q. A mix of > and < (or ≥ and ≤) between two letters breaks the link.\nI: Q > C always holds in the chain, so it follows.\nII: C ≤ Q always holds in the chain, so it follows.\nAnswer: Both conclusions I and II follow."
+ },
+ {
+  "topic": "ranking",
+  "question": "In a row of 33 people, P is 5th from the left and Q is 8th from the right. How many people are between them?",
+  "options": [
+   "18",
+   "20",
+   "15",
+   "10"
+  ],
+  "answer": 1,
+  "explanation": "P and everyone to P's left: 5. Q and everyone to Q's right: 8.\nSince 5 + 8 < 33, they don't overlap. Between them: 33 − (5 + 8) = 20."
+ },
+ {
+  "topic": "ranking",
+  "question": "In a row of 31 people, P is 10th from the left and Q is 9th from the right. How many people are between them?",
+  "options": [
+   "2",
+   "17",
+   "10",
+   "12"
+  ],
+  "answer": 3,
+  "explanation": "P and everyone to P's left: 10. Q and everyone to Q's right: 9.\nSince 10 + 9 < 31, they don't overlap. Between them: 31 − (10 + 9) = 12."
+ },
+ {
+  "topic": "number-series",
+  "question": "Find the missing number: 30, 41, 52, ?, 74, 85",
+  "options": [
+   "66",
+   "57",
+   "79",
+   "63"
+  ],
+  "answer": 3,
+  "explanation": "Each term is 11 more than the one before.\nSo the missing term (position 4) is 63.\nCheck: the full series is 30, 41, 52, 63, 74, 85."
+ },
+ {
+  "topic": "direction-sense",
+  "question": "A person starts walking towards South and covers 10 km, then turns left and walks 2 km, then turns right and walks 8 km. In which direction is the person now with respect to the starting point?",
+  "options": [
+   "South-East",
+   "North-East",
+   "South",
+   "North"
+  ],
+  "answer": 0,
+  "explanation": "Use east as +x and north as +y. 10 km South: (0, -10).\nTurn left to face East, 2 km: (2, -10).\nTurn right to face South, 8 km: (2, -18).\nNet: 2 km east, 18 km south.\nSo the person is to the South-East of the start."
+ },
+ {
+  "topic": "inequality",
+  "question": "Statements: R ≥ U ≥ Z < V\nConclusions:\nI. Z = U\nII. R ≥ U",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 1,
+  "explanation": "Read the chain R ≥ U ≥ Z < V from Z to U and from R to U. A mix of > and < (or ≥ and ≤) between two letters breaks the link.\nI: Z = U can fail (e.g. Z = 0, U = 1 fits every statement), so it does not follow.\nII: R ≥ U always holds in the chain, so it follows.\nAnswer: Only conclusion II follows."
+ },
+ {
+  "topic": "direction-sense",
+  "question": "A person starts walking towards North and covers 6 km, then turns right and walks 5 km. In which direction is the person now with respect to the starting point?",
+  "options": [
+   "South-West",
+   "North-West",
+   "North",
+   "North-East"
+  ],
+  "answer": 3,
+  "explanation": "Use east as +x and north as +y. 6 km North: (0, 6).\nTurn right to face East, 5 km: (5, 6).\nNet: 5 km east, 6 km north.\nSo the person is to the North-East of the start."
+ },
+ {
+  "topic": "number-series",
+  "question": "Find the missing number: 7, 11, ?, 31, 47, 67",
+  "options": [
+   "19",
+   "18",
+   "9",
+   "15"
+  ],
+  "answer": 0,
+  "explanation": "The differences grow by 4: 4, 8, 12, 16, 20.\nSo the missing term (position 3) is 19.\nCheck: the full series is 7, 11, 19, 31, 47, 67."
+ },
+ {
+  "topic": "coding-decoding",
+  "question": "In a certain code, GOLD is written as JROG. How will NOTE be written in that code?",
+  "options": [
+   "KLQB",
+   "RSXI",
+   "ETON",
+   "QRWH"
+  ],
+  "answer": 3,
+  "explanation": "Compare GOLD with JROG letter by letter: G→J (+3), O→R (+3), L→O (+3), D→G (+3).\nRule: each letter moved 3 place(s) forward.\nApply it to NOTE: N→Q, O→R, T→W, E→H, giving QRWH."
+ },
+ {
+  "topic": "ranking",
+  "question": "In a row of 38 people, P is 12th from the left and Q is 13th from the right. How many people are between them?",
+  "options": [
+   "18",
+   "15",
+   "14",
+   "13"
+  ],
+  "answer": 3,
+  "explanation": "P and everyone to P's left: 12. Q and everyone to Q's right: 13.\nSince 12 + 13 < 38, they don't overlap. Between them: 38 − (12 + 13) = 13."
+ },
+ {
+  "topic": "number-series",
+  "question": "Find the missing number: 3, 14, 25, ?, 47, 58",
+  "options": [
+   "54",
+   "36",
+   "43",
+   "40"
+  ],
+  "answer": 1,
+  "explanation": "Each term is 11 more than the one before.\nSo the missing term (position 4) is 36.\nCheck: the full series is 3, 14, 25, 36, 47, 58."
+ },
+ {
+  "topic": "ranking",
+  "question": "Lata ranks 25th from the top and 14th from the bottom in a class. How many students are in the class?",
+  "options": [
+   "38",
+   "42",
+   "39",
+   "32"
+  ],
+  "answer": 0,
+  "explanation": "Counting from the top (25) and from the bottom (14) counts this student twice.\nTotal = 25 + 14 − 1 = 38."
+ },
+ {
+  "topic": "ranking",
+  "question": "Zoya ranks 18th from the top and 24th from the bottom in a class. How many students are in the class?",
+  "options": [
+   "44",
+   "62",
+   "49",
+   "41"
+  ],
+  "answer": 3,
+  "explanation": "Counting from the top (18) and from the bottom (24) counts this student twice.\nTotal = 18 + 24 − 1 = 41."
+ },
+ {
+  "topic": "direction-sense",
+  "question": "A person starts walking towards West and covers 2 km, then turns right and walks 7 km. In which direction is the person now with respect to the starting point?",
+  "options": [
+   "West",
+   "North",
+   "North-West",
+   "East"
+  ],
+  "answer": 2,
+  "explanation": "Use east as +x and north as +y. 2 km West: (-2, 0).\nTurn right to face North, 7 km: (-2, 7).\nNet: 2 km west, 7 km north.\nSo the person is to the North-West of the start."
+ },
+ {
+  "topic": "coding-decoding",
+  "question": "In a certain code, CLERK is written as ENGTM. How will TRADE be written in that code?",
+  "options": [
+   "RPYBC",
+   "VTCFG",
+   "WUDGH",
+   "EDART"
+  ],
+  "answer": 1,
+  "explanation": "Compare CLERK with ENGTM letter by letter: C→E (+2), L→N (+2), E→G (+2), R→T (+2), K→M (+2).\nRule: each letter moved 2 place(s) forward.\nApply it to TRADE: T→V, R→T, A→C, D→F, E→G, giving VTCFG."
+ },
+ {
+  "topic": "syllogism",
+  "question": "Statements: All stones are coins. Some coins are bags.\nConclusions:\nI. All stones are bags.\nII. No coins is stones.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 3,
+  "explanation": "Draw the statements as Venn diagrams: All stones are coins. Some coins are bags.\nConclusion I (All stones are bags.) fails in at least one possible diagram, so it does not follow.\nConclusion II (No coins is stones.) fails in at least one possible diagram, so it does not follow.\nAnswer: Neither conclusion I nor II follows."
+ },
+ {
+  "topic": "syllogism",
+  "question": "Statements: All rivers are coins. All coins are cups.\nConclusions:\nI. No rivers is cups.\nII. Some coins are rivers.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 3,
+  "explanation": "Draw the statements as Venn diagrams: All rivers are coins. All coins are cups.\nConclusion I (No rivers is cups.) fails in at least one possible diagram, so it does not follow.\nConclusion II (Some coins are rivers.) fails in at least one possible diagram, so it does not follow.\nAnswer: Neither conclusion I nor II follows."
+ },
+ {
+  "topic": "ranking",
+  "question": "Lata ranks 9th from the top and 9th from the bottom in a class. How many students are in the class?",
+  "options": [
+   "14",
+   "8",
+   "17",
+   "18"
+  ],
+  "answer": 2,
+  "explanation": "Counting from the top (9) and from the bottom (9) counts this student twice.\nTotal = 9 + 9 − 1 = 17."
+ },
+ {
+  "topic": "inequality",
+  "question": "Statements: C ≤ B = H ≥ K\nConclusions:\nI. C ≤ H\nII. B ≥ C",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 4,
+  "explanation": "Read the chain C ≤ B = H ≥ K from C to H and from B to C. A mix of > and < (or ≥ and ≤) between two letters breaks the link.\nI: C ≤ H always holds in the chain, so it follows.\nII: B ≥ C always holds in the chain, so it follows.\nAnswer: Both conclusions I and II follow."
+ },
+ {
+  "topic": "inequality",
+  "question": "Statements: N < P < K > A\nConclusions:\nI. A > N\nII. P < K",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 1,
+  "explanation": "Read the chain N < P < K > A from A to N and from P to K. A mix of > and < (or ≥ and ≤) between two letters breaks the link.\nI: A > N can fail (e.g. A = 0, N = 0 fits every statement), so it does not follow.\nII: P < K always holds in the chain, so it follows.\nAnswer: Only conclusion II follows."
+ },
+ {
+  "topic": "ranking",
+  "question": "In a class of 52 students, Manoj ranks 6th from the top. What is the rank from the bottom?",
+  "options": [
+   "46",
+   "54",
+   "49",
+   "47"
+  ],
+  "answer": 3,
+  "explanation": "5 students are above, so 52 − 6 = 46 are below.\nRank from the bottom = 46 + 1 = 47."
+ },
+ {
+  "topic": "number-series",
+  "question": "Find the missing number: 2, 12, ?, 32, 42, 52",
+  "options": [
+   "19",
+   "17",
+   "23",
+   "22"
+  ],
+  "answer": 3,
+  "explanation": "Each term is 10 more than the one before.\nSo the missing term (position 3) is 22.\nCheck: the full series is 2, 12, 22, 32, 42, 52."
+ },
+ {
+  "topic": "inequality",
+  "question": "Statements: Y = C = Q ≤ U\nConclusions:\nI. C ≤ U\nII. Y ≥ U",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 0,
+  "explanation": "Read the chain Y = C = Q ≤ U from C to U and from Y to U. A mix of > and < (or ≥ and ≤) between two letters breaks the link.\nI: C ≤ U always holds in the chain, so it follows.\nII: Y ≥ U can fail (e.g. Y = 0, U = 1 fits every statement), so it does not follow.\nAnswer: Only conclusion I follows."
+ },
+ {
+  "topic": "ranking",
+  "question": "In a row of 33 people, P is 9th from the left and Q is 14th from the right. How many people are between them?",
+  "options": [
+   "13",
+   "11",
+   "10",
+   "12"
+  ],
+  "answer": 2,
+  "explanation": "P and everyone to P's left: 9. Q and everyone to Q's right: 14.\nSince 9 + 14 < 33, they don't overlap. Between them: 33 − (9 + 14) = 10."
+ },
+ {
+  "topic": "inequality",
+  "question": "Statements: E > R > H = B\nConclusions:\nI. R ≤ E\nII. E ≥ H",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 4,
+  "explanation": "Read the chain E > R > H = B from R to E and from E to H. A mix of > and < (or ≥ and ≤) between two letters breaks the link.\nI: R ≤ E always holds in the chain, so it follows.\nII: E ≥ H always holds in the chain, so it follows.\nAnswer: Both conclusions I and II follow."
+ },
+ {
+  "topic": "syllogism",
+  "question": "Statements: No hills is keys. No keys is doors.\nConclusions:\nI. Some hills are keys.\nII. No doors is hills.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 3,
+  "explanation": "Draw the statements as Venn diagrams: No hills is keys. No keys is doors.\nConclusion I (Some hills are keys.) fails in at least one possible diagram, so it does not follow.\nConclusion II (No doors is hills.) fails in at least one possible diagram, so it does not follow.\nAnswer: Neither conclusion I nor II follows."
+ },
+ {
+  "topic": "ranking",
+  "question": "Lata ranks 16th from the top and 19th from the bottom in a class. How many students are in the class?",
+  "options": [
+   "34",
+   "29",
+   "37",
+   "33"
+  ],
+  "answer": 0,
+  "explanation": "Counting from the top (16) and from the bottom (19) counts this student twice.\nTotal = 16 + 19 − 1 = 34."
+ },
+ {
+  "topic": "syllogism",
+  "question": "Statements: All flowers are clocks. No clocks is stones.\nConclusions:\nI. Some clocks are stones.\nII. Some stones are clocks.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 3,
+  "explanation": "Draw the statements as Venn diagrams: All flowers are clocks. No clocks is stones.\nConclusion I (Some clocks are stones.) fails in at least one possible diagram, so it does not follow.\nConclusion II (Some stones are clocks.) fails in at least one possible diagram, so it does not follow.\nAnswer: Neither conclusion I nor II follows."
+ },
+ {
+  "topic": "syllogism",
+  "question": "Statements: Some bags are not lamps. Some lamps are boxes.\nConclusions:\nI. Some boxes are not lamps.\nII. Some boxes are not bags.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 3,
+  "explanation": "Draw the statements as Venn diagrams: Some bags are not lamps. Some lamps are boxes.\nConclusion I (Some boxes are not lamps.) fails in at least one possible diagram, so it does not follow.\nConclusion II (Some boxes are not bags.) fails in at least one possible diagram, so it does not follow.\nAnswer: Neither conclusion I nor II follows."
+ },
+ {
+  "topic": "coding-decoding",
+  "question": "In a certain code, STOCK is written as KCOTS. How will LOAN be written in that code?",
+  "options": [
+   "MPBO",
+   "NAOL",
+   "LOAN",
+   "OANL"
+  ],
+  "answer": 1,
+  "explanation": "STOCK → KCOTS: the same letters, written in reverse order.\nSo LOAN → NAOL."
+ },
+ {
+  "topic": "inequality",
+  "question": "Statements: P ≥ C < M ≤ R\nConclusions:\nI. P ≥ C\nII. P = R",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 0,
+  "explanation": "Read the chain P ≥ C < M ≤ R from P to C and from P to R. A mix of > and < (or ≥ and ≤) between two letters breaks the link.\nI: P ≥ C always holds in the chain, so it follows.\nII: P = R can fail (e.g. P = 0, R = 1 fits every statement), so it does not follow.\nAnswer: Only conclusion I follows."
+ },
+ {
+  "topic": "ranking",
+  "question": "In a class of 36 students, Neha ranks 20th from the top. What is the rank from the bottom?",
+  "options": [
+   "17",
+   "8",
+   "15",
+   "21"
+  ],
+  "answer": 0,
+  "explanation": "19 students are above, so 36 − 20 = 16 are below.\nRank from the bottom = 16 + 1 = 17."
+ },
+ {
+  "topic": "number-series",
+  "question": "Find the missing number: 9, 20, 31, ?, 53, 64",
+  "options": [
+   "42",
+   "32",
+   "40",
+   "38"
+  ],
+  "answer": 0,
+  "explanation": "Each term is 11 more than the one before.\nSo the missing term (position 4) is 42.\nCheck: the full series is 9, 20, 31, 42, 53, 64."
+ },
+ {
+  "topic": "ranking",
+  "question": "In a row of 33 people, P is 7th from the left and Q is 13th from the right. How many people are between them?",
+  "options": [
+   "6",
+   "10",
+   "13",
+   "15"
+  ],
+  "answer": 2,
+  "explanation": "P and everyone to P's left: 7. Q and everyone to Q's right: 13.\nSince 7 + 13 < 33, they don't overlap. Between them: 33 − (7 + 13) = 13."
+ },
+ {
+  "topic": "inequality",
+  "question": "Statements: S = R ≤ Q = J\nConclusions:\nI. R ≤ Q\nII. Q < J",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 0,
+  "explanation": "Read the chain S = R ≤ Q = J from R to Q and from Q to J. A mix of > and < (or ≥ and ≤) between two letters breaks the link.\nI: R ≤ Q always holds in the chain, so it follows.\nII: Q < J can fail (e.g. Q = 0, J = 0 fits every statement), so it does not follow.\nAnswer: Only conclusion I follows."
+ },
+ {
+  "topic": "direction-sense",
+  "question": "A person starts walking towards East and covers 5 km, then turns left and walks 11 km, then turns left and walks 11 km. In which direction is the person now with respect to the starting point?",
+  "options": [
+   "South-East",
+   "North-West",
+   "North",
+   "South-West"
+  ],
+  "answer": 1,
+  "explanation": "Use east as +x and north as +y. 5 km East: (5, 0).\nTurn left to face North, 11 km: (5, 11).\nTurn left to face West, 11 km: (-6, 11).\nNet: 6 km west, 11 km north.\nSo the person is to the North-West of the start."
+ },
+ {
+  "topic": "syllogism",
+  "question": "Statements: Some keys are not flowers. Some flowers are boxes.\nConclusions:\nI. Some flowers are keys.\nII. All keys are flowers.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 3,
+  "explanation": "Draw the statements as Venn diagrams: Some keys are not flowers. Some flowers are boxes.\nConclusion I (Some flowers are keys.) fails in at least one possible diagram, so it does not follow.\nConclusion II (All keys are flowers.) fails in at least one possible diagram, so it does not follow.\nAnswer: Neither conclusion I nor II follows."
+ },
+ {
+  "topic": "inequality",
+  "question": "Statements: K < A > C ≥ B\nConclusions:\nI. C > A\nII. A ≥ K",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 1,
+  "explanation": "Read the chain K < A > C ≥ B from C to A and from A to K. A mix of > and < (or ≥ and ≤) between two letters breaks the link.\nI: C > A can fail (e.g. C = 0, A = 1 fits every statement), so it does not follow.\nII: A ≥ K always holds in the chain, so it follows.\nAnswer: Only conclusion II follows."
+ },
+ {
+  "topic": "syllogism",
+  "question": "Statements: Some hills are pens. Some pens are not trees.\nConclusions:\nI. All trees are hills.\nII. Some trees are not pens.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 3,
+  "explanation": "Draw the statements as Venn diagrams: Some hills are pens. Some pens are not trees.\nConclusion I (All trees are hills.) fails in at least one possible diagram, so it does not follow.\nConclusion II (Some trees are not pens.) fails in at least one possible diagram, so it does not follow.\nAnswer: Neither conclusion I nor II follows."
+ },
+ {
+  "topic": "inequality",
+  "question": "Statements: S ≥ T = V ≤ U\nConclusions:\nI. S ≥ V\nII. V < T",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 0,
+  "explanation": "Read the chain S ≥ T = V ≤ U from S to V and from V to T. A mix of > and < (or ≥ and ≤) between two letters breaks the link.\nI: S ≥ V always holds in the chain, so it follows.\nII: V < T can fail (e.g. V = 0, T = 0 fits every statement), so it does not follow.\nAnswer: Only conclusion I follows."
+ },
+ {
+  "topic": "ranking",
+  "question": "In a row of 45 people, P is 10th from the left and Q is 11th from the right. How many people are between them?",
+  "options": [
+   "24",
+   "27",
+   "21",
+   "36"
+  ],
+  "answer": 0,
+  "explanation": "P and everyone to P's left: 10. Q and everyone to Q's right: 11.\nSince 10 + 11 < 45, they don't overlap. Between them: 45 − (10 + 11) = 24."
+ },
+ {
+  "topic": "direction-sense",
+  "question": "A person starts walking towards East and covers 4 km, then turns left and walks 5 km, then turns right and walks 2 km. In which direction is the person now with respect to the starting point?",
+  "options": [
+   "South",
+   "North-East",
+   "South-West",
+   "East"
+  ],
+  "answer": 1,
+  "explanation": "Use east as +x and north as +y. 4 km East: (4, 0).\nTurn left to face North, 5 km: (4, 5).\nTurn right to face East, 2 km: (6, 5).\nNet: 6 km east, 5 km north.\nSo the person is to the North-East of the start."
+ },
+ {
+  "topic": "direction-sense",
+  "question": "A person starts walking towards South and covers 7 km, then turns left and walks 8 km, then turns left and walks 10 km. In which direction is the person now with respect to the starting point?",
+  "options": [
+   "South-West",
+   "West",
+   "North-East",
+   "South"
+  ],
+  "answer": 2,
+  "explanation": "Use east as +x and north as +y. 7 km South: (0, -7).\nTurn left to face East, 8 km: (8, -7).\nTurn left to face North, 10 km: (8, 3).\nNet: 8 km east, 3 km north.\nSo the person is to the North-East of the start."
+ },
+ {
+  "topic": "ranking",
+  "question": "Rahul ranks 8th from the top and 21th from the bottom in a class. How many students are in the class?",
+  "options": [
+   "25",
+   "28",
+   "42",
+   "26"
+  ],
+  "answer": 1,
+  "explanation": "Counting from the top (8) and from the bottom (21) counts this student twice.\nTotal = 8 + 21 − 1 = 28."
+ },
+ {
+  "topic": "direction-sense",
+  "question": "A person starts walking towards West and covers 8 km, then turns right and walks 8 km, then turns right and walks 4 km. In which direction is the person now with respect to the starting point?",
+  "options": [
+   "West",
+   "North-West",
+   "East",
+   "North"
+  ],
+  "answer": 1,
+  "explanation": "Use east as +x and north as +y. 8 km West: (-8, 0).\nTurn right to face North, 8 km: (-8, 8).\nTurn right to face East, 4 km: (-4, 8).\nNet: 4 km west, 8 km north.\nSo the person is to the North-West of the start."
+ },
+ {
+  "topic": "syllogism",
+  "question": "Statements: Some stones are not flowers. All flowers are rivers.\nConclusions:\nI. Some flowers are not stones.\nII. Some stones are rivers.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 3,
+  "explanation": "Draw the statements as Venn diagrams: Some stones are not flowers. All flowers are rivers.\nConclusion I (Some flowers are not stones.) fails in at least one possible diagram, so it does not follow.\nConclusion II (Some stones are rivers.) fails in at least one possible diagram, so it does not follow.\nAnswer: Neither conclusion I nor II follows."
+ },
+ {
+  "topic": "inequality",
+  "question": "Statements: R < A ≤ Q < F\nConclusions:\nI. R = A\nII. F > R",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 1,
+  "explanation": "Read the chain R < A ≤ Q < F from R to A and from F to R. A mix of > and < (or ≥ and ≤) between two letters breaks the link.\nI: R = A can fail (e.g. R = 0, A = 1 fits every statement), so it does not follow.\nII: F > R always holds in the chain, so it follows.\nAnswer: Only conclusion II follows."
+ },
+ {
+  "topic": "direction-sense",
+  "question": "A person starts walking towards North and covers 5 km, then turns left and walks 5 km. In which direction is the person now with respect to the starting point?",
+  "options": [
+   "North-East",
+   "North",
+   "East",
+   "North-West"
+  ],
+  "answer": 3,
+  "explanation": "Use east as +x and north as +y. 5 km North: (0, 5).\nTurn left to face West, 5 km: (-5, 5).\nNet: 5 km west, 5 km north.\nSo the person is to the North-West of the start."
+ },
+ {
+  "topic": "syllogism",
+  "question": "Statements: All rivers are stones. No stones is birds.\nConclusions:\nI. Some rivers are not stones.\nII. No rivers is stones.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 3,
+  "explanation": "Draw the statements as Venn diagrams: All rivers are stones. No stones is birds.\nConclusion I (Some rivers are not stones.) fails in at least one possible diagram, so it does not follow.\nConclusion II (No rivers is stones.) fails in at least one possible diagram, so it does not follow.\nAnswer: Neither conclusion I nor II follows."
+ },
+ {
+  "topic": "coding-decoding",
+  "question": "In a certain code, PRICE is written as QSJDF. How will BOARD be written in that code?",
+  "options": [
+   "ANZQC",
+   "DQCTF",
+   "DRAOB",
+   "CPBSE"
+  ],
+  "answer": 3,
+  "explanation": "Compare PRICE with QSJDF letter by letter: P→Q (+1), R→S (+1), I→J (+1), C→D (+1), E→F (+1).\nRule: each letter moved 1 place(s) forward.\nApply it to BOARD: B→C, O→P, A→B, R→S, D→E, giving CPBSE."
+ },
+ {
+  "topic": "syllogism",
+  "question": "Statements: Some birds are rivers. All rivers are shirts.\nConclusions:\nI. All rivers are shirts.\nII. All birds are rivers.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 0,
+  "explanation": "Draw the statements as Venn diagrams: Some birds are rivers. All rivers are shirts.\nConclusion I (All rivers are shirts.) is true in every diagram the statements allow, so it follows.\nConclusion II (All birds are rivers.) fails in at least one possible diagram, so it does not follow.\nAnswer: Only conclusion I follows."
+ },
+ {
+  "topic": "direction-sense",
+  "question": "A person starts walking towards North and covers 3 km, then turns left and walks 10 km, then turns right and walks 10 km. In which direction is the person now with respect to the starting point?",
+  "options": [
+   "North-West",
+   "South-East",
+   "North",
+   "South"
+  ],
+  "answer": 0,
+  "explanation": "Use east as +x and north as +y. 3 km North: (0, 3).\nTurn left to face West, 10 km: (-10, 3).\nTurn right to face North, 10 km: (-10, 13).\nNet: 10 km west, 13 km north.\nSo the person is to the North-West of the start."
+ },
+ {
+  "topic": "inequality",
+  "question": "Statements: U ≤ G > F ≥ Z\nConclusions:\nI. G ≥ Z\nII. Z < F",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 0,
+  "explanation": "Read the chain U ≤ G > F ≥ Z from G to Z and from Z to F. A mix of > and < (or ≥ and ≤) between two letters breaks the link.\nI: G ≥ Z always holds in the chain, so it follows.\nII: Z < F can fail (e.g. Z = 0, F = 0 fits every statement), so it does not follow.\nAnswer: Only conclusion I follows."
+ },
+ {
+  "topic": "coding-decoding",
+  "question": "In a certain code, LOAN is written as NAOL. How will BOARD be written in that code?",
+  "options": [
+   "CPBSE",
+   "BOARD",
+   "OARDB",
+   "DRAOB"
+  ],
+  "answer": 3,
+  "explanation": "LOAN → NAOL: the same letters, written in reverse order.\nSo BOARD → DRAOB."
+ },
+ {
+  "topic": "inequality",
+  "question": "Statements: U ≤ M < D > F\nConclusions:\nI. U > F\nII. F ≤ M",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 3,
+  "explanation": "Read the chain U ≤ M < D > F from U to F and from F to M. A mix of > and < (or ≥ and ≤) between two letters breaks the link.\nI: U > F can fail (e.g. U = 0, F = 0 fits every statement), so it does not follow.\nII: F ≤ M can fail (e.g. F = 1, M = 0 fits every statement), so it does not follow.\nAnswer: Neither conclusion I nor II follows."
+ },
+ {
+  "topic": "number-series",
+  "question": "Find the missing number: 8, 12, 16, 20, ?, 28",
+  "options": [
+   "25",
+   "24",
+   "27",
+   "14"
+  ],
+  "answer": 1,
+  "explanation": "Each term is 4 more than the one before.\nSo the missing term (position 5) is 24.\nCheck: the full series is 8, 12, 16, 20, 24, 28."
+ },
+ {
+  "topic": "syllogism",
+  "question": "Statements: All shirts are coins. All coins are roads.\nConclusions:\nI. All coins are roads.\nII. No coins is roads.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 0,
+  "explanation": "Draw the statements as Venn diagrams: All shirts are coins. All coins are roads.\nConclusion I (All coins are roads.) is true in every diagram the statements allow, so it follows.\nConclusion II (No coins is roads.) fails in at least one possible diagram, so it does not follow.\nAnswer: Only conclusion I follows."
+ },
+ {
+  "topic": "syllogism",
+  "question": "Statements: All keys are shirts. Some shirts are not cups.\nConclusions:\nI. All cups are keys.\nII. Some cups are not keys.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 2,
+  "explanation": "Draw the statements as Venn diagrams: All keys are shirts. Some shirts are not cups.\nConclusion I (All cups are keys.) fails in at least one possible diagram, so it does not follow.\nConclusion II (Some cups are not keys.) fails in at least one possible diagram, so it does not follow.\nI and II are about the same pair and between them cover every case, so either I or II follows.\nAnswer: Either conclusion I or II follows."
+ },
+ {
+  "topic": "ranking",
+  "question": "In a class of 51 students, Sneha ranks 23th from the top. What is the rank from the bottom?",
+  "options": [
+   "39",
+   "32",
+   "29",
+   "30"
+  ],
+  "answer": 2,
+  "explanation": "22 students are above, so 51 − 23 = 28 are below.\nRank from the bottom = 28 + 1 = 29."
+ },
+ {
+  "topic": "direction-sense",
+  "question": "A person starts walking towards East and covers 8 km, then turns left and walks 7 km, then turns right and walks 3 km. In which direction is the person now with respect to the starting point?",
+  "options": [
+   "East",
+   "South-East",
+   "North-East",
+   "North-West"
+  ],
+  "answer": 2,
+  "explanation": "Use east as +x and north as +y. 8 km East: (8, 0).\nTurn left to face North, 7 km: (8, 7).\nTurn right to face East, 3 km: (11, 7).\nNet: 11 km east, 7 km north.\nSo the person is to the North-East of the start."
+ },
+ {
+  "topic": "syllogism",
+  "question": "Statements: All stones are coins. All coins are tables.\nConclusions:\nI. Some tables are coins.\nII. All stones are coins.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 1,
+  "explanation": "Draw the statements as Venn diagrams: All stones are coins. All coins are tables.\nConclusion I (Some tables are coins.) fails in at least one possible diagram, so it does not follow.\nConclusion II (All stones are coins.) is true in every diagram the statements allow, so it follows.\nAnswer: Only conclusion II follows."
+ },
+ {
+  "topic": "syllogism",
+  "question": "Statements: No bags is birds. Some birds are hills.\nConclusions:\nI. Some hills are not birds.\nII. Some hills are bags.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 3,
+  "explanation": "Draw the statements as Venn diagrams: No bags is birds. Some birds are hills.\nConclusion I (Some hills are not birds.) fails in at least one possible diagram, so it does not follow.\nConclusion II (Some hills are bags.) fails in at least one possible diagram, so it does not follow.\nAnswer: Neither conclusion I nor II follows."
+ },
+ {
+  "topic": "direction-sense",
+  "question": "A person starts walking towards West and covers 3 km, then turns left and walks 2 km, then turns right and walks 12 km. In which direction is the person now with respect to the starting point?",
+  "options": [
+   "South",
+   "North-East",
+   "North-West",
+   "South-West"
+  ],
+  "answer": 3,
+  "explanation": "Use east as +x and north as +y. 3 km West: (-3, 0).\nTurn left to face South, 2 km: (-3, -2).\nTurn right to face West, 12 km: (-15, -2).\nNet: 15 km west, 2 km south.\nSo the person is to the South-West of the start."
+ },
+ {
+  "topic": "alphabet",
+  "question": "Which letter is 3th to the right of B in the English alphabet?",
+  "options": [
+   "R",
+   "Z",
+   "E",
+   "V"
+  ],
+  "answer": 2,
+  "explanation": "B is letter 2.\n3 places to the right: 2 + 3 = 5.\nLetter 5 is E."
+ },
+ {
+  "topic": "syllogism",
+  "question": "Statements: All pens are flowers. Some flowers are shirts.\nConclusions:\nI. No flowers is shirts.\nII. Some flowers are not shirts.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 3,
+  "explanation": "Draw the statements as Venn diagrams: All pens are flowers. Some flowers are shirts.\nConclusion I (No flowers is shirts.) fails in at least one possible diagram, so it does not follow.\nConclusion II (Some flowers are not shirts.) fails in at least one possible diagram, so it does not follow.\nAnswer: Neither conclusion I nor II follows."
+ },
+ {
+  "topic": "ranking",
+  "question": "In a class of 40 students, Lata ranks 16th from the top. What is the rank from the bottom?",
+  "options": [
+   "26",
+   "27",
+   "25",
+   "31"
+  ],
+  "answer": 2,
+  "explanation": "15 students are above, so 40 − 16 = 24 are below.\nRank from the bottom = 24 + 1 = 25."
+ },
+ {
+  "topic": "ranking",
+  "question": "In a class of 37 students, Manoj ranks 5th from the top. What is the rank from the bottom?",
+  "options": [
+   "34",
+   "33",
+   "28",
+   "38"
+  ],
+  "answer": 1,
+  "explanation": "4 students are above, so 37 − 5 = 32 are below.\nRank from the bottom = 32 + 1 = 33."
+ },
+ {
+  "topic": "inequality",
+  "question": "Statements: W ≥ S = Z = M\nConclusions:\nI. M > Z\nII. M ≤ W",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 1,
+  "explanation": "Read the chain W ≥ S = Z = M from M to Z and from M to W. A mix of > and < (or ≥ and ≤) between two letters breaks the link.\nI: M > Z can fail (e.g. M = 0, Z = 0 fits every statement), so it does not follow.\nII: M ≤ W always holds in the chain, so it follows.\nAnswer: Only conclusion II follows."
+ },
+ {
+  "topic": "number-series",
+  "question": "Find the missing number: 17, 23, 29, ?, 41, 47",
+  "options": [
+   "36",
+   "35",
+   "40",
+   "32"
+  ],
+  "answer": 1,
+  "explanation": "Each term is 6 more than the one before.\nSo the missing term (position 4) is 35.\nCheck: the full series is 17, 23, 29, 35, 41, 47."
+ },
+ {
+  "topic": "ranking",
+  "question": "In a row of 36 people, P is 11th from the left and Q is 10th from the right. How many people are between them?",
+  "options": [
+   "13",
+   "11",
+   "10",
+   "15"
+  ],
+  "answer": 3,
+  "explanation": "P and everyone to P's left: 11. Q and everyone to Q's right: 10.\nSince 11 + 10 < 36, they don't overlap. Between them: 36 − (11 + 10) = 15."
+ },
+ {
+  "topic": "ranking",
+  "question": "Imran ranks 25th from the top and 7th from the bottom in a class. How many students are in the class?",
+  "options": [
+   "39",
+   "34",
+   "41",
+   "31"
+  ],
+  "answer": 3,
+  "explanation": "Counting from the top (25) and from the bottom (7) counts this student twice.\nTotal = 25 + 7 − 1 = 31."
+ },
+ {
+  "topic": "coding-decoding",
+  "question": "In a certain code, BOARD is written as DQCTF. How will CASH be written in that code?",
+  "options": [
+   "ECUJ",
+   "AYQF",
+   "FDVK",
+   "HSAC"
+  ],
+  "answer": 0,
+  "explanation": "Compare BOARD with DQCTF letter by letter: B→D (+2), O→Q (+2), A→C (+2), R→T (+2), D→F (+2).\nRule: each letter moved 2 place(s) forward.\nApply it to CASH: C→E, A→C, S→U, H→J, giving ECUJ."
+ },
+ {
+  "topic": "inequality",
+  "question": "Statements: W ≤ Q < A < K\nConclusions:\nI. Q < A\nII. W < K",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 4,
+  "explanation": "Read the chain W ≤ Q < A < K from Q to A and from W to K. A mix of > and < (or ≥ and ≤) between two letters breaks the link.\nI: Q < A always holds in the chain, so it follows.\nII: W < K always holds in the chain, so it follows.\nAnswer: Both conclusions I and II follow."
+ },
+ {
+  "topic": "ranking",
+  "question": "Varun ranks 17th from the top and 23th from the bottom in a class. How many students are in the class?",
+  "options": [
+   "39",
+   "38",
+   "44",
+   "40"
+  ],
+  "answer": 0,
+  "explanation": "Counting from the top (17) and from the bottom (23) counts this student twice.\nTotal = 17 + 23 − 1 = 39."
+ },
+ {
+  "topic": "syllogism",
+  "question": "Statements: No rivers is trees. All trees are clocks.\nConclusions:\nI. Some clocks are not trees.\nII. Some clocks are not rivers.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 3,
+  "explanation": "Draw the statements as Venn diagrams: No rivers is trees. All trees are clocks.\nConclusion I (Some clocks are not trees.) fails in at least one possible diagram, so it does not follow.\nConclusion II (Some clocks are not rivers.) fails in at least one possible diagram, so it does not follow.\nAnswer: Neither conclusion I nor II follows."
+ },
+ {
+  "topic": "direction-sense",
+  "question": "A person starts walking towards South and covers 8 km, then turns left and walks 2 km, then turns left and walks 5 km. In which direction is the person now with respect to the starting point?",
+  "options": [
+   "South-East",
+   "South",
+   "West",
+   "South-West"
+  ],
+  "answer": 0,
+  "explanation": "Use east as +x and north as +y. 8 km South: (0, -8).\nTurn left to face East, 2 km: (2, -8).\nTurn left to face North, 5 km: (2, -3).\nNet: 2 km east, 3 km south.\nSo the person is to the South-East of the start."
+ },
+ {
+  "topic": "syllogism",
+  "question": "Statements: Some chairs are boxes. Some boxes are tables.\nConclusions:\nI. No tables is chairs.\nII. Some tables are not boxes.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 3,
+  "explanation": "Draw the statements as Venn diagrams: Some chairs are boxes. Some boxes are tables.\nConclusion I (No tables is chairs.) fails in at least one possible diagram, so it does not follow.\nConclusion II (Some tables are not boxes.) fails in at least one possible diagram, so it does not follow.\nAnswer: Neither conclusion I nor II follows."
+ },
+ {
+  "topic": "coding-decoding",
+  "question": "In a certain code, MONEY is written as PRQHB. How will BOARD be written in that code?",
+  "options": [
+   "YLXOA",
+   "FSEVH",
+   "ERDUG",
+   "DRAOB"
+  ],
+  "answer": 2,
+  "explanation": "Compare MONEY with PRQHB letter by letter: M→P (+3), O→R (+3), N→Q (+3), E→H (+3), Y→B (+3).\nRule: each letter moved 3 place(s) forward.\nApply it to BOARD: B→E, O→R, A→D, R→U, D→G, giving ERDUG."
+ },
+ {
+  "topic": "inequality",
+  "question": "Statements: M < J = S < Q\nConclusions:\nI. J > M\nII. J = M",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 0,
+  "explanation": "Read the chain M < J = S < Q from J to M and from J to M. A mix of > and < (or ≥ and ≤) between two letters breaks the link.\nI: J > M always holds in the chain, so it follows.\nII: J = M can fail (e.g. J = 1, M = 0 fits every statement), so it does not follow.\nAnswer: Only conclusion I follows."
+ },
+ {
+  "topic": "ranking",
+  "question": "Rahul ranks 21th from the top and 24th from the bottom in a class. How many students are in the class?",
+  "options": [
+   "44",
+   "35",
+   "55",
+   "37"
+  ],
+  "answer": 0,
+  "explanation": "Counting from the top (21) and from the bottom (24) counts this student twice.\nTotal = 21 + 24 − 1 = 44."
+ },
+ {
+  "topic": "syllogism",
+  "question": "Statements: No lamps is shirts. Some shirts are birds.\nConclusions:\nI. No shirts is birds.\nII. Some birds are shirts.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 1,
+  "explanation": "Draw the statements as Venn diagrams: No lamps is shirts. Some shirts are birds.\nConclusion I (No shirts is birds.) fails in at least one possible diagram, so it does not follow.\nConclusion II (Some birds are shirts.) is true in every diagram the statements allow, so it follows.\nAnswer: Only conclusion II follows."
+ },
+ {
+  "topic": "ranking",
+  "question": "In a class of 31 students, Zoya ranks 19th from the top. What is the rank from the bottom?",
+  "options": [
+   "13",
+   "20",
+   "3",
+   "8"
+  ],
+  "answer": 0,
+  "explanation": "18 students are above, so 31 − 19 = 12 are below.\nRank from the bottom = 12 + 1 = 13."
+ },
+ {
+  "topic": "number-series",
+  "question": "Find the missing number: 16, 23, ?, 58, 86, 121",
+  "options": [
+   "30",
+   "31",
+   "47",
+   "37"
+  ],
+  "answer": 3,
+  "explanation": "The differences grow by 7: 7, 14, 21, 28, 35.\nSo the missing term (position 3) is 37.\nCheck: the full series is 16, 23, 37, 58, 86, 121."
+ },
+ {
+  "topic": "direction-sense",
+  "question": "A person starts walking towards South and covers 9 km, then turns right and walks 9 km, then turns right and walks 5 km. In which direction is the person now with respect to the starting point?",
+  "options": [
+   "South",
+   "South-West",
+   "East",
+   "North"
+  ],
+  "answer": 1,
+  "explanation": "Use east as +x and north as +y. 9 km South: (0, -9).\nTurn right to face West, 9 km: (-9, -9).\nTurn right to face North, 5 km: (-9, -4).\nNet: 9 km west, 4 km south.\nSo the person is to the South-West of the start."
+ },
+ {
+  "topic": "direction-sense",
+  "question": "A person starts walking towards West and covers 8 km, then turns right and walks 12 km. In which direction is the person now with respect to the starting point?",
+  "options": [
+   "North-East",
+   "North-West",
+   "South-West",
+   "South"
+  ],
+  "answer": 1,
+  "explanation": "Use east as +x and north as +y. 8 km West: (-8, 0).\nTurn right to face North, 12 km: (-8, 12).\nNet: 8 km west, 12 km north.\nSo the person is to the North-West of the start."
+ },
+ {
+  "topic": "number-series",
+  "question": "Find the missing number: 18, 26, 34, 42, 50, ?",
+  "options": [
+   "44",
+   "56",
+   "58",
+   "68"
+  ],
+  "answer": 2,
+  "explanation": "Each term is 8 more than the one before.\nSo the missing term (position 6) is 58.\nCheck: the full series is 18, 26, 34, 42, 50, 58."
+ },
+ {
+  "topic": "direction-sense",
+  "question": "A person starts walking towards North and covers 8 km, then turns left and walks 2 km, then turns right and walks 12 km. In which direction is the person now with respect to the starting point?",
+  "options": [
+   "North-East",
+   "South",
+   "North-West",
+   "South-East"
+  ],
+  "answer": 2,
+  "explanation": "Use east as +x and north as +y. 8 km North: (0, 8).\nTurn left to face West, 2 km: (-2, 8).\nTurn right to face North, 12 km: (-2, 20).\nNet: 2 km west, 20 km north.\nSo the person is to the North-West of the start."
+ },
+ {
+  "topic": "coding-decoding",
+  "question": "In a certain code, RATE is written as SBUF. How will CODE be written in that code?",
+  "options": [
+   "BNCD",
+   "DPEF",
+   "EQFG",
+   "EDOC"
+  ],
+  "answer": 1,
+  "explanation": "Compare RATE with SBUF letter by letter: R→S (+1), A→B (+1), T→U (+1), E→F (+1).\nRule: each letter moved 1 place(s) forward.\nApply it to CODE: C→D, O→P, D→E, E→F, giving DPEF."
+ },
+ {
+  "topic": "syllogism",
+  "question": "Statements: No tables is clocks. No clocks is shirts.\nConclusions:\nI. Some clocks are not shirts.\nII. Some shirts are clocks.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 3,
+  "explanation": "Draw the statements as Venn diagrams: No tables is clocks. No clocks is shirts.\nConclusion I (Some clocks are not shirts.) fails in at least one possible diagram, so it does not follow.\nConclusion II (Some shirts are clocks.) fails in at least one possible diagram, so it does not follow.\nAnswer: Neither conclusion I nor II follows."
+ },
+ {
+  "topic": "syllogism",
+  "question": "Statements: All bags are clocks. No clocks is doors.\nConclusions:\nI. All bags are clocks.\nII. No bags is doors.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 4,
+  "explanation": "Draw the statements as Venn diagrams: All bags are clocks. No clocks is doors.\nConclusion I (All bags are clocks.) is true in every diagram the statements allow, so it follows.\nConclusion II (No bags is doors.) is true in every diagram the statements allow, so it follows.\nAnswer: Both conclusions I and II follow."
+ },
+ {
+  "topic": "coding-decoding",
+  "question": "In a certain code, TABLE is written as UBCMF. How will LOAN be written in that code?",
+  "options": [
+   "KNZM",
+   "NQCP",
+   "NAOL",
+   "MPBO"
+  ],
+  "answer": 3,
+  "explanation": "Compare TABLE with UBCMF letter by letter: T→U (+1), A→B (+1), B→C (+1), L→M (+1), E→F (+1).\nRule: each letter moved 1 place(s) forward.\nApply it to LOAN: L→M, O→P, A→B, N→O, giving MPBO."
+ },
+ {
+  "topic": "inequality",
+  "question": "Statements: K > H > R ≥ Z\nConclusions:\nI. R < H\nII. Z < H",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 4,
+  "explanation": "Read the chain K > H > R ≥ Z from R to H and from Z to H. A mix of > and < (or ≥ and ≤) between two letters breaks the link.\nI: R < H always holds in the chain, so it follows.\nII: Z < H always holds in the chain, so it follows.\nAnswer: Both conclusions I and II follow."
+ },
+ {
+  "topic": "direction-sense",
+  "question": "A person starts walking towards North and covers 3 km, then turns right and walks 2 km, then turns right and walks 8 km. In which direction is the person now with respect to the starting point?",
+  "options": [
+   "North-East",
+   "South-East",
+   "North-West",
+   "North"
+  ],
+  "answer": 1,
+  "explanation": "Use east as +x and north as +y. 3 km North: (0, 3).\nTurn right to face East, 2 km: (2, 3).\nTurn right to face South, 8 km: (2, -5).\nNet: 2 km east, 5 km south.\nSo the person is to the South-East of the start."
+ },
+ {
+  "topic": "inequality",
+  "question": "Statements: G ≥ M = R < K\nConclusions:\nI. G < R\nII. R ≤ M",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 1,
+  "explanation": "Read the chain G ≥ M = R < K from G to R and from R to M. A mix of > and < (or ≥ and ≤) between two letters breaks the link.\nI: G < R can fail (e.g. G = 0, R = 0 fits every statement), so it does not follow.\nII: R ≤ M always holds in the chain, so it follows.\nAnswer: Only conclusion II follows."
+ },
+ {
+  "topic": "inequality",
+  "question": "Statements: K > T ≥ R > V\nConclusions:\nI. T > V\nII. R ≤ K",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 4,
+  "explanation": "Read the chain K > T ≥ R > V from T to V and from R to K. A mix of > and < (or ≥ and ≤) between two letters breaks the link.\nI: T > V always holds in the chain, so it follows.\nII: R ≤ K always holds in the chain, so it follows.\nAnswer: Both conclusions I and II follow."
+ },
+ {
+  "topic": "coding-decoding",
+  "question": "In a certain code, TABLE is written as ELBAT. How will FUND be written in that code?",
+  "options": [
+   "DNUF",
+   "GVOE",
+   "FUND",
+   "UNDF"
+  ],
+  "answer": 0,
+  "explanation": "TABLE → ELBAT: the same letters, written in reverse order.\nSo FUND → DNUF."
+ },
+ {
+  "topic": "ranking",
+  "question": "Yash ranks 19th from the top and 12th from the bottom in a class. How many students are in the class?",
+  "options": [
+   "26",
+   "30",
+   "40",
+   "33"
+  ],
+  "answer": 1,
+  "explanation": "Counting from the top (19) and from the bottom (12) counts this student twice.\nTotal = 19 + 12 − 1 = 30."
+ },
+ {
+  "topic": "inequality",
+  "question": "Statements: T = M ≤ K ≤ N\nConclusions:\nI. T ≥ M\nII. M ≤ T",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 4,
+  "explanation": "Read the chain T = M ≤ K ≤ N from T to M and from M to T. A mix of > and < (or ≥ and ≤) between two letters breaks the link.\nI: T ≥ M always holds in the chain, so it follows.\nII: M ≤ T always holds in the chain, so it follows.\nAnswer: Both conclusions I and II follow."
+ },
+ {
+  "topic": "ranking",
+  "question": "In a row of 36 people, P is 12th from the left and Q is 14th from the right. How many people are between them?",
+  "options": [
+   "7",
+   "5",
+   "8",
+   "10"
+  ],
+  "answer": 3,
+  "explanation": "P and everyone to P's left: 12. Q and everyone to Q's right: 14.\nSince 12 + 14 < 36, they don't overlap. Between them: 36 − (12 + 14) = 10."
+ },
+ {
+  "topic": "direction-sense",
+  "question": "A person starts walking towards East and covers 8 km, then turns left and walks 10 km, then turns left and walks 7 km. In which direction is the person now with respect to the starting point?",
+  "options": [
+   "North-East",
+   "North",
+   "North-West",
+   "East"
+  ],
+  "answer": 0,
+  "explanation": "Use east as +x and north as +y. 8 km East: (8, 0).\nTurn left to face North, 10 km: (8, 10).\nTurn left to face West, 7 km: (1, 10).\nNet: 1 km east, 10 km north.\nSo the person is to the North-East of the start."
+ },
+ {
+  "topic": "direction-sense",
+  "question": "A person starts walking towards North and covers 7 km, then turns right and walks 10 km. In which direction is the person now with respect to the starting point?",
+  "options": [
+   "North",
+   "South-East",
+   "North-East",
+   "North-West"
+  ],
+  "answer": 2,
+  "explanation": "Use east as +x and north as +y. 7 km North: (0, 7).\nTurn right to face East, 10 km: (10, 7).\nNet: 10 km east, 7 km north.\nSo the person is to the North-East of the start."
+ },
+ {
+  "topic": "alphabet",
+  "question": "How many letters are there between D and L in the English alphabet?",
+  "options": [
+   "4",
+   "2",
+   "9",
+   "7"
+  ],
+  "answer": 3,
+  "explanation": "D is letter 4 and L is letter 12.\nLetters strictly between: 12 − 4 − 1 = 7 (EFGHIJK)."
+ },
+ {
+  "topic": "coding-decoding",
+  "question": "In a certain code, TABLE is written as ELBAT. How will BANK be written in that code?",
+  "options": [
+   "CBOL",
+   "KNAB",
+   "BANK",
+   "ANKB"
+  ],
+  "answer": 1,
+  "explanation": "TABLE → ELBAT: the same letters, written in reverse order.\nSo BANK → KNAB."
+ },
+ {
+  "topic": "number-series",
+  "question": "Find the missing number: 28, 35, ?, 49, 56, 63",
+  "options": [
+   "42",
+   "46",
+   "38",
+   "52"
+  ],
+  "answer": 0,
+  "explanation": "Each term is 7 more than the one before.\nSo the missing term (position 3) is 42.\nCheck: the full series is 28, 35, 42, 49, 56, 63."
+ },
+ {
+  "topic": "syllogism",
+  "question": "Statements: No roads is lamps. All lamps are stones.\nConclusions:\nI. Some stones are not lamps.\nII. All roads are stones.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 3,
+  "explanation": "Draw the statements as Venn diagrams: No roads is lamps. All lamps are stones.\nConclusion I (Some stones are not lamps.) fails in at least one possible diagram, so it does not follow.\nConclusion II (All roads are stones.) fails in at least one possible diagram, so it does not follow.\nAnswer: Neither conclusion I nor II follows."
+ },
+ {
+  "topic": "number-series",
+  "question": "Find the missing number: 19, 24, 29, ?, 39, 44",
+  "options": [
+   "34",
+   "36",
+   "17",
+   "41"
+  ],
+  "answer": 0,
+  "explanation": "Each term is 5 more than the one before.\nSo the missing term (position 4) is 34.\nCheck: the full series is 19, 24, 29, 34, 39, 44."
+ },
+ {
+  "topic": "number-series",
+  "question": "Find the missing number: 6, 10, ?, 30, 46, 66",
+  "options": [
+   "8",
+   "18",
+   "23",
+   "19"
+  ],
+  "answer": 1,
+  "explanation": "The differences grow by 4: 4, 8, 12, 16, 20.\nSo the missing term (position 3) is 18.\nCheck: the full series is 6, 10, 18, 30, 46, 66."
+ },
+ {
+  "topic": "inequality",
+  "question": "Statements: Q ≥ F > V < L\nConclusions:\nI. L ≤ Q\nII. V ≤ L",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 1,
+  "explanation": "Read the chain Q ≥ F > V < L from L to Q and from V to L. A mix of > and < (or ≥ and ≤) between two letters breaks the link.\nI: L ≤ Q can fail (e.g. L = 2, Q = 1 fits every statement), so it does not follow.\nII: V ≤ L always holds in the chain, so it follows.\nAnswer: Only conclusion II follows."
+ },
+ {
+  "topic": "number-series",
+  "question": "Find the missing number: 5, 11, 17, 23, ?, 35",
+  "options": [
+   "31",
+   "28",
+   "25",
+   "29"
+  ],
+  "answer": 3,
+  "explanation": "Each term is 6 more than the one before.\nSo the missing term (position 5) is 29.\nCheck: the full series is 5, 11, 17, 23, 29, 35."
+ },
+ {
+  "topic": "number-series",
+  "question": "Find the missing number: 5, 14, ?, 32, 41, 50",
+  "options": [
+   "23",
+   "21",
+   "12",
+   "28"
+  ],
+  "answer": 0,
+  "explanation": "Each term is 9 more than the one before.\nSo the missing term (position 3) is 23.\nCheck: the full series is 5, 14, 23, 32, 41, 50."
+ },
+ {
+  "topic": "ranking",
+  "question": "In a class of 51 students, Bhavna ranks 20th from the top. What is the rank from the bottom?",
+  "options": [
+   "40",
+   "26",
+   "32",
+   "38"
+  ],
+  "answer": 2,
+  "explanation": "19 students are above, so 51 − 20 = 31 are below.\nRank from the bottom = 31 + 1 = 32."
+ },
+ {
+  "topic": "direction-sense",
+  "question": "A person starts walking towards South and covers 6 km, then turns right and walks 5 km, then turns right and walks 7 km. In which direction is the person now with respect to the starting point?",
+  "options": [
+   "North-West",
+   "South-East",
+   "North",
+   "North-East"
+  ],
+  "answer": 0,
+  "explanation": "Use east as +x and north as +y. 6 km South: (0, -6).\nTurn right to face West, 5 km: (-5, -6).\nTurn right to face North, 7 km: (-5, 1).\nNet: 5 km west, 1 km north.\nSo the person is to the North-West of the start."
+ },
+ {
+  "topic": "ranking",
+  "question": "In a row of 26 people, P is 6th from the left and Q is 14th from the right. How many people are between them?",
+  "options": [
+   "6",
+   "9",
+   "4",
+   "5"
+  ],
+  "answer": 0,
+  "explanation": "P and everyone to P's left: 6. Q and everyone to Q's right: 14.\nSince 6 + 14 < 26, they don't overlap. Between them: 26 − (6 + 14) = 6."
+ },
+ {
+  "topic": "ranking",
+  "question": "In a class of 58 students, Deepa ranks 10th from the top. What is the rank from the bottom?",
+  "options": [
+   "47",
+   "50",
+   "74",
+   "49"
+  ],
+  "answer": 3,
+  "explanation": "9 students are above, so 58 − 10 = 48 are below.\nRank from the bottom = 48 + 1 = 49."
+ },
+ {
+  "topic": "direction-sense",
+  "question": "A person starts walking towards East and covers 6 km, then turns right and walks 5 km, then turns left and walks 8 km. In which direction is the person now with respect to the starting point?",
+  "options": [
+   "South-East",
+   "North-West",
+   "North-East",
+   "South-West"
+  ],
+  "answer": 0,
+  "explanation": "Use east as +x and north as +y. 6 km East: (6, 0).\nTurn right to face South, 5 km: (6, -5).\nTurn left to face East, 8 km: (14, -5).\nNet: 14 km east, 5 km south.\nSo the person is to the South-East of the start."
+ },
+ {
+  "topic": "syllogism",
+  "question": "Statements: All boxes are birds. No birds is lamps.\nConclusions:\nI. All birds are boxes.\nII. Some birds are lamps.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 3,
+  "explanation": "Draw the statements as Venn diagrams: All boxes are birds. No birds is lamps.\nConclusion I (All birds are boxes.) fails in at least one possible diagram, so it does not follow.\nConclusion II (Some birds are lamps.) fails in at least one possible diagram, so it does not follow.\nAnswer: Neither conclusion I nor II follows."
+ },
+ {
+  "topic": "number-series",
+  "question": "Find the missing number: 12, 20, 28, ?, 44, 52",
+  "options": [
+   "31",
+   "33",
+   "38",
+   "36"
+  ],
+  "answer": 3,
+  "explanation": "Each term is 8 more than the one before.\nSo the missing term (position 4) is 36.\nCheck: the full series is 12, 20, 28, 36, 44, 52."
+ },
+ {
+  "topic": "syllogism",
+  "question": "Statements: Some lamps are boxes. Some boxes are tables.\nConclusions:\nI. All boxes are lamps.\nII. Some boxes are not lamps.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 2,
+  "explanation": "Draw the statements as Venn diagrams: Some lamps are boxes. Some boxes are tables.\nConclusion I (All boxes are lamps.) fails in at least one possible diagram, so it does not follow.\nConclusion II (Some boxes are not lamps.) fails in at least one possible diagram, so it does not follow.\nI and II are about the same pair and between them cover every case, so either I or II follows.\nAnswer: Either conclusion I or II follows."
+ },
+ {
+  "topic": "ranking",
+  "question": "In a class of 52 students, Omkar ranks 19th from the top. What is the rank from the bottom?",
+  "options": [
+   "42",
+   "26",
+   "34",
+   "32"
+  ],
+  "answer": 2,
+  "explanation": "18 students are above, so 52 − 19 = 33 are below.\nRank from the bottom = 33 + 1 = 34."
+ },
+ {
+  "topic": "number-series",
+  "question": "Find the missing number: 29, 40, ?, 62, 73, 84",
+  "options": [
+   "50",
+   "59",
+   "51",
+   "53"
+  ],
+  "answer": 2,
+  "explanation": "Each term is 11 more than the one before.\nSo the missing term (position 3) is 51.\nCheck: the full series is 29, 40, 51, 62, 73, 84."
+ },
+ {
+  "topic": "syllogism",
+  "question": "Statements: No clocks is tables. No tables is books.\nConclusions:\nI. All books are tables.\nII. Some books are tables.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 3,
+  "explanation": "Draw the statements as Venn diagrams: No clocks is tables. No tables is books.\nConclusion I (All books are tables.) fails in at least one possible diagram, so it does not follow.\nConclusion II (Some books are tables.) fails in at least one possible diagram, so it does not follow.\nAnswer: Neither conclusion I nor II follows."
+ },
+ {
+  "topic": "alphabet",
+  "question": "Which letter is 7th to the right of F in the English alphabet?",
+  "options": [
+   "J",
+   "M",
+   "E",
+   "S"
+  ],
+  "answer": 1,
+  "explanation": "F is letter 6.\n7 places to the right: 6 + 7 = 13.\nLetter 13 is M."
+ },
+ {
+  "topic": "syllogism",
+  "question": "Statements: Some chairs are not hills. All hills are roads.\nConclusions:\nI. Some roads are not hills.\nII. All chairs are roads.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 3,
+  "explanation": "Draw the statements as Venn diagrams: Some chairs are not hills. All hills are roads.\nConclusion I (Some roads are not hills.) fails in at least one possible diagram, so it does not follow.\nConclusion II (All chairs are roads.) fails in at least one possible diagram, so it does not follow.\nAnswer: Neither conclusion I nor II follows."
+ },
+ {
+  "topic": "number-series",
+  "question": "Find the missing number: 16, 20, 24, 28, ?, 36",
+  "options": [
+   "32",
+   "31",
+   "48",
+   "30"
+  ],
+  "answer": 0,
+  "explanation": "Each term is 4 more than the one before.\nSo the missing term (position 5) is 32.\nCheck: the full series is 16, 20, 24, 28, 32, 36."
+ },
+ {
+  "topic": "ranking",
+  "question": "In a row of 28 people, P is 5th from the left and Q is 5th from the right. How many people are between them?",
+  "options": [
+   "14",
+   "16",
+   "8",
+   "18"
+  ],
+  "answer": 3,
+  "explanation": "P and everyone to P's left: 5. Q and everyone to Q's right: 5.\nSince 5 + 5 < 28, they don't overlap. Between them: 28 − (5 + 5) = 18."
+ },
+ {
+  "topic": "direction-sense",
+  "question": "A person starts walking towards South and covers 10 km, then turns right and walks 9 km, then turns right and walks 10 km. How far and in which direction is the person from the starting point?",
+  "options": [
+   "9 km West",
+   "8 km West",
+   "9 km North-East",
+   "9 km East"
+  ],
+  "answer": 0,
+  "explanation": "Use east as +x and north as +y. 10 km South: (0, -10).\nTurn right to face West, 9 km: (-9, -10).\nTurn right to face North, 10 km: (-9, 0).\nNet: 9 km west, 0 km north.\nSo 9 km West."
+ },
+ {
+  "topic": "ranking",
+  "question": "In a row of 31 people, P is 6th from the left and Q is 9th from the right. How many people are between them?",
+  "options": [
+   "12",
+   "16",
+   "15",
+   "17"
+  ],
+  "answer": 1,
+  "explanation": "P and everyone to P's left: 6. Q and everyone to Q's right: 9.\nSince 6 + 9 < 31, they don't overlap. Between them: 31 − (6 + 9) = 16."
+ },
+ {
+  "topic": "inequality",
+  "question": "Statements: S ≥ D = M = W\nConclusions:\nI. D ≤ W\nII. S < W",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 0,
+  "explanation": "Read the chain S ≥ D = M = W from D to W and from S to W. A mix of > and < (or ≥ and ≤) between two letters breaks the link.\nI: D ≤ W always holds in the chain, so it follows.\nII: S < W can fail (e.g. S = 0, W = 0 fits every statement), so it does not follow.\nAnswer: Only conclusion I follows."
+ },
+ {
+  "topic": "direction-sense",
+  "question": "A person starts walking towards South and covers 8 km, then turns right and walks 4 km, then turns right and walks 2 km. In which direction is the person now with respect to the starting point?",
+  "options": [
+   "South-West",
+   "North-West",
+   "South-East",
+   "West"
+  ],
+  "answer": 0,
+  "explanation": "Use east as +x and north as +y. 8 km South: (0, -8).\nTurn right to face West, 4 km: (-4, -8).\nTurn right to face North, 2 km: (-4, -6).\nNet: 4 km west, 6 km south.\nSo the person is to the South-West of the start."
+ },
+ {
+  "topic": "inequality",
+  "question": "Statements: E > V ≥ P > A\nConclusions:\nI. A > V\nII. V = P",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 3,
+  "explanation": "Read the chain E > V ≥ P > A from A to V and from V to P. A mix of > and < (or ≥ and ≤) between two letters breaks the link.\nI: A > V can fail (e.g. A = 0, V = 1 fits every statement), so it does not follow.\nII: V = P can fail (e.g. V = 2, P = 1 fits every statement), so it does not follow.\nAnswer: Neither conclusion I nor II follows."
+ },
+ {
+  "topic": "ranking",
+  "question": "Yash ranks 24th from the top and 10th from the bottom in a class. How many students are in the class?",
+  "options": [
+   "32",
+   "28",
+   "26",
+   "33"
+  ],
+  "answer": 3,
+  "explanation": "Counting from the top (24) and from the bottom (10) counts this student twice.\nTotal = 24 + 10 − 1 = 33."
+ },
+ {
+  "topic": "syllogism",
+  "question": "Statements: Some doors are stones. Some stones are hills.\nConclusions:\nI. All hills are doors.\nII. No hills is doors.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 3,
+  "explanation": "Draw the statements as Venn diagrams: Some doors are stones. Some stones are hills.\nConclusion I (All hills are doors.) fails in at least one possible diagram, so it does not follow.\nConclusion II (No hills is doors.) fails in at least one possible diagram, so it does not follow.\nAnswer: Neither conclusion I nor II follows."
+ },
+ {
+  "topic": "syllogism",
+  "question": "Statements: No cups is pens. No pens is clocks.\nConclusions:\nI. All cups are clocks.\nII. All pens are cups.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 3,
+  "explanation": "Draw the statements as Venn diagrams: No cups is pens. No pens is clocks.\nConclusion I (All cups are clocks.) fails in at least one possible diagram, so it does not follow.\nConclusion II (All pens are cups.) fails in at least one possible diagram, so it does not follow.\nAnswer: Neither conclusion I nor II follows."
+ },
+ {
+  "topic": "ranking",
+  "question": "In a class of 46 students, Sneha ranks 20th from the top. What is the rank from the bottom?",
+  "options": [
+   "27",
+   "20",
+   "23",
+   "28"
+  ],
+  "answer": 0,
+  "explanation": "19 students are above, so 46 − 20 = 26 are below.\nRank from the bottom = 26 + 1 = 27."
+ },
+ {
+  "topic": "coding-decoding",
+  "question": "In a certain code, SCORE is written as VFRUH. How will RATE be written in that code?",
+  "options": [
+   "OXQB",
+   "VEXI",
+   "UDWH",
+   "ETAR"
+  ],
+  "answer": 2,
+  "explanation": "Compare SCORE with VFRUH letter by letter: S→V (+3), C→F (+3), O→R (+3), R→U (+3), E→H (+3).\nRule: each letter moved 3 place(s) forward.\nApply it to RATE: R→U, A→D, T→W, E→H, giving UDWH."
+ },
+ {
+  "topic": "direction-sense",
+  "question": "A person starts walking towards North and covers 6 km, then turns left and walks 6 km, then turns right and walks 10 km. In which direction is the person now with respect to the starting point?",
+  "options": [
+   "South",
+   "East",
+   "North-West",
+   "West"
+  ],
+  "answer": 2,
+  "explanation": "Use east as +x and north as +y. 6 km North: (0, 6).\nTurn left to face West, 6 km: (-6, 6).\nTurn right to face North, 10 km: (-6, 16).\nNet: 6 km west, 16 km north.\nSo the person is to the North-West of the start."
+ },
+ {
+  "topic": "ranking",
+  "question": "In a class of 41 students, Manoj ranks 12th from the top. What is the rank from the bottom?",
+  "options": [
+   "30",
+   "45",
+   "31",
+   "35"
+  ],
+  "answer": 0,
+  "explanation": "11 students are above, so 41 − 12 = 29 are below.\nRank from the bottom = 29 + 1 = 30."
+ },
+ {
+  "topic": "coding-decoding",
+  "question": "In a certain code, TABLE is written as WDEOH. How will CODE be written in that code?",
+  "options": [
+   "ZLAB",
+   "FRGH",
+   "GSHI",
+   "EDOC"
+  ],
+  "answer": 1,
+  "explanation": "Compare TABLE with WDEOH letter by letter: T→W (+3), A→D (+3), B→E (+3), L→O (+3), E→H (+3).\nRule: each letter moved 3 place(s) forward.\nApply it to CODE: C→F, O→R, D→G, E→H, giving FRGH."
+ },
+ {
+  "topic": "coding-decoding",
+  "question": "In a certain code, CLERK is written as KRELC. How will STOCK be written in that code?",
+  "options": [
+   "TUPDL",
+   "STOCK",
+   "TOCKS",
+   "KCOTS"
+  ],
+  "answer": 3,
+  "explanation": "CLERK → KRELC: the same letters, written in reverse order.\nSo STOCK → KCOTS."
+ },
+ {
+  "topic": "syllogism",
+  "question": "Statements: All keys are pens. Some pens are books.\nConclusions:\nI. Some keys are not books.\nII. Some books are not pens.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 3,
+  "explanation": "Draw the statements as Venn diagrams: All keys are pens. Some pens are books.\nConclusion I (Some keys are not books.) fails in at least one possible diagram, so it does not follow.\nConclusion II (Some books are not pens.) fails in at least one possible diagram, so it does not follow.\nAnswer: Neither conclusion I nor II follows."
+ },
+ {
+  "topic": "coding-decoding",
+  "question": "In a certain code, SCORE is written as EROCS. How will BANK be written in that code?",
+  "options": [
+   "CBOL",
+   "BANK",
+   "ANKB",
+   "KNAB"
+  ],
+  "answer": 3,
+  "explanation": "SCORE → EROCS: the same letters, written in reverse order.\nSo BANK → KNAB."
+ },
+ {
+  "topic": "syllogism",
+  "question": "Statements: Some stones are books. No books is flowers.\nConclusions:\nI. Some stones are books.\nII. Some flowers are not stones.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 0,
+  "explanation": "Draw the statements as Venn diagrams: Some stones are books. No books is flowers.\nConclusion I (Some stones are books.) is true in every diagram the statements allow, so it follows.\nConclusion II (Some flowers are not stones.) fails in at least one possible diagram, so it does not follow.\nAnswer: Only conclusion I follows."
+ },
+ {
+  "topic": "coding-decoding",
+  "question": "In a certain code, CLERK is written as GPIVO. How will MONEY be written in that code?",
+  "options": [
+   "IKJAU",
+   "QSRIC",
+   "RTSJD",
+   "YENOM"
+  ],
+  "answer": 1,
+  "explanation": "Compare CLERK with GPIVO letter by letter: C→G (+4), L→P (+4), E→I (+4), R→V (+4), K→O (+4).\nRule: each letter moved 4 place(s) forward.\nApply it to MONEY: M→Q, O→S, N→R, E→I, Y→C, giving QSRIC."
+ },
+ {
+  "topic": "direction-sense",
+  "question": "A person starts walking towards South and covers 7 km, then turns left and walks 8 km. In which direction is the person now with respect to the starting point?",
+  "options": [
+   "South",
+   "North-East",
+   "East",
+   "South-East"
+  ],
+  "answer": 3,
+  "explanation": "Use east as +x and north as +y. 7 km South: (0, -7).\nTurn left to face East, 8 km: (8, -7).\nNet: 8 km east, 7 km south.\nSo the person is to the South-East of the start."
+ },
+ {
+  "topic": "inequality",
+  "question": "Statements: L ≥ V = H ≤ D\nConclusions:\nI. L ≥ D\nII. L ≥ V",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 1,
+  "explanation": "Read the chain L ≥ V = H ≤ D from L to D and from L to V. A mix of > and < (or ≥ and ≤) between two letters breaks the link.\nI: L ≥ D can fail (e.g. L = 0, D = 1 fits every statement), so it does not follow.\nII: L ≥ V always holds in the chain, so it follows.\nAnswer: Only conclusion II follows."
+ },
+ {
+  "topic": "coding-decoding",
+  "question": "In a certain code, NOTE is written as QRWH. How will CASH be written in that code?",
+  "options": [
+   "ZXPE",
+   "GEWL",
+   "FDVK",
+   "HSAC"
+  ],
+  "answer": 2,
+  "explanation": "Compare NOTE with QRWH letter by letter: N→Q (+3), O→R (+3), T→W (+3), E→H (+3).\nRule: each letter moved 3 place(s) forward.\nApply it to CASH: C→F, A→D, S→V, H→K, giving FDVK."
+ },
+ {
+  "topic": "inequality",
+  "question": "Statements: W ≥ S = A > H\nConclusions:\nI. S ≤ W\nII. W ≤ H",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 0,
+  "explanation": "Read the chain W ≥ S = A > H from S to W and from W to H. A mix of > and < (or ≥ and ≤) between two letters breaks the link.\nI: S ≤ W always holds in the chain, so it follows.\nII: W ≤ H can fail (e.g. W = 1, H = 0 fits every statement), so it does not follow.\nAnswer: Only conclusion I follows."
+ },
+ {
+  "topic": "inequality",
+  "question": "Statements: J ≥ Q ≤ R > Z\nConclusions:\nI. Z ≤ R\nII. J = Q",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 0,
+  "explanation": "Read the chain J ≥ Q ≤ R > Z from Z to R and from J to Q. A mix of > and < (or ≥ and ≤) between two letters breaks the link.\nI: Z ≤ R always holds in the chain, so it follows.\nII: J = Q can fail (e.g. J = 1, Q = 0 fits every statement), so it does not follow.\nAnswer: Only conclusion I follows."
+ },
+ {
+  "topic": "syllogism",
+  "question": "Statements: Some roads are not bags. All bags are shirts.\nConclusions:\nI. No shirts is bags.\nII. All shirts are bags.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 3,
+  "explanation": "Draw the statements as Venn diagrams: Some roads are not bags. All bags are shirts.\nConclusion I (No shirts is bags.) fails in at least one possible diagram, so it does not follow.\nConclusion II (All shirts are bags.) fails in at least one possible diagram, so it does not follow.\nAnswer: Neither conclusion I nor II follows."
+ },
+ {
+  "topic": "syllogism",
+  "question": "Statements: Some cups are not birds. Some birds are not stones.\nConclusions:\nI. Some cups are stones.\nII. No stones is cups.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 2,
+  "explanation": "Draw the statements as Venn diagrams: Some cups are not birds. Some birds are not stones.\nConclusion I (Some cups are stones.) fails in at least one possible diagram, so it does not follow.\nConclusion II (No stones is cups.) fails in at least one possible diagram, so it does not follow.\nI and II are about the same pair and between them cover every case, so either I or II follows.\nAnswer: Either conclusion I or II follows."
+ },
+ {
+  "topic": "number-series",
+  "question": "Find the missing number: 27, 36, 45, 54, 63, ?",
+  "options": [
+   "72",
+   "79",
+   "54",
+   "65"
+  ],
+  "answer": 0,
+  "explanation": "Each term is 9 more than the one before.\nSo the missing term (position 6) is 72.\nCheck: the full series is 27, 36, 45, 54, 63, 72."
+ },
+ {
+  "topic": "ranking",
+  "question": "In a row of 36 people, P is 9th from the left and Q is 7th from the right. How many people are between them?",
+  "options": [
+   "24",
+   "20",
+   "30",
+   "10"
+  ],
+  "answer": 1,
+  "explanation": "P and everyone to P's left: 9. Q and everyone to Q's right: 7.\nSince 9 + 7 < 36, they don't overlap. Between them: 36 − (9 + 7) = 20."
+ },
+ {
+  "topic": "coding-decoding",
+  "question": "In a certain code, PRICE is written as SULFH. How will BOARD be written in that code?",
+  "options": [
+   "ERDUG",
+   "YLXOA",
+   "FSEVH",
+   "DRAOB"
+  ],
+  "answer": 0,
+  "explanation": "Compare PRICE with SULFH letter by letter: P→S (+3), R→U (+3), I→L (+3), C→F (+3), E→H (+3).\nRule: each letter moved 3 place(s) forward.\nApply it to BOARD: B→E, O→R, A→D, R→U, D→G, giving ERDUG."
+ }
+]
