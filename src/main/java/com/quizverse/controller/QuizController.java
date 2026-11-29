@@ -47,7 +47,8 @@ public class QuizController {
         this.limiter = limiter;
     }
 
-    public record StartRequest(@NotBlank @Size(max = 200) String quiz) {}
+    /** {@code extraTime} (optional, false by default): a third more time, and the result isn't ranked. */
+    public record StartRequest(@NotBlank @Size(max = 200) String quiz, Boolean extraTime) {}
 
     public record StartResponse(String startToken, int minutes, int questions) {}
 
@@ -65,7 +66,9 @@ public class QuizController {
     public ResponseEntity<?> start(@Valid @RequestBody StartRequest req) {
         Quiz quiz = catalog.find(req.quiz());
         if (quiz == null) return notFound();
-        return ResponseEntity.ok(new StartResponse(timer.start(quiz.key()), quiz.minutes(), quiz.questionCount()));
+        boolean extra = Boolean.TRUE.equals(req.extraTime());
+        return ResponseEntity.ok(new StartResponse(timer.start(quiz.key(), extra),
+                timer.limitMinutes(quiz.minutes(), extra), quiz.questionCount()));
     }
 
     @PostMapping("/submit")
@@ -82,7 +85,8 @@ public class QuizController {
         Score score = catalog.score(quiz, req.chosen());
         QuizTimer.Start start = timer.readStart(req.startToken());
         boolean onTime = start != null && start.quizKey().equals(quiz.key()) && timer.onTime(start, quiz.minutes());
-        String receipt = onTime ? timer.receipt(quiz.key(), start.startMillis(), req.chosen()) : null;
+        // Extra time is accepted, but a result that used it is never ranked, so it gets no receipt.
+        String receipt = onTime && !start.extraTime() ? timer.receipt(quiz.key(), start.startMillis(), req.chosen()) : null;
         return ResponseEntity.ok(new SubmitResponse(score, catalog.answers(quiz), catalog.explanations(quiz),
                 catalog.hiExplanations(quiz), onTime, receipt));
     }

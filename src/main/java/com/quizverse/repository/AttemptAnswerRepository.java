@@ -36,6 +36,17 @@ public interface AttemptAnswerRepository extends JpaRepository<AttemptAnswer, Lo
             order by a.attempt.completedAt desc""")
     List<Object[]> lastAnswerWrong(@Param("userId") Long userId);
 
+    /**
+     * Every answer the user has given, grouped by question and in the order given: [questionId, subject, topic,
+     * correct, chosen, completedAt]. Used to schedule reviews (ReviewSchedule).
+     */
+    @Query("""
+            select a.questionId, a.subject, a.topic, a.correct, a.chosen, a.attempt.completedAt
+            from AttemptAnswer a
+            where a.attempt.user.id = :userId
+            order by a.questionId, a.attempt.completedAt, a.id""")
+    List<Object[]> answerHistory(@Param("userId") Long userId);
+
     /** Times this user got each question wrong (skips excluded), for "missed 3 times". */
     @Query("""
             select a.questionId, count(a)

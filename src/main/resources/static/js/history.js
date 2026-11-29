@@ -1,4 +1,4 @@
-import { currentUser, listAttempts, listBookmarks, mistakes, saveAttempt, setDailyGoal, streak, topicStats } from "./api.js";
+import { currentUser, listAttempts, listBookmarks, mistakes, reviewDue, saveAttempt, setDailyGoal, streak, topicStats } from "./api.js";
 import { flushOfflineAttempts } from "./pending.js";
 import { loadTopics, topicName } from "./questions.js";
 
@@ -278,6 +278,9 @@ async function init() {
   setupStreak().catch((error) => console.error("Could not load streak:", error));
   mistakes()
     .then((list) => { $("mistake-count").textContent = list.length ? `${plural(list.length, "question")} to revise` : "Nothing to revise yet"; })
+    .catch(() => {});
+  reviewDue()
+    .then((list) => { $("review-count").textContent = list.length ? `${plural(list.length, "question")} due today` : "Nothing due today"; })
     .catch(() => {});
   listBookmarks()
     .then((list) => { $("bookmark-count").textContent = list.length ? `${plural(list.length, "saved question")}` : "Tap ☆ on a question to save it"; })

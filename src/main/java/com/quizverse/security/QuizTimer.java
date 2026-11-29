@@ -29,7 +29,14 @@ public class QuizTimer {
     /** Slack for slow networks and the auto-submit at zero. */
     public static final long GRACE_MILLIS = 90_000;
 
-    public record Start(String quizKey, long startMillis) {}
+    /**
+     * {@code extraTime}: the candidate chose a longer time limit (a third more, as RRB exams give eligible
+     * candidates). Such a result is never ranked.
+     */
+    public record Start(String quizKey, long startMillis, boolean extraTime) {}
+
+    /** Extra time is a third more time: 90 minutes becomes 120, as for RRB exams with a scribe. */
+    static final double EXTRA_TIME_FACTOR = 4.0 / 3.0;
 
     private final byte[] key;
     private final Clock clock;
@@ -47,17 +54,29 @@ public class QuizTimer {
     }
 
     public String start(String quizKey) {
-        String body = quizKey + "|" + clock.millis();
+        return start(quizKey, false);
+    }
+
+    /** A start token. Extra time adds a signed "x" field, so the choice can't be changed afterwards. */
+    public String start(String quizKey, boolean extraTime) {
+        String body = quizKey + "|" + clock.millis() + (extraTime ? "|x" : "");
         return encode(body) + "." + sign("start|" + body);
+    }
+
+    /** The time limit in minutes, with extra time when the start has it. */
+    public int limitMinutes(int minutes, boolean extraTime) {
+        return extraTime ? (int) Math.round(minutes * EXTRA_TIME_FACTOR) : minutes;
     }
 
     /** The start in a token this server signed, or null. */
     public Start readStart(String token) {
         String body = verify(token, "start|");
         if (body == null) return null;
+        boolean extra = body.endsWith("|x");
+        if (extra) body = body.substring(0, body.length() - 2);
         int bar = body.lastIndexOf('|');
         try {
-            return new Start(body.substring(0, bar), Long.parseLong(body.substring(bar + 1)));
+            return new Start(body.substring(0, bar), Long.parseLong(body.substring(bar + 1)), extra);
         } catch (RuntimeException e) {
             return null;
         }
@@ -66,7 +85,7 @@ public class QuizTimer {
     /** True when now is within the quiz's time (plus grace) from the start. */
     public boolean onTime(Start start, int minutes) {
         long elapsed = clock.millis() - start.startMillis();
-        return elapsed >= 0 && elapsed <= minutes * 60_000L + GRACE_MILLIS;
+        return elapsed >= 0 && elapsed <= limitMinutes(minutes, start.extraTime()) * 60_000L + GRACE_MILLIS;
     }
 
     public String receipt(String quizKey, long startMillis, List<Integer> chosen) {

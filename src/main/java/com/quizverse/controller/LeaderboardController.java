@@ -62,6 +62,43 @@ public class LeaderboardController {
     /** {@code you} is the viewer's own row even when it is outside the top 50 (null when not on the board). */
     public record Board(String title, String quiz, int players, List<Row> top, Row you) {}
 
+    /** Each user's best verified attempt on one quiz or mock, best first. Shared by the board and the standing. */
+    private List<QuizAttempt> rankedBest(String key) {
+        String[] p = key.split("/");
+        String kind = "mock".equals(p[2]) ? "mock" : "exam";
+        Map<Long, QuizAttempt> best = new HashMap<>();
+        for (QuizAttempt a : attempts.verifiedFor(kind, p[0], p[1], p[2], p[3], Integer.parseInt(p[4]))) {
+            best.merge(a.getUser().getId(), a, (x, y) -> BY_RESULT.compare(x, y) <= 0 ? x : y);
+        }
+        return best.values().stream().sorted(BY_RESULT).toList();
+    }
+
+    /**
+     * Your place on one quiz: rank, and the share of other players you beat (roadmap N7). Only the viewer's own
+     * numbers; no other player's name or score. {@code betterThanPercent} is null with fewer than two players.
+     */
+    public record Standing(int players, Integer rank, Double score, Double maxMarks, Integer betterThanPercent) {}
+
+    @GetMapping("/api/leaderboards/standing")
+    @Transactional(readOnly = true)
+    public ResponseEntity<?> standing(@RequestParam String key, Principal principal) {
+        if (catalog.find(key) == null) {
+            return ResponseEntity.status(HttpStatus.NOT_FOUND).body(Map.of("error", "Quiz not found."));
+        }
+        List<QuizAttempt> ranked = rankedBest(key);
+        Long viewer = viewerId(principal);
+        for (int i = 0; i < ranked.size(); i++) {
+            QuizAttempt a = ranked.get(i);
+            if (a.getUser().getId().equals(viewer)) {
+                int rank = i + 1;
+                int below = ranked.size() - rank;
+                Integer pct = ranked.size() > 1 ? (int) Math.round(100.0 * below / (ranked.size() - 1)) : null;
+                return ResponseEntity.ok(new Standing(ranked.size(), rank, a.getScore(), a.getMaxMarks(), pct));
+            }
+        }
+        return ResponseEntity.ok(new Standing(ranked.size(), null, null, null, null));
+    }
+
     @GetMapping("/api/leaderboards/quiz")
     @Transactional(readOnly = true)
     public ResponseEntity<?> quiz(@RequestParam String key, Principal principal) {
@@ -69,13 +106,7 @@ public class LeaderboardController {
         if (quiz == null) {
             return ResponseEntity.status(HttpStatus.NOT_FOUND).body(Map.of("error", "Quiz not found."));
         }
-        String[] p = key.split("/");
-        String kind = "mock".equals(p[2]) ? "mock" : "exam";
-        Map<Long, QuizAttempt> best = new HashMap<>();
-        for (QuizAttempt a : attempts.verifiedFor(kind, p[0], p[1], p[2], p[3], Integer.parseInt(p[4]))) {
-            best.merge(a.getUser().getId(), a, (x, y) -> BY_RESULT.compare(x, y) <= 0 ? x : y);
-        }
-        List<QuizAttempt> ranked = best.values().stream().sorted(BY_RESULT).toList();
+        List<QuizAttempt> ranked = rankedBest(key);
         Long viewer = viewerId(principal);
         List<Row> rows = new ArrayList<>();
         for (int i = 0; i < ranked.size(); i++) {
