@@ -180,6 +180,24 @@ class ServerScoringTests {
 		mvc.perform(get("/api/leaderboards/weekly"))
 				.andExpect(status().isOk())
 				.andExpect(jsonPath("$.top[0].name").value("Ravi"));
+		// Standing (N7): Ravi is first and beats the one other player; Asha is second and beats nobody.
+		mvc.perform(get("/api/leaderboards/standing").param("key", QUIZ).session(ravi))
+				.andExpect(jsonPath("$.players").value(2))
+				.andExpect(jsonPath("$.rank").value(1))
+				.andExpect(jsonPath("$.betterThanPercent").value(100));
+		mvc.perform(get("/api/leaderboards/standing").param("key", QUIZ).session(asha))
+				.andExpect(jsonPath("$.rank").value(2))
+				.andExpect(jsonPath("$.betterThanPercent").value(0));
+		// Signed out: the size of the field, but no rank.
+		mvc.perform(get("/api/leaderboards/standing").param("key", QUIZ))
+				.andExpect(jsonPath("$.players").value(2))
+				.andExpect(jsonPath("$.rank").value(org.hamcrest.Matchers.nullValue()));
+		mvc.perform(get("/api/leaderboards/standing").param("key", "java/practice/java/x/0")).andExpect(status().isNotFound());
+		// Review schedule (N1): Ravi answered everything right today, so nothing is due yet.
+		mvc.perform(get("/api/me/review").session(ravi))
+				.andExpect(status().isOk())
+				.andExpect(jsonPath("$").isArray())
+				.andExpect(jsonPath("$.length()").value(0));
 
 		// Hiding the name.
 		mvc.perform(put("/api/me/leaderboard").session(ravi).with(csrf()).contentType(MediaType.APPLICATION_JSON)
@@ -333,6 +351,22 @@ class ServerScoringTests {
 			assertTrue(java.util.Collections.disjoint(clerk,
 					catalog.ids(catalog.find("rrb-po/prelims/quantitative-aptitude/easy/" + n))));
 		}
+	}
+
+	@Test
+	void extraTimeGivesTheLongerLimitButNoReceipt() throws Exception {
+		int minutes = catalog.find(QUIZ).minutes();
+		JsonNode start = call("/api/quiz/start", java.util.Map.of("quiz", QUIZ, "extraTime", true));
+		assertEquals((int) Math.round(minutes * 4.0 / 3.0), start.get("minutes").asInt());
+		// Plain start keeps the normal limit.
+		assertEquals(minutes, call("/api/quiz/start", java.util.Map.of("quiz", QUIZ)).get("minutes").asInt());
+		// Submitted within the extra-time limit: on time, but it gets no receipt, so it can't be ranked.
+		ObjectNode submit = json.createObjectNode().put("quiz", QUIZ).put("startToken", start.get("startToken").asText());
+		ArrayNode chosen = submit.putArray("chosen");
+		catalog.answers(catalog.find(QUIZ)).forEach(a -> chosen.add(a));
+		JsonNode res = call("/api/quiz/submit", submit);
+		assertTrue(res.get("onTime").asBoolean());
+		assertTrue(res.get("receipt") == null || res.get("receipt").isNull(), "extra time is never ranked");
 	}
 
 	@Test

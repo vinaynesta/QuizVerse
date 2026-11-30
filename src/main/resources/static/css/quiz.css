@@ -313,3 +313,23 @@
 .lang-toggle { font: inherit; font-size: 0.85rem; font-weight: 700; padding: 5px 12px; border-radius: 10px; border: 2px solid var(--primary-line); background: var(--field-bg); color: var(--primary-text); cursor: pointer; }
 .lang-toggle[hidden] { display: none; }
 [lang="hi"] { font-family: 'Noto Sans Devanagari', 'Nirmala UI', 'Mangal', 'Kohinoor Devanagari', system-ui, sans-serif; }
+
+/* Attempt-strategy report on the result screen (strategy.js). */
+.strategy { margin: 18px 0 8px; }
+.strategy h3 { margin: 0 0 8px; }
+.strategy-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 10px; }
+.strategy-cell { border: 1px solid var(--border, #d0d7de); border-radius: 8px; padding: 10px; text-align: center; }
+.strategy-cell b { display: block; font-size: 1.3rem; }
+.strategy-cell span { font-size: 0.85rem; }
+.strategy-cell.right { border-color: #2da44e; }
+.strategy-cell.wrong { border-color: #cf222e; }
+.strategy-note, .strategy-tip { margin: 8px 0 0; font-size: 0.9rem; }
+
+/* Extra-time option on the start screen (N24). */
+.extra-time { display: flex; align-items: center; gap: 8px; margin: 12px 0; font-size: 0.95rem; }
+.extra-time[hidden] { display: none; }
+
+/* People who ask their device to reduce motion don't get the pulsing timer (N24). */
+@media (prefers-reduced-motion: reduce) {
+  #timer.warning { animation: none; }
+}

@@ -108,10 +108,12 @@ export const confirmPasswordReset = (token, newPassword) =>
 export const setEmailPreferences = (reminders, weekly) =>
   api("/api/me/email-preferences", { method: "PUT", body: { reminders, weekly } });
 export const unsubscribe = (token) => api(`/api/email/unsubscribe?token=${encodeURIComponent(token)}`, { method: "POST" });
-export const startServerQuiz = (quiz) => api("/api/quiz/start", { method: "POST", body: { quiz } });
+export const startServerQuiz = (quiz, extraTime = false) =>
+  api("/api/quiz/start", { method: "POST", body: extraTime ? { quiz, extraTime: true } : { quiz } });
 export const submitServerQuiz = (quiz, startToken, chosen) =>
   api("/api/quiz/submit", { method: "POST", body: { quiz, startToken, chosen } });
 export const quizLeaderboard = (key) => api(`/api/leaderboards/quiz?key=${encodeURIComponent(key)}`);
+export const quizStanding = (key) => api(`/api/leaderboards/standing?key=${encodeURIComponent(key)}`);
 export const weeklyLeaderboard = () => api("/api/leaderboards/weekly");
 export const setLeaderboardHidden = (hidden) => api("/api/me/leaderboard", { method: "PUT", body: { hidden } });
 export const listContests = () => api("/api/contests");
@@ -138,6 +140,7 @@ export const topicStats = () => api("/api/me/topics");
 export const streak = () => api("/api/me/streak");
 export const setDailyGoal = (goal) => api("/api/me/goal", { method: "PUT", body: { goal } });
 export const mistakes = () => api("/api/me/mistakes");
+export const reviewDue = () => api("/api/me/review");
 export const listBookmarks = () => api("/api/me/bookmarks");
 export const addBookmark = (questionId) => api(`/api/me/bookmarks/${questionId}`, { method: "PUT" });
 export const removeBookmark = (questionId) => api(`/api/me/bookmarks/${questionId}`, { method: "DELETE" });

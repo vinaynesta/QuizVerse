@@ -1,9 +1,10 @@
 import {
-  addBookmark, createChallenge, currentUser, listBookmarks, mistakes, removeBookmark, reportQuestion, saveAttempt,
-  startServerQuiz, streak, submitServerQuiz,
+  addBookmark, createChallenge, currentUser, listBookmarks, mistakes, removeBookmark, reportQuestion, reviewDue, saveAttempt,
+  startServerQuiz, streak, submitServerQuiz, quizStanding,
 } from "./api.js";
 import { storeOfflineAttempt, storePendingAttempt } from "./pending.js";
 import { shareResult } from "./share.js";
+import { attemptStrategy, strategyTips } from "./strategy.js";
 import {
   dailyQuestions, groupSetupHtml, istToday, loadTopicPool, questionsById, shuffled, techDailyQuestions,
 } from "./questions.js";
@@ -11,13 +12,16 @@ import {
 // Two kinds of quiz share this page:
 //  - exam quizzes from index.json: quiz.html?exam=..&stage=..&section=..&level=..&quiz=N
 //  - full mock tests: quiz.html?exam=..&stage=..&level=..&mock=N (quiz N of every section of the stage, in a row)
-//  - practice sets: quiz.html?practice=revise | bookmarks | custom | daily | tech-daily
+//  - practice sets: quiz.html?practice=revise | review | bookmarks | custom | daily | tech-daily
 //    (custom also has topics, level, count, minutes)
 // Exam quizzes and mocks opened from a friend's challenge link also carry &challenge=CODE.
 // Timed exam quizzes and mocks have no answers in their JSON: the server scores them (POST /api/quiz/submit)
 // and sends the answer key back for the review, plus a receipt that ranks the result on leaderboards.
 const params = new URLSearchParams(window.location.search);
 const practiceKind = params.get("practice");
+/** Retry wrong answers (roadmap N4): answers stay hidden until the whole set is submitted. */
+const blindRetry = practiceKind === "retry";
+const RETRY_KEY = "quizverse-retry";
 const examId = params.get("exam");
 const stageId = params.get("stage");
 const sectionId = params.get("section");
@@ -49,6 +53,8 @@ let seconds = []; // time spent on each question
 let current = 0;
 let timerId = null;
 let remaining = 0;
+/** The candidate chose a third more time for this timed quiz (not ranked). */
+let extraTime = false;
 let endAt = 0; // epoch ms when the timer runs out
 let shownAt = 0; // when the current question was shown, for seconds[]
 let finished = false;
@@ -61,7 +67,8 @@ let lang = (() => { try { return localStorage.getItem(LANG_KEY) === "hi" ? "hi" 
 
 const $ = (id) => document.getElementById(id);
 const minutes = () =>
-  (mock ? mock.sections[secIdx].section.minutes : practice ? practice.minutes : section && section.minutes) || 0;
+  Math.round(((mock ? mock.sections[secIdx].section.minutes : practice ? practice.minutes : section && section.minutes) || 0)
+    * (extraTime ? 4 / 3 : 1));
 const timed = () => minutes() > 0;
 /** Exam quizzes and mocks with a time limit: answers live on the server. Java practice files still carry them. */
 const serverScored = () => !practice && (Boolean(mock) || timed());
@@ -145,7 +152,7 @@ function saveProgress() {
   if (finished) return;
   try {
     localStorage.setItem(PROGRESS_KEY, JSON.stringify({
-      key: quizKey(), endAt, current, answers, marked, visited, seconds, secIdx, sectionUsed, startToken,
+      key: quizKey(), endAt, current, answers, marked, visited, seconds, secIdx, sectionUsed, startToken, extraTime,
       // Practice sets are random, so keep the exact questions to resume the same set.
       questionIds: practice ? questions.map((q) => q.id) : null,
     }));
@@ -236,14 +243,26 @@ async function loadPractice() {
   if (practiceKind === "custom") return loadCustom();
   if (practiceKind === "daily") return loadDaily();
   if (practiceKind === "tech-daily") return loadTechDaily();
-  if (practiceKind !== "revise" && practiceKind !== "bookmarks") {
+  if (practiceKind !== "revise" && practiceKind !== "bookmarks" && practiceKind !== "review" && practiceKind !== "retry") {
     showStartError("Quiz not found");
     return null;
+  }
+  if (practiceKind === "retry") {
+    // Built on the results screen; questions come from the cached topic pools, so no login is needed.
+    let retryIds = [];
+    try { retryIds = JSON.parse(sessionStorage.getItem(RETRY_KEY) || "[]"); } catch { retryIds = []; }
+    const retryQs = await questionsById(retryIds);
+    if (retryQs.length === 0) {
+      showStartError("Nothing to retry", 'Finish a quiz and pick "Retry wrong answers" on its results. <a href="index.html">Take a quiz</a>.');
+      return null;
+    }
+    return { title: "Retry wrong answers", minutes: 0, questions: shuffled(retryQs),
+      description: `${retryQs.length} question${retryQs.length > 1 ? "s" : ""} you got wrong. Answers stay hidden until you submit.` };
   }
   if (!user) {
     const next = encodeURIComponent(`quiz.html?practice=${practiceKind}`);
     showStartError("Log in to practise", `<a href="login.html?next=${next}">Log in</a> to see your ${
-      practiceKind === "revise" ? "mistakes" : "bookmarks"}.`);
+      practiceKind === "revise" ? "mistakes" : practiceKind === "review" ? "review list" : "bookmarks"}.`);
     return null;
   }
   const resume = loadProgress();
@@ -252,16 +271,27 @@ async function loadPractice() {
     ids = resume.questionIds;
   } else if (practiceKind === "revise") {
     ids = shuffled((await mistakes()).map((m) => m.questionId)).slice(0, PRACTICE_MAX);
+  } else if (practiceKind === "review") {
+    // Most overdue first (the server sorts by due date), so nothing waits longest.
+    ids = (await reviewDue()).map((r) => r.questionId).slice(0, PRACTICE_MAX);
   } else {
     ids = shuffled((await listBookmarks()).map((b) => b.questionId)).slice(0, PRACTICE_MAX);
   }
   const qs = await questionsById(ids);
   if (qs.length === 0) {
+    if (practiceKind === "review") {
+      showStartError("Nothing due today", 'Questions come back here on a schedule: one day after a miss, then longer each time you get them right. <a href="index.html">Take a quiz</a>.');
+      return null;
+    }
     showStartError(practiceKind === "revise" ? "No mistakes to revise" : "No bookmarks yet",
       practiceKind === "revise"
         ? 'Questions you get wrong or skip show up here until you get them right. <a href="index.html">Take a quiz</a>.'
         : 'Tap the ☆ on any question to save it here. <a href="index.html">Take a quiz</a>.');
     return null;
+  }
+  if (practiceKind === "review") {
+    return { title: "Due for review", minutes: 0, questions: qs,
+      description: `${qs.length} question${qs.length > 1 ? "s" : ""} due today. Right answers push a question further out; a miss brings it back tomorrow.` };
   }
   return practiceKind === "revise"
     ? { title: "Revise mistakes", minutes: 0, questions: qs,
@@ -339,6 +369,8 @@ async function loadTechDaily() {
 }
 
 let negativeMarking = 0.25;
+/** Below this many players the result shows a rank instead of a percentile. */
+const STANDING_MIN_PLAYERS = 10;
 /** "1/3" reads better than 0.333; quarters stay as 0.25. */
 const penaltyText = () => (Math.abs(negativeMarking - 1 / 3) < 1e-9 ? "1/3" : String(negativeMarking));
 
@@ -377,6 +409,7 @@ function renderStart() {
       : "Untimed practice. You see the answer after each question.";
   }
   $("start-info").textContent = info;
+  $("extra-time-row").hidden = !(timed() && !practice);
   const resume = loadProgress();
   // A mock is always resumable: sections whose time ran out are skipped when it restarts.
   const resumable = resume && (mock || !timed() || resume.endAt > Date.now());
@@ -420,6 +453,9 @@ async function startQuiz() {
   }
   const resume = loadProgress();
   const ok = resume && resume.answers && resume.answers.length === questions.length;
+  // A resumed quiz keeps the choice it was started with; a new one takes it from the checkbox.
+  extraTime = ok && resume.extraTime !== undefined ? Boolean(resume.extraTime)
+    : Boolean(timed() && !practice && $("extra-time") && $("extra-time").checked);
   answers = ok ? resume.answers : questions.map(() => null);
   marked = ok && resume.marked ? resume.marked : questions.map(() => false);
   visited = ok && resume.visited ? resume.visited : questions.map(() => false);
@@ -432,7 +468,7 @@ async function startQuiz() {
   startToken = ok && resume.startToken ? resume.startToken : null;
   if (serverScored() && !startToken) {
     // Offline or a server error: the quiz still runs; it just won't be ranked.
-    startToken = await startServerQuiz(serverKey()).then((r) => r.startToken).catch(() => null);
+    startToken = await startServerQuiz(serverKey(), extraTime).then((r) => r.startToken).catch(() => null);
   }
   $("loading-spinner").style.display = "none";
   $("start-screen").style.display = "none";
@@ -478,7 +514,21 @@ function updateTimer() {
   const el = $("timer");
   el.textContent = `${m}:${s}`;
   el.classList.toggle("warning", remaining <= 60);
+  announceTimeWarning();
   if (remaining <= 0) endSection();
+}
+
+/** Says "5 minutes left" and "1 minute left" once each, for screen readers (roadmap N24). */
+const announcedWarnings = new Set();
+function announceTimeWarning() {
+  for (const [at, text] of [[300, "5 minutes left"], [60, "1 minute left"]]) {
+    const key = `${endAt}:${at}`; // each section of a mock has its own end time, so its own warnings
+    if (remaining <= at && remaining > 0 && !announcedWarnings.has(key)) {
+      announcedWarnings.add(key);
+      const el = $("time-announce");
+      if (el) el.textContent = text;
+    }
+  }
 }
 
 /** A mock moves on to its next section when one ends; otherwise (or after the last section) the quiz is over. */
@@ -536,7 +586,7 @@ function optionsHtml(q, selected) {
   return q.options
     .map(
       (opt, i) =>
-        `<div class="option${selected === i ? " selected" : ""}" data-index="${i}" role="button" tabindex="0">${escapeHtml(opt)}</div>`
+        `<div class="option${selected === i ? " selected" : ""}" data-index="${i}" role="button" tabindex="0" aria-pressed="${selected === i}">${escapeHtml(opt)}</div>`
     )
     .join("");
 }
@@ -585,7 +635,7 @@ function showQuestion() {
   const star = $("bookmark-button");
   if (star) star.addEventListener("click", toggleBookmark);
   $("report-button").addEventListener("click", openReport);
-  if (timed()) {
+  if (timed() || blindRetry) {
     showNav();
   } else if (answers[current] !== null) {
     revealPractice();
@@ -659,8 +709,8 @@ function selectOption(i) {
   if (finished) return;
   const q = questions[current];
   if (i < 0 || i >= q.options.length) return;
-  if (timed()) {
-    // Exam mode: answers can be changed; clicking the chosen option again clears it.
+  if (timed() || blindRetry) {
+    // Exam mode (and a retry, which hides answers until the end): answers can be changed; clicking the chosen option again clears it.
     answers[current] = answers[current] === i ? null : i;
     document.querySelectorAll(".option").forEach((opt, k) =>
       opt.classList.toggle("selected", answers[current] === k)
@@ -835,6 +885,25 @@ async function finish() {
   }
   clearProgress();
   showResults(thisSectionSecs);
+  showStanding();
+}
+
+/**
+ * Your place among everyone with a verified result on this quiz (roadmap N7). Shown only for ranked results, and
+ * the percentage only once there are enough players for it to mean something.
+ */
+async function showStanding() {
+  if (!receipt || !serverScored()) return;
+  try {
+    const s = await quizStanding(serverKey());
+    const el = $("standing");
+    if (!el || !s.rank) return;
+    el.textContent = s.players < STANDING_MIN_PLAYERS
+      ? `Rank ${s.rank} of ${s.players} players so far.`
+      : `You scored better than ${s.betterThanPercent}% of ${s.players} players on this quiz.`;
+  } catch (error) {
+    console.error("Standing unavailable:", error);
+  }
 }
 
 /**
@@ -930,6 +999,24 @@ function showResults(thisSectionSecs) {
     .join("");
   const pct = Math.max(0, Math.min(100, (score / maxMarks) * 100));
   const mins = Math.floor(usedSecs / 60);
+  const strategy = attemptStrategy(answers, questions.map((q) => q.answer), seconds);
+  const tips = strategyTips(strategy);
+  const wrongIds = questions.filter((q, i) => answers[i] !== null && answers[i] !== q.answer).map((q) => q.id);
+  const retryHtml = practiceKind !== "retry" && wrongIds.length
+    ? `<button type="button" id="retry-button" class="share-button">Retry ${wrongIds.length} wrong answer${wrongIds.length > 1 ? "s" : ""}</button>`
+    : "";
+  const strategyHtml = attempted ? `
+      <section class="strategy" aria-labelledby="strategy-title">
+        <h3 id="strategy-title">Attempt strategy</h3>
+        <div class="strategy-grid">
+          <div class="strategy-cell right"><b>${strategy.counts.correctFast}</b><span>Correct, quick</span></div>
+          <div class="strategy-cell"><b>${strategy.counts.correctSlow}</b><span>Correct, slow</span></div>
+          <div class="strategy-cell wrong"><b>${strategy.counts.wrong}</b><span>Wrong (${fmtTime(strategy.times.wrong)})</span></div>
+          <div class="strategy-cell skipped"><b>${strategy.counts.skipped}</b><span>Skipped</span></div>
+        </div>
+        <p class="strategy-note">Quick means at or under ${strategy.medianCorrectSeconds}s, the typical time for your correct answers here.</p>
+        ${tips.map((t) => `<p class="strategy-tip">${escapeHtml(t)}</p>`).join("")}
+      </section>` : "";
   const avgSecs = attempted ? Math.round(
     questions.reduce((sum, _, i) => sum + (answers[i] !== null ? seconds[i] : 0), 0) / attempted) : 0;
   $("question-container").innerHTML = `
@@ -946,14 +1033,17 @@ function showResults(thisSectionSecs) {
         <div class="stat"><b>${attempted ? ((correct / attempted) * 100).toFixed(0) : 0}%</b><span>Accuracy</span></div>
         ${timed() ? `<div class="stat"><b>${mins}m ${usedSecs % 60}s</b><span>Time used</span></div>` : ""}
         <div class="stat"><b>${avgSecs}s</b><span>Avg per answer</span></div>
-      </div>${cutoffHtml}${breakdown}
+      </div>${cutoffHtml}${breakdown}${strategyHtml}
       <p id="save-status" class="save-status"></p>
       ${serverScored() ? `<p class="save-status">${receipt ? "Scored on the server: this result counts for the leaderboard."
+        : extraTime ? "Not ranked: you chose extra time."
         : "Not ranked: this quiz wasn't timed by the server (offline, or the time limit passed)."}
-        <a href="leaderboard.html?quiz=${encodeURIComponent(serverKey())}">See the leaderboard</a></p>` : ""}
+        <a href="leaderboard.html?quiz=${encodeURIComponent(serverKey())}">See the leaderboard</a></p>
+        <p id="standing" class="standing-line"></p>` : ""}
       ${challengeCode ? `<p class="challenge-note"><a href="challenge.html?code=${encodeURIComponent(challengeCode)}">See how you did against your friend</a></p>` : ""}
       <div class="result-actions">
         <button type="button" id="share-button" class="share-button">Share result</button>
+        ${retryHtml}
         ${!practice && !challengeCode ? '<button type="button" id="challenge-button" class="share-button" hidden>Challenge a friend</button>' : ""}
       </div>
       <p id="challenge-status" class="save-status"></p>
@@ -964,6 +1054,13 @@ function showResults(thisSectionSecs) {
     accuracy: attempted ? Math.round((correct / attempted) * 100) : 0, streak: 0,
   };
   $("share-button").addEventListener("click", () => onShare(shareData));
+  const retryButton = $("retry-button");
+  if (retryButton) {
+    retryButton.addEventListener("click", () => {
+      sessionStorage.setItem(RETRY_KEY, JSON.stringify(wrongIds));
+      window.location.href = "quiz.html?practice=retry";
+    });
+  }
   $("question-container").querySelectorAll(".review-bookmark").forEach((b) =>
     b.addEventListener("click", () => toggleReviewBookmark(b)));
   $("question-container").querySelectorAll(".review-report").forEach((b) =>
