@@ -1,0 +1,3092 @@
+[
+ {
+  "topic": "seating-arrangement",
+  "question": "5 friends Kiran, Lata, Omkar, Rahul, Yash sit in a straight row facing north. Yash sits at the extreme right end. Omkar sits somewhere between Kiran and Lata. Kiran sits somewhere to the left of Omkar. Exactly one person sits between Omkar and Lata.\nWho sits at the extreme left end?",
+  "options": [
+   "Rahul",
+   "Omkar",
+   "Kiran",
+   "Lata"
+  ],
+  "answer": 2,
+  "explanation": "Start with the clues that fix a position (ends, 'immediately left of'), then place the rest.\n• Yash sits at the extreme right end.\n• Omkar sits somewhere between Kiran and Lata.\n• Kiran sits somewhere to the left of Omkar.\n• Exactly one person sits between Omkar and Lata.\nOnly one order satisfies every clue, left to right: Kiran, Omkar, Rahul, Lata, Yash.\nWho sits at the extreme left end? Kiran."
+ },
+ {
+  "topic": "direction-sense",
+  "question": "A person starts walking towards West and covers 4 km, then turns right and walks 3 km, then turns left and walks 12 km, then turns left and walks 3 km. How far and in which direction is the person from the starting point?",
+  "options": [
+   "16 km North",
+   "16 km South-East",
+   "15 km West",
+   "16 km West"
+  ],
+  "answer": 3,
+  "explanation": "Use east as +x and north as +y. 4 km West: (-4, 0).\nTurn right to face North, 3 km: (-4, 3).\nTurn left to face West, 12 km: (-16, 3).\nTurn left to face South, 3 km: (-16, 0).\nNet: 16 km west, 0 km north.\nSo 16 km West."
+ },
+ {
+  "topic": "seating-arrangement",
+  "question": "5 friends Farah, Jaya, Kiran, Tarun, Zoya sit in a straight row facing north. Farah sits immediately to the left of Kiran. Tarun sits immediately to the left of Jaya. Zoya sits somewhere between Jaya and Kiran. Tarun and Zoya are not neighbours.\nWho sits second from the left end?",
+  "options": [
+   "Kiran",
+   "Jaya",
+   "Farah",
+   "Zoya"
+  ],
+  "answer": 1,
+  "explanation": "Start with the clues that fix a position (ends, 'immediately left of'), then place the rest.\n• Farah sits immediately to the left of Kiran.\n• Tarun sits immediately to the left of Jaya.\n• Zoya sits somewhere between Jaya and Kiran.\n• Tarun and Zoya are not neighbours.\nOnly one order satisfies every clue, left to right: Tarun, Jaya, Zoya, Farah, Kiran.\nWho sits second from the left end? Jaya."
+ },
+ {
+  "topic": "inequality",
+  "question": "Statements: M = X < R ≤ K ≤ V\nConclusions:\nI. V > R\nII. V ≥ X",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 1,
+  "explanation": "Read the chain M = X < R ≤ K ≤ V from V to R and from V to X. A mix of > and < (or ≥ and ≤) between two letters breaks the link.\nI: V > R can fail (e.g. V = 1, R = 1 fits every statement), so it does not follow.\nII: V ≥ X always holds in the chain, so it follows.\nAnswer: Only conclusion II follows."
+ },
+ {
+  "topic": "seating-arrangement",
+  "question": "5 friends Deepa, Farah, Kiran, Varun, Wasim sit in a straight row facing north. Deepa sits immediately to the left of Farah. Wasim sits somewhere to the left of Farah. Kiran and Deepa are not neighbours. Kiran and Farah are not neighbours. Deepa sits somewhere between Kiran and Varun. Farah sits somewhere between Kiran and Varun. Kiran sits somewhere to the left of Varun.\nWho sits at the extreme right end?",
+  "options": [
+   "Farah",
+   "Varun",
+   "Deepa",
+   "Wasim"
+  ],
+  "answer": 1,
+  "explanation": "Start with the clues that fix a position (ends, 'immediately left of'), then place the rest.\n• Deepa sits immediately to the left of Farah.\n• Wasim sits somewhere to the left of Farah.\n• Kiran and Deepa are not neighbours.\n• Kiran and Farah are not neighbours.\n• Deepa sits somewhere between Kiran and Varun.\n• Farah sits somewhere between Kiran and Varun.\n• Kiran sits somewhere to the left of Varun.\nOnly one order satisfies every clue, left to right: Kiran, Wasim, Deepa, Farah, Varun.\nWho sits at the extreme right end? Varun."
+ },
+ {
+  "topic": "inequality",
+  "question": "Statements: J ≤ M > X < Z > N\nConclusions:\nI. N ≥ M\nII. X ≤ N",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 3,
+  "explanation": "Read the chain J ≤ M > X < Z > N from N to M and from X to N. A mix of > and < (or ≥ and ≤) between two letters breaks the link.\nI: N ≥ M can fail (e.g. N = 0, M = 1 fits every statement), so it does not follow.\nII: X ≤ N can fail (e.g. X = 1, N = 0 fits every statement), so it does not follow.\nAnswer: Neither conclusion I nor II follows."
+ },
+ {
+  "topic": "syllogism",
+  "question": "Statements: No keys is trees. No trees is books. Some books are not keys.\nConclusions:\nI. Some keys are trees.\nII. No trees is books.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 1,
+  "explanation": "Draw the statements as Venn diagrams: No keys is trees. No trees is books. Some books are not keys.\nConclusion I (Some keys are trees.) fails in at least one possible diagram, so it does not follow.\nConclusion II (No trees is books.) is true in every diagram the statements allow, so it follows.\nAnswer: Only conclusion II follows."
+ },
+ {
+  "topic": "inequality",
+  "question": "Statements: K = B ≤ X ≤ A < Q\nConclusions:\nI. A ≥ K\nII. X = Q",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 0,
+  "explanation": "Read the chain K = B ≤ X ≤ A < Q from A to K and from X to Q. A mix of > and < (or ≥ and ≤) between two letters breaks the link.\nI: A ≥ K always holds in the chain, so it follows.\nII: X = Q can fail (e.g. X = 0, Q = 1 fits every statement), so it does not follow.\nAnswer: Only conclusion I follows."
+ },
+ {
+  "topic": "direction-sense",
+  "question": "A person starts walking towards South and covers 9 km, then turns left and walks 6 km, then turns right and walks 11 km, then turns right and walks 8 km. In which direction is the person now with respect to the starting point?",
+  "options": [
+   "North-East",
+   "South-West",
+   "South-East",
+   "East"
+  ],
+  "answer": 1,
+  "explanation": "Use east as +x and north as +y. 9 km South: (0, -9).\nTurn left to face East, 6 km: (6, -9).\nTurn right to face South, 11 km: (6, -20).\nTurn right to face West, 8 km: (-2, -20).\nNet: 2 km west, 20 km south.\nSo the person is to the South-West of the start."
+ },
+ {
+  "topic": "syllogism",
+  "question": "Statements: Some clocks are not flowers. Some flowers are boxes. Some clocks are boxes.\nConclusions:\nI. Some clocks are flowers.\nII. All boxes are clocks.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 3,
+  "explanation": "Draw the statements as Venn diagrams: Some clocks are not flowers. Some flowers are boxes. Some clocks are boxes.\nConclusion I (Some clocks are flowers.) fails in at least one possible diagram, so it does not follow.\nConclusion II (All boxes are clocks.) fails in at least one possible diagram, so it does not follow.\nAnswer: Neither conclusion I nor II follows."
+ },
+ {
+  "topic": "inequality",
+  "question": "Statements: R > Y ≥ P ≥ M = D\nConclusions:\nI. D ≤ M\nII. P ≥ M",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 4,
+  "explanation": "Read the chain R > Y ≥ P ≥ M = D from D to M and from P to M. A mix of > and < (or ≥ and ≤) between two letters breaks the link.\nI: D ≤ M always holds in the chain, so it follows.\nII: P ≥ M always holds in the chain, so it follows.\nAnswer: Both conclusions I and II follow."
+ },
+ {
+  "topic": "ranking",
+  "question": "In a class of 42 students, Lata ranks 24th from the top. What is the rank from the bottom?",
+  "options": [
+   "28",
+   "18",
+   "19",
+   "24"
+  ],
+  "answer": 2,
+  "explanation": "23 students are above, so 42 − 24 = 18 are below.\nRank from the bottom = 18 + 1 = 19."
+ },
+ {
+  "topic": "syllogism",
+  "question": "Statements: Some hills are not bags. No bags is tables. Some bags are not hills.\nConclusions:\nI. All tables are hills.\nII. Some bags are not hills.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 1,
+  "explanation": "Draw the statements as Venn diagrams: Some hills are not bags. No bags is tables. Some bags are not hills.\nConclusion I (All tables are hills.) fails in at least one possible diagram, so it does not follow.\nConclusion II (Some bags are not hills.) is true in every diagram the statements allow, so it follows.\nAnswer: Only conclusion II follows."
+ },
+ {
+  "topic": "number-series",
+  "question": "Find the missing number: 12, 31, 68, 129, 220, ?, 516",
+  "options": [
+   "344",
+   "520",
+   "330",
+   "347"
+  ],
+  "answer": 3,
+  "explanation": "Each term = n³ + 4 for n = 2, 3, …\nSo the missing term is 347.\nFull series: 12, 31, 68, 129, 220, 347, 516."
+ },
+ {
+  "topic": "seating-arrangement",
+  "question": "5 friends Bhavna, Hema, Jaya, Kiran, Neha sit in a straight row facing north. Bhavna sits immediately to the left of Neha. Exactly one person sits between Neha and Hema. Bhavna sits somewhere between Jaya and Kiran. Jaya sits somewhere to the left of Bhavna. Jaya and Hema are not neighbours.\nWho sits immediately to the right of Neha?",
+  "options": [
+   "Bhavna",
+   "Neha",
+   "Jaya",
+   "Kiran"
+  ],
+  "answer": 3,
+  "explanation": "Start with the clues that fix a position (ends, 'immediately left of'), then place the rest.\n• Bhavna sits immediately to the left of Neha.\n• Exactly one person sits between Neha and Hema.\n• Bhavna sits somewhere between Jaya and Kiran.\n• Jaya sits somewhere to the left of Bhavna.\n• Jaya and Hema are not neighbours.\nOnly one order satisfies every clue, left to right: Jaya, Bhavna, Neha, Kiran, Hema.\nWho sits immediately to the right of Neha? Kiran."
+ },
+ {
+  "topic": "inequality",
+  "question": "Statements: C < Y < T ≤ A = F\nConclusions:\nI. T ≤ A\nII. T ≥ C",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 4,
+  "explanation": "Read the chain C < Y < T ≤ A = F from T to A and from T to C. A mix of > and < (or ≥ and ≤) between two letters breaks the link.\nI: T ≤ A always holds in the chain, so it follows.\nII: T ≥ C always holds in the chain, so it follows.\nAnswer: Both conclusions I and II follow."
+ },
+ {
+  "topic": "seating-arrangement",
+  "question": "5 friends Jaya, Kiran, Usha, Varun, Yash sit in a straight row facing north. Usha sits somewhere to the left of Jaya. Usha sits somewhere to the left of Yash. Jaya sits somewhere between Yash and Kiran. Yash sits somewhere to the left of Varun. Varun sits somewhere to the left of Jaya.\nWho sits exactly in the middle?",
+  "options": [
+   "Yash",
+   "Jaya",
+   "Varun",
+   "Kiran"
+  ],
+  "answer": 2,
+  "explanation": "Start with the clues that fix a position (ends, 'immediately left of'), then place the rest.\n• Usha sits somewhere to the left of Jaya.\n• Usha sits somewhere to the left of Yash.\n• Jaya sits somewhere between Yash and Kiran.\n• Yash sits somewhere to the left of Varun.\n• Varun sits somewhere to the left of Jaya.\nOnly one order satisfies every clue, left to right: Usha, Yash, Varun, Jaya, Kiran.\nWho sits exactly in the middle? Varun."
+ },
+ {
+  "topic": "direction-sense",
+  "question": "A person starts walking towards South and covers 5 km, then turns left and walks 8 km, then turns left and walks 7 km. In which direction is the person now with respect to the starting point?",
+  "options": [
+   "West",
+   "North",
+   "North-West",
+   "North-East"
+  ],
+  "answer": 3,
+  "explanation": "Use east as +x and north as +y. 5 km South: (0, -5).\nTurn left to face East, 8 km: (8, -5).\nTurn left to face North, 7 km: (8, 2).\nNet: 8 km east, 2 km north.\nSo the person is to the North-East of the start."
+ },
+ {
+  "topic": "coding-decoding",
+  "question": "In a certain code, MONEY is written as NPOFZ. How will COIN be written in that code?",
+  "options": [
+   "DPJO",
+   "BNHM",
+   "EQKP",
+   "NIOC"
+  ],
+  "answer": 0,
+  "explanation": "Compare MONEY with NPOFZ letter by letter: M→N (+1), O→P (+1), N→O (+1), E→F (+1), Y→Z (+1).\nRule: letters shifted by a fixed rule.\nApply it to COIN: C→D, O→P, I→J, N→O, giving DPJO."
+ },
+ {
+  "topic": "seating-arrangement",
+  "question": "5 friends Farah, Gautam, Lata, Priya, Zoya sit in a straight row facing north. Gautam sits at the extreme left end. Lata sits somewhere between Priya and Farah. Priya sits somewhere between Zoya and Farah. Lata and Zoya are not neighbours. Lata sits immediately to the left of Farah.\nWho sits second from the left end?",
+  "options": [
+   "Gautam",
+   "Lata",
+   "Zoya",
+   "Priya"
+  ],
+  "answer": 2,
+  "explanation": "Start with the clues that fix a position (ends, 'immediately left of'), then place the rest.\n• Gautam sits at the extreme left end.\n• Lata sits somewhere between Priya and Farah.\n• Priya sits somewhere between Zoya and Farah.\n• Lata and Zoya are not neighbours.\n• Lata sits immediately to the left of Farah.\nOnly one order satisfies every clue, left to right: Gautam, Zoya, Priya, Lata, Farah.\nWho sits second from the left end? Zoya."
+ },
+ {
+  "topic": "inequality",
+  "question": "Statements: C = S ≥ Q < H > N\nConclusions:\nI. H ≤ N\nII. H < N",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 3,
+  "explanation": "Read the chain C = S ≥ Q < H > N from H to N and from H to N. A mix of > and < (or ≥ and ≤) between two letters breaks the link.\nI: H ≤ N can fail (e.g. H = 1, N = 0 fits every statement), so it does not follow.\nII: H < N can fail (e.g. H = 1, N = 0 fits every statement), so it does not follow.\nAnswer: Neither conclusion I nor II follows."
+ },
+ {
+  "topic": "syllogism",
+  "question": "Statements: All cups are stones. Some stones are books. Some stones are not books.\nConclusions:\nI. No cups is stones.\nII. No books is cups.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 3,
+  "explanation": "Draw the statements as Venn diagrams: All cups are stones. Some stones are books. Some stones are not books.\nConclusion I (No cups is stones.) fails in at least one possible diagram, so it does not follow.\nConclusion II (No books is cups.) fails in at least one possible diagram, so it does not follow.\nAnswer: Neither conclusion I nor II follows."
+ },
+ {
+  "topic": "inequality",
+  "question": "Statements: L ≥ U ≥ Q ≤ D < P\nConclusions:\nI. Q ≤ D\nII. U > D",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 0,
+  "explanation": "Read the chain L ≥ U ≥ Q ≤ D < P from Q to D and from U to D. A mix of > and < (or ≥ and ≤) between two letters breaks the link.\nI: Q ≤ D always holds in the chain, so it follows.\nII: U > D can fail (e.g. U = 0, D = 0 fits every statement), so it does not follow.\nAnswer: Only conclusion I follows."
+ },
+ {
+  "topic": "syllogism",
+  "question": "Statements: No cups is shirts. No shirts is birds. Some cups are not birds.\nConclusions:\nI. No birds is cups.\nII. All cups are shirts.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 3,
+  "explanation": "Draw the statements as Venn diagrams: No cups is shirts. No shirts is birds. Some cups are not birds.\nConclusion I (No birds is cups.) fails in at least one possible diagram, so it does not follow.\nConclusion II (All cups are shirts.) fails in at least one possible diagram, so it does not follow.\nAnswer: Neither conclusion I nor II follows."
+ },
+ {
+  "topic": "inequality",
+  "question": "Statements: E < S ≤ D < N = F\nConclusions:\nI. D ≥ E\nII. D > S",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 0,
+  "explanation": "Read the chain E < S ≤ D < N = F from D to E and from D to S. A mix of > and < (or ≥ and ≤) between two letters breaks the link.\nI: D ≥ E always holds in the chain, so it follows.\nII: D > S can fail (e.g. D = 1, S = 1 fits every statement), so it does not follow.\nAnswer: Only conclusion I follows."
+ },
+ {
+  "topic": "seating-arrangement",
+  "question": "5 friends Eshan, Hema, Jaya, Kiran, Yash sit in a straight row facing north. Exactly one person sits between Eshan and Jaya. Exactly one person sits between Eshan and Kiran. Yash sits somewhere between Jaya and Eshan. Eshan sits immediately to the left of Hema.\nWho sits at the extreme left end?",
+  "options": [
+   "Eshan",
+   "Yash",
+   "Jaya",
+   "Hema"
+  ],
+  "answer": 2,
+  "explanation": "Start with the clues that fix a position (ends, 'immediately left of'), then place the rest.\n• Exactly one person sits between Eshan and Jaya.\n• Exactly one person sits between Eshan and Kiran.\n• Yash sits somewhere between Jaya and Eshan.\n• Eshan sits immediately to the left of Hema.\nOnly one order satisfies every clue, left to right: Jaya, Yash, Eshan, Hema, Kiran.\nWho sits at the extreme left end? Jaya."
+ },
+ {
+  "topic": "direction-sense",
+  "question": "A person starts walking towards South and covers 7 km, then turns left and walks 9 km, then turns right and walks 2 km. In which direction is the person now with respect to the starting point?",
+  "options": [
+   "South-East",
+   "North-West",
+   "North-East",
+   "North"
+  ],
+  "answer": 0,
+  "explanation": "Use east as +x and north as +y. 7 km South: (0, -7).\nTurn left to face East, 9 km: (9, -7).\nTurn right to face South, 2 km: (9, -9).\nNet: 9 km east, 9 km south.\nSo the person is to the South-East of the start."
+ },
+ {
+  "topic": "ranking",
+  "question": "In a class of 59 students, Varun ranks 18th from the top. What is the rank from the bottom?",
+  "options": [
+   "21",
+   "39",
+   "41",
+   "42"
+  ],
+  "answer": 3,
+  "explanation": "17 students are above, so 59 − 18 = 41 are below.\nRank from the bottom = 41 + 1 = 42."
+ },
+ {
+  "topic": "inequality",
+  "question": "Statements: S > F > M ≤ A = D\nConclusions:\nI. S ≥ A\nII. F > D",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 3,
+  "explanation": "Read the chain S > F > M ≤ A = D from S to A and from F to D. A mix of > and < (or ≥ and ≤) between two letters breaks the link.\nI: S ≥ A can fail (e.g. S = 2, A = 3 fits every statement), so it does not follow.\nII: F > D can fail (e.g. F = 1, D = 1 fits every statement), so it does not follow.\nAnswer: Neither conclusion I nor II follows."
+ },
+ {
+  "topic": "seating-arrangement",
+  "question": "5 friends Bhavna, Chetan, Neha, Omkar, Rahul sit in a straight row facing north. Chetan sits immediately to the left of Rahul. Chetan sits somewhere to the left of Neha. Bhavna and Rahul are not neighbours. Bhavna and Neha are not neighbours. Omkar and Bhavna are not neighbours. Exactly one person sits between Neha and Rahul. Omkar sits somewhere between Rahul and Neha.\nWho sits at the extreme right end?",
+  "options": [
+   "Neha",
+   "Omkar",
+   "Chetan",
+   "Bhavna"
+  ],
+  "answer": 0,
+  "explanation": "Start with the clues that fix a position (ends, 'immediately left of'), then place the rest.\n• Chetan sits immediately to the left of Rahul.\n• Chetan sits somewhere to the left of Neha.\n• Bhavna and Rahul are not neighbours.\n• Bhavna and Neha are not neighbours.\n• Omkar and Bhavna are not neighbours.\n• Exactly one person sits between Neha and Rahul.\n• Omkar sits somewhere between Rahul and Neha.\nOnly one order satisfies every clue, left to right: Bhavna, Chetan, Rahul, Omkar, Neha.\nWho sits at the extreme right end? Neha."
+ },
+ {
+  "topic": "syllogism",
+  "question": "Statements: Some clocks are not books. No books is coins. Some coins are clocks.\nConclusions:\nI. Some books are not coins.\nII. Some clocks are books.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 3,
+  "explanation": "Draw the statements as Venn diagrams: Some clocks are not books. No books is coins. Some coins are clocks.\nConclusion I (Some books are not coins.) fails in at least one possible diagram, so it does not follow.\nConclusion II (Some clocks are books.) fails in at least one possible diagram, so it does not follow.\nAnswer: Neither conclusion I nor II follows."
+ },
+ {
+  "topic": "ranking",
+  "question": "In a class of 60 students, Sneha ranks 19th from the top. What is the rank from the bottom?",
+  "options": [
+   "45",
+   "42",
+   "48",
+   "38"
+  ],
+  "answer": 1,
+  "explanation": "18 students are above, so 60 − 19 = 41 are below.\nRank from the bottom = 41 + 1 = 42."
+ },
+ {
+  "topic": "ranking",
+  "question": "Rahul ranks 17th from the top and 9th from the bottom in a class. How many students are in the class?",
+  "options": [
+   "20",
+   "35",
+   "28",
+   "25"
+  ],
+  "answer": 3,
+  "explanation": "Counting from the top (17) and from the bottom (9) counts this student twice.\nTotal = 17 + 9 − 1 = 25."
+ },
+ {
+  "topic": "inequality",
+  "question": "Statements: H = S ≥ M ≤ W ≥ U\nConclusions:\nI. S > U\nII. S ≥ U",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 3,
+  "explanation": "Read the chain H = S ≥ M ≤ W ≥ U from S to U and from S to U. A mix of > and < (or ≥ and ≤) between two letters breaks the link.\nI: S > U can fail (e.g. S = 0, U = 0 fits every statement), so it does not follow.\nII: S ≥ U can fail (e.g. S = 0, U = 1 fits every statement), so it does not follow.\nAnswer: Neither conclusion I nor II follows."
+ },
+ {
+  "topic": "coding-decoding",
+  "question": "In a certain code, BOARD is written as ERDUG. How will RATE be written in that code?",
+  "options": [
+   "OXQB",
+   "VEXI",
+   "UDWH",
+   "ETAR"
+  ],
+  "answer": 2,
+  "explanation": "Compare BOARD with ERDUG letter by letter: B→E (+3), O→R (+3), A→D (+3), R→U (+3), D→G (+3).\nRule: letters shifted by a fixed rule.\nApply it to RATE: R→U, A→D, T→W, E→H, giving UDWH."
+ },
+ {
+  "topic": "inequality",
+  "question": "Statements: D > U ≤ Y = E ≥ S\nConclusions:\nI. U ≤ Y\nII. U ≥ Y",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 0,
+  "explanation": "Read the chain D > U ≤ Y = E ≥ S from U to Y and from U to Y. A mix of > and < (or ≥ and ≤) between two letters breaks the link.\nI: U ≤ Y always holds in the chain, so it follows.\nII: U ≥ Y can fail (e.g. U = 0, Y = 1 fits every statement), so it does not follow.\nAnswer: Only conclusion I follows."
+ },
+ {
+  "topic": "syllogism",
+  "question": "Statements: Some rivers are bags. All bags are books. Some rivers are not bags.\nConclusions:\nI. All rivers are books.\nII. No bags is books.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 3,
+  "explanation": "Draw the statements as Venn diagrams: Some rivers are bags. All bags are books. Some rivers are not bags.\nConclusion I (All rivers are books.) fails in at least one possible diagram, so it does not follow.\nConclusion II (No bags is books.) fails in at least one possible diagram, so it does not follow.\nAnswer: Neither conclusion I nor II follows."
+ },
+ {
+  "topic": "syllogism",
+  "question": "Statements: All books are tables. Some tables are bags. Some books are bags.\nConclusions:\nI. Some books are not tables.\nII. No bags is tables.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 3,
+  "explanation": "Draw the statements as Venn diagrams: All books are tables. Some tables are bags. Some books are bags.\nConclusion I (Some books are not tables.) fails in at least one possible diagram, so it does not follow.\nConclusion II (No bags is tables.) fails in at least one possible diagram, so it does not follow.\nAnswer: Neither conclusion I nor II follows."
+ },
+ {
+  "topic": "seating-arrangement",
+  "question": "5 friends Chetan, Eshan, Lata, Sneha, Varun sit in a straight row facing north. Chetan sits immediately to the left of Sneha. Exactly one person sits between Varun and Sneha. Lata sits at the extreme left end. Varun sits somewhere to the left of Eshan. Chetan sits somewhere between Varun and Sneha.\nWho sits exactly in the middle?",
+  "options": [
+   "Eshan",
+   "Sneha",
+   "Lata",
+   "Chetan"
+  ],
+  "answer": 3,
+  "explanation": "Start with the clues that fix a position (ends, 'immediately left of'), then place the rest.\n• Chetan sits immediately to the left of Sneha.\n• Exactly one person sits between Varun and Sneha.\n• Lata sits at the extreme left end.\n• Varun sits somewhere to the left of Eshan.\n• Chetan sits somewhere between Varun and Sneha.\nOnly one order satisfies every clue, left to right: Lata, Varun, Chetan, Sneha, Eshan.\nWho sits exactly in the middle? Chetan."
+ },
+ {
+  "topic": "coding-decoding",
+  "question": "In a certain code, SHARE is written as VKDUH. How will CLERK be written in that code?",
+  "options": [
+   "ZIBOH",
+   "GPIVO",
+   "FOHUN",
+   "KRELC"
+  ],
+  "answer": 2,
+  "explanation": "Compare SHARE with VKDUH letter by letter: S→V (+3), H→K (+3), A→D (+3), R→U (+3), E→H (+3).\nRule: letters shifted by a fixed rule.\nApply it to CLERK: C→F, L→O, E→H, R→U, K→N, giving FOHUN."
+ },
+ {
+  "topic": "seating-arrangement",
+  "question": "5 friends Imran, Priya, Tarun, Wasim, Yash sit in a straight row facing north. Wasim sits at one of the extreme ends. Imran sits somewhere between Yash and Tarun. Exactly one person sits between Imran and Tarun. Tarun sits somewhere to the left of Wasim. Yash sits immediately to the left of Imran.\nWho sits second from the left end?",
+  "options": [
+   "Priya",
+   "Imran",
+   "Tarun",
+   "Wasim"
+  ],
+  "answer": 1,
+  "explanation": "Start with the clues that fix a position (ends, 'immediately left of'), then place the rest.\n• Wasim sits at one of the extreme ends.\n• Imran sits somewhere between Yash and Tarun.\n• Exactly one person sits between Imran and Tarun.\n• Tarun sits somewhere to the left of Wasim.\n• Yash sits immediately to the left of Imran.\nOnly one order satisfies every clue, left to right: Yash, Imran, Priya, Tarun, Wasim.\nWho sits second from the left end? Imran."
+ },
+ {
+  "topic": "syllogism",
+  "question": "Statements: All bags are keys. Some keys are hills. Some bags are not hills.\nConclusions:\nI. Some keys are hills.\nII. Some bags are keys.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 4,
+  "explanation": "Draw the statements as Venn diagrams: All bags are keys. Some keys are hills. Some bags are not hills.\nConclusion I (Some keys are hills.) is true in every diagram the statements allow, so it follows.\nConclusion II (Some bags are keys.) is true in every diagram the statements allow, so it follows.\nAnswer: Both conclusions I and II follow."
+ },
+ {
+  "topic": "syllogism",
+  "question": "Statements: Some lamps are not shirts. Some shirts are boxes. All shirts are lamps.\nConclusions:\nI. No boxes is shirts.\nII. All shirts are lamps.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 1,
+  "explanation": "Draw the statements as Venn diagrams: Some lamps are not shirts. Some shirts are boxes. All shirts are lamps.\nConclusion I (No boxes is shirts.) fails in at least one possible diagram, so it does not follow.\nConclusion II (All shirts are lamps.) is true in every diagram the statements allow, so it follows.\nAnswer: Only conclusion II follows."
+ },
+ {
+  "topic": "seating-arrangement",
+  "question": "5 friends Gautam, Imran, Neha, Priya, Zoya sit in a straight row facing north. Imran sits somewhere to the left of Gautam. Imran sits somewhere to the left of Priya. Gautam sits at the extreme right end. Imran and Gautam are not neighbours. Zoya sits immediately to the left of Priya. Exactly one person sits between Neha and Priya.\nWho sits at the extreme left end?",
+  "options": [
+   "Imran",
+   "Zoya",
+   "Neha",
+   "Gautam"
+  ],
+  "answer": 0,
+  "explanation": "Start with the clues that fix a position (ends, 'immediately left of'), then place the rest.\n• Imran sits somewhere to the left of Gautam.\n• Imran sits somewhere to the left of Priya.\n• Gautam sits at the extreme right end.\n• Imran and Gautam are not neighbours.\n• Zoya sits immediately to the left of Priya.\n• Exactly one person sits between Neha and Priya.\nOnly one order satisfies every clue, left to right: Imran, Neha, Zoya, Priya, Gautam.\nWho sits at the extreme left end? Imran."
+ },
+ {
+  "topic": "seating-arrangement",
+  "question": "5 friends Eshan, Gautam, Jaya, Manoj, Yash sit in a straight row facing north. Exactly one person sits between Eshan and Jaya. Manoj sits somewhere between Gautam and Yash. Exactly one person sits between Jaya and Yash. Eshan sits somewhere to the left of Yash.\nWho sits exactly in the middle?",
+  "options": [
+   "Manoj",
+   "Jaya",
+   "Eshan",
+   "Gautam"
+  ],
+  "answer": 1,
+  "explanation": "Start with the clues that fix a position (ends, 'immediately left of'), then place the rest.\n• Exactly one person sits between Eshan and Jaya.\n• Manoj sits somewhere between Gautam and Yash.\n• Exactly one person sits between Jaya and Yash.\n• Eshan sits somewhere to the left of Yash.\nOnly one order satisfies every clue, left to right: Eshan, Gautam, Jaya, Manoj, Yash.\nWho sits exactly in the middle? Jaya."
+ },
+ {
+  "topic": "inequality",
+  "question": "Statements: T < Y ≤ N = V ≤ S\nConclusions:\nI. Y ≥ N\nII. Y ≤ V",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 1,
+  "explanation": "Read the chain T < Y ≤ N = V ≤ S from Y to N and from Y to V. A mix of > and < (or ≥ and ≤) between two letters breaks the link.\nI: Y ≥ N can fail (e.g. Y = 1, N = 2 fits every statement), so it does not follow.\nII: Y ≤ V always holds in the chain, so it follows.\nAnswer: Only conclusion II follows."
+ },
+ {
+  "topic": "syllogism",
+  "question": "Statements: All pens are keys. All keys are doors. All doors are pens.\nConclusions:\nI. Some pens are doors.\nII. All doors are keys.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 4,
+  "explanation": "Draw the statements as Venn diagrams: All pens are keys. All keys are doors. All doors are pens.\nConclusion I (Some pens are doors.) is true in every diagram the statements allow, so it follows.\nConclusion II (All doors are keys.) is true in every diagram the statements allow, so it follows.\nAnswer: Both conclusions I and II follow."
+ },
+ {
+  "topic": "number-series",
+  "question": "Find the missing number: 2, 7, 7, ?, 12, 63, 17, 189",
+  "options": [
+   "25",
+   "21",
+   "23",
+   "31"
+  ],
+  "answer": 1,
+  "explanation": "Two series alternate: odd places add 5 (2, 7, 12, 17), even places multiply by 3 (7, 21, 63, 189).\nSo the missing term is 21.\nFull series: 2, 7, 7, 21, 12, 63, 17, 189."
+ },
+ {
+  "topic": "ranking",
+  "question": "Neha ranks 18th from the top and 15th from the bottom in a class. How many students are in the class?",
+  "options": [
+   "48",
+   "24",
+   "34",
+   "32"
+  ],
+  "answer": 3,
+  "explanation": "Counting from the top (18) and from the bottom (15) counts this student twice.\nTotal = 18 + 15 − 1 = 32."
+ },
+ {
+  "topic": "seating-arrangement",
+  "question": "5 friends Farah, Lata, Manoj, Sneha, Varun sit in a straight row facing north. Sneha sits immediately to the left of Lata. Farah sits somewhere between Lata and Manoj. Varun sits at one of the extreme ends. Varun sits immediately to the left of Sneha.\nWho sits at the extreme right end?",
+  "options": [
+   "Farah",
+   "Varun",
+   "Lata",
+   "Manoj"
+  ],
+  "answer": 3,
+  "explanation": "Start with the clues that fix a position (ends, 'immediately left of'), then place the rest.\n• Sneha sits immediately to the left of Lata.\n• Farah sits somewhere between Lata and Manoj.\n• Varun sits at one of the extreme ends.\n• Varun sits immediately to the left of Sneha.\nOnly one order satisfies every clue, left to right: Varun, Sneha, Lata, Farah, Manoj.\nWho sits at the extreme right end? Manoj."
+ },
+ {
+  "topic": "ranking",
+  "question": "Farah ranks 24th from the top and 19th from the bottom in a class. How many students are in the class?",
+  "options": [
+   "42",
+   "36",
+   "34",
+   "45"
+  ],
+  "answer": 0,
+  "explanation": "Counting from the top (24) and from the bottom (19) counts this student twice.\nTotal = 24 + 19 − 1 = 42."
+ },
+ {
+  "topic": "inequality",
+  "question": "Statements: C < E ≥ J > X = D\nConclusions:\nI. X < J\nII. C = X",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 0,
+  "explanation": "Read the chain C < E ≥ J > X = D from X to J and from C to X. A mix of > and < (or ≥ and ≤) between two letters breaks the link.\nI: X < J always holds in the chain, so it follows.\nII: C = X can fail (e.g. C = 0, X = 1 fits every statement), so it does not follow.\nAnswer: Only conclusion I follows."
+ },
+ {
+  "topic": "direction-sense",
+  "question": "A person starts walking towards East and covers 2 km, then turns left and walks 12 km, then turns left and walks 7 km. How far and in which direction is the person from the starting point?",
+  "options": [
+   "13 km North-West",
+   "15 km North-West",
+   "13 km East",
+   "13 km North"
+  ],
+  "answer": 0,
+  "explanation": "Use east as +x and north as +y. 2 km East: (2, 0).\nTurn left to face North, 12 km: (2, 12).\nTurn left to face West, 7 km: (-5, 12).\nNet: 5 km west, 12 km north.\nDistance = √(-5² + 12²) = 13 km, towards the North-West."
+ },
+ {
+  "topic": "ranking",
+  "question": "Deepa ranks 9th from the top and 14th from the bottom in a class. How many students are in the class?",
+  "options": [
+   "32",
+   "22",
+   "21",
+   "25"
+  ],
+  "answer": 1,
+  "explanation": "Counting from the top (9) and from the bottom (14) counts this student twice.\nTotal = 9 + 14 − 1 = 22."
+ },
+ {
+  "topic": "seating-arrangement",
+  "question": "5 friends Chetan, Farah, Hema, Imran, Sneha sit in a straight row facing north. Hema sits immediately to the left of Chetan. Farah sits somewhere between Chetan and Sneha. Farah sits somewhere to the left of Sneha. Exactly one person sits between Imran and Farah.\nWho sits at the extreme left end?",
+  "options": [
+   "Chetan",
+   "Hema",
+   "Farah",
+   "Sneha"
+  ],
+  "answer": 1,
+  "explanation": "Start with the clues that fix a position (ends, 'immediately left of'), then place the rest.\n• Hema sits immediately to the left of Chetan.\n• Farah sits somewhere between Chetan and Sneha.\n• Farah sits somewhere to the left of Sneha.\n• Exactly one person sits between Imran and Farah.\nOnly one order satisfies every clue, left to right: Hema, Chetan, Farah, Sneha, Imran.\nWho sits at the extreme left end? Hema."
+ },
+ {
+  "topic": "syllogism",
+  "question": "Statements: Some birds are not shirts. No shirts is pens. All birds are pens.\nConclusions:\nI. All shirts are pens.\nII. Some pens are birds.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 1,
+  "explanation": "Draw the statements as Venn diagrams: Some birds are not shirts. No shirts is pens. All birds are pens.\nConclusion I (All shirts are pens.) fails in at least one possible diagram, so it does not follow.\nConclusion II (Some pens are birds.) is true in every diagram the statements allow, so it follows.\nAnswer: Only conclusion II follows."
+ },
+ {
+  "topic": "ranking",
+  "question": "In a row of 38 people, P is 8th from the left and Q is 15th from the right. How many people are between them?",
+  "options": [
+   "15",
+   "11",
+   "17",
+   "10"
+  ],
+  "answer": 0,
+  "explanation": "P and everyone to P's left: 8. Q and everyone to Q's right: 15.\nSince 8 + 15 < 38, they don't overlap. Between them: 38 − (8 + 15) = 15."
+ },
+ {
+  "topic": "direction-sense",
+  "question": "A person starts walking towards West and covers 5 km, then turns right and walks 2 km, then turns right and walks 6 km, then turns right and walks 4 km. In which direction is the person now with respect to the starting point?",
+  "options": [
+   "South-East",
+   "West",
+   "North",
+   "South"
+  ],
+  "answer": 0,
+  "explanation": "Use east as +x and north as +y. 5 km West: (-5, 0).\nTurn right to face North, 2 km: (-5, 2).\nTurn right to face East, 6 km: (1, 2).\nTurn right to face South, 4 km: (1, -2).\nNet: 1 km east, 2 km south.\nSo the person is to the South-East of the start."
+ },
+ {
+  "topic": "inequality",
+  "question": "Statements: Z ≥ E < N = F > X\nConclusions:\nI. E ≤ X\nII. F ≥ E",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 1,
+  "explanation": "Read the chain Z ≥ E < N = F > X from E to X and from F to E. A mix of > and < (or ≥ and ≤) between two letters breaks the link.\nI: E ≤ X can fail (e.g. E = 1, X = 0 fits every statement), so it does not follow.\nII: F ≥ E always holds in the chain, so it follows.\nAnswer: Only conclusion II follows."
+ },
+ {
+  "topic": "number-series",
+  "question": "Find the missing number: 7, 26, 63, 124, 215, ?, 511",
+  "options": [
+   "256",
+   "342",
+   "513",
+   "359"
+  ],
+  "answer": 1,
+  "explanation": "Each term = n³ − 1 for n = 2, 3, …\nSo the missing term is 342.\nFull series: 7, 26, 63, 124, 215, 342, 511."
+ },
+ {
+  "topic": "seating-arrangement",
+  "question": "5 friends Chetan, Gautam, Sneha, Usha, Wasim sit in a straight row facing north. Gautam and Wasim are not neighbours. Gautam sits immediately to the left of Usha. Usha sits at one of the extreme ends. Sneha sits at one of the extreme ends. Sneha and Gautam are not neighbours.\nWho sits immediately to the right of Sneha?",
+  "options": [
+   "Sneha",
+   "Chetan",
+   "Gautam",
+   "Wasim"
+  ],
+  "answer": 3,
+  "explanation": "Start with the clues that fix a position (ends, 'immediately left of'), then place the rest.\n• Gautam and Wasim are not neighbours.\n• Gautam sits immediately to the left of Usha.\n• Usha sits at one of the extreme ends.\n• Sneha sits at one of the extreme ends.\n• Sneha and Gautam are not neighbours.\nOnly one order satisfies every clue, left to right: Sneha, Wasim, Chetan, Gautam, Usha.\nWho sits immediately to the right of Sneha? Wasim."
+ },
+ {
+  "topic": "syllogism",
+  "question": "Statements: Some clocks are not lamps. No lamps is bags. All bags are lamps.\nConclusions:\nI. Some clocks are not bags.\nII. Some lamps are not bags.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 0,
+  "explanation": "Draw the statements as Venn diagrams: Some clocks are not lamps. No lamps is bags. All bags are lamps.\nConclusion I (Some clocks are not bags.) is true in every diagram the statements allow, so it follows.\nConclusion II (Some lamps are not bags.) fails in at least one possible diagram, so it does not follow.\nAnswer: Only conclusion I follows."
+ },
+ {
+  "topic": "number-series",
+  "question": "Find the missing number: 6, 7, 18, ?, 38, 47, 66",
+  "options": [
+   "23",
+   "26",
+   "24",
+   "12"
+  ],
+  "answer": 0,
+  "explanation": "Each term = n² + 2, then n² − 2, alternately, for n = 2, 3, …\nSo the missing term is 23.\nFull series: 6, 7, 18, 23, 38, 47, 66."
+ },
+ {
+  "topic": "coding-decoding",
+  "question": "In a certain code, TABLE is written as VCDNG. How will TRADE be written in that code?",
+  "options": [
+   "RPYBC",
+   "VTCFG",
+   "WUDGH",
+   "EDART"
+  ],
+  "answer": 1,
+  "explanation": "Compare TABLE with VCDNG letter by letter: T→V (+2), A→C (+2), B→D (+2), L→N (+2), E→G (+2).\nRule: letters shifted by a fixed rule.\nApply it to TRADE: T→V, R→T, A→C, D→F, E→G, giving VTCFG."
+ },
+ {
+  "topic": "seating-arrangement",
+  "question": "5 friends Chetan, Deepa, Neha, Sneha, Usha sit in a straight row facing north. Deepa sits somewhere between Chetan and Neha. Exactly one person sits between Chetan and Usha. Neha and Usha are not neighbours. Chetan sits somewhere to the left of Deepa. Chetan sits somewhere between Usha and Deepa.\nWho sits at the extreme left end?",
+  "options": [
+   "Usha",
+   "Deepa",
+   "Sneha",
+   "Chetan"
+  ],
+  "answer": 0,
+  "explanation": "Start with the clues that fix a position (ends, 'immediately left of'), then place the rest.\n• Deepa sits somewhere between Chetan and Neha.\n• Exactly one person sits between Chetan and Usha.\n• Neha and Usha are not neighbours.\n• Chetan sits somewhere to the left of Deepa.\n• Chetan sits somewhere between Usha and Deepa.\nOnly one order satisfies every clue, left to right: Usha, Sneha, Chetan, Deepa, Neha.\nWho sits at the extreme left end? Usha."
+ },
+ {
+  "topic": "ranking",
+  "question": "In a row of 34 people, P is 9th from the left and Q is 12th from the right. How many people are between them?",
+  "options": [
+   "10",
+   "6",
+   "13",
+   "12"
+  ],
+  "answer": 2,
+  "explanation": "P and everyone to P's left: 9. Q and everyone to Q's right: 12.\nSince 9 + 12 < 34, they don't overlap. Between them: 34 − (9 + 12) = 13."
+ },
+ {
+  "topic": "direction-sense",
+  "question": "A person starts walking towards North and covers 7 km, then turns right and walks 10 km, then turns left and walks 5 km. In which direction is the person now with respect to the starting point?",
+  "options": [
+   "South-West",
+   "North-West",
+   "North-East",
+   "East"
+  ],
+  "answer": 2,
+  "explanation": "Use east as +x and north as +y. 7 km North: (0, 7).\nTurn right to face East, 10 km: (10, 7).\nTurn left to face North, 5 km: (10, 12).\nNet: 10 km east, 12 km north.\nSo the person is to the North-East of the start."
+ },
+ {
+  "topic": "number-series",
+  "question": "Find the missing number: 15, 22, 34, ?, 73, 100, 132",
+  "options": [
+   "61",
+   "51",
+   "56",
+   "76"
+  ],
+  "answer": 1,
+  "explanation": "Differences: 7, 12, 17, 22, 27, 32; each grows by 5.\nSo the missing term is 51.\nFull series: 15, 22, 34, 51, 73, 100, 132."
+ },
+ {
+  "topic": "inequality",
+  "question": "Statements: G > E = L > T < D\nConclusions:\nI. L < G\nII. T ≤ L",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 4,
+  "explanation": "Read the chain G > E = L > T < D from L to G and from T to L. A mix of > and < (or ≥ and ≤) between two letters breaks the link.\nI: L < G always holds in the chain, so it follows.\nII: T ≤ L always holds in the chain, so it follows.\nAnswer: Both conclusions I and II follow."
+ },
+ {
+  "topic": "syllogism",
+  "question": "Statements: All hills are keys. Some keys are not chairs. No hills is keys.\nConclusions:\nI. All keys are chairs.\nII. Some chairs are keys.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 3,
+  "explanation": "Draw the statements as Venn diagrams: All hills are keys. Some keys are not chairs. No hills is keys.\nConclusion I (All keys are chairs.) fails in at least one possible diagram, so it does not follow.\nConclusion II (Some chairs are keys.) fails in at least one possible diagram, so it does not follow.\nAnswer: Neither conclusion I nor II follows."
+ },
+ {
+  "topic": "syllogism",
+  "question": "Statements: All trees are coins. No coins is boxes. All coins are boxes.\nConclusions:\nI. No trees is boxes.\nII. No boxes is trees.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 4,
+  "explanation": "Draw the statements as Venn diagrams: All trees are coins. No coins is boxes. All coins are boxes.\nConclusion I (No trees is boxes.) is true in every diagram the statements allow, so it follows.\nConclusion II (No boxes is trees.) is true in every diagram the statements allow, so it follows.\nAnswer: Both conclusions I and II follow."
+ },
+ {
+  "topic": "ranking",
+  "question": "In a class of 38 students, Kiran ranks 15th from the top. What is the rank from the bottom?",
+  "options": [
+   "24",
+   "27",
+   "20",
+   "25"
+  ],
+  "answer": 0,
+  "explanation": "14 students are above, so 38 − 15 = 23 are below.\nRank from the bottom = 23 + 1 = 24."
+ },
+ {
+  "topic": "seating-arrangement",
+  "question": "5 friends Chetan, Kiran, Manoj, Varun, Yash sit in a straight row facing north. Yash sits somewhere between Varun and Kiran. Varun sits somewhere to the left of Kiran. Manoj and Kiran are not neighbours. Varun sits immediately to the left of Chetan. Chetan sits somewhere between Varun and Kiran. Exactly one person sits between Manoj and Kiran.\nWho sits exactly in the middle?",
+  "options": [
+   "Manoj",
+   "Chetan",
+   "Yash",
+   "Kiran"
+  ],
+  "answer": 0,
+  "explanation": "Start with the clues that fix a position (ends, 'immediately left of'), then place the rest.\n• Yash sits somewhere between Varun and Kiran.\n• Varun sits somewhere to the left of Kiran.\n• Manoj and Kiran are not neighbours.\n• Varun sits immediately to the left of Chetan.\n• Chetan sits somewhere between Varun and Kiran.\n• Exactly one person sits between Manoj and Kiran.\nOnly one order satisfies every clue, left to right: Varun, Chetan, Manoj, Yash, Kiran.\nWho sits exactly in the middle? Manoj."
+ },
+ {
+  "topic": "number-series",
+  "question": "Find the missing number: 9, 15, 24, 36, 51, ?, 90",
+  "options": [
+   "76",
+   "69",
+   "62",
+   "34"
+  ],
+  "answer": 1,
+  "explanation": "Differences: 6, 9, 12, 15, 18, 21; each grows by 3.\nSo the missing term is 69.\nFull series: 9, 15, 24, 36, 51, 69, 90."
+ },
+ {
+  "topic": "syllogism",
+  "question": "Statements: Some roads are not rivers. All rivers are pens. Some roads are rivers.\nConclusions:\nI. All roads are rivers.\nII. All pens are rivers.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 3,
+  "explanation": "Draw the statements as Venn diagrams: Some roads are not rivers. All rivers are pens. Some roads are rivers.\nConclusion I (All roads are rivers.) fails in at least one possible diagram, so it does not follow.\nConclusion II (All pens are rivers.) fails in at least one possible diagram, so it does not follow.\nAnswer: Neither conclusion I nor II follows."
+ },
+ {
+  "topic": "direction-sense",
+  "question": "A person starts walking towards West and covers 8 km, then turns left and walks 3 km, then turns left and walks 6 km. In which direction is the person now with respect to the starting point?",
+  "options": [
+   "South-West",
+   "West",
+   "North",
+   "South"
+  ],
+  "answer": 0,
+  "explanation": "Use east as +x and north as +y. 8 km West: (-8, 0).\nTurn left to face South, 3 km: (-8, -3).\nTurn left to face East, 6 km: (-2, -3).\nNet: 2 km west, 3 km south.\nSo the person is to the South-West of the start."
+ },
+ {
+  "topic": "direction-sense",
+  "question": "A person starts walking towards East and covers 4 km, then turns right and walks 8 km, then turns left and walks 4 km, then turns right and walks 8 km. In which direction is the person now with respect to the starting point?",
+  "options": [
+   "West",
+   "South-West",
+   "East",
+   "South-East"
+  ],
+  "answer": 3,
+  "explanation": "Use east as +x and north as +y. 4 km East: (4, 0).\nTurn right to face South, 8 km: (4, -8).\nTurn left to face East, 4 km: (8, -8).\nTurn right to face South, 8 km: (8, -16).\nNet: 8 km east, 16 km south.\nSo the person is to the South-East of the start."
+ },
+ {
+  "topic": "inequality",
+  "question": "Statements: A > M > F ≤ N < C\nConclusions:\nI. M = C\nII. F < M",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 1,
+  "explanation": "Read the chain A > M > F ≤ N < C from M to C and from F to M. A mix of > and < (or ≥ and ≤) between two letters breaks the link.\nI: M = C can fail (e.g. M = 1, C = 2 fits every statement), so it does not follow.\nII: F < M always holds in the chain, so it follows.\nAnswer: Only conclusion II follows."
+ },
+ {
+  "topic": "direction-sense",
+  "question": "A person starts walking towards East and covers 11 km, then turns right and walks 7 km, then turns left and walks 8 km, then turns left and walks 5 km. In which direction is the person now with respect to the starting point?",
+  "options": [
+   "South-East",
+   "South",
+   "East",
+   "North"
+  ],
+  "answer": 0,
+  "explanation": "Use east as +x and north as +y. 11 km East: (11, 0).\nTurn right to face South, 7 km: (11, -7).\nTurn left to face East, 8 km: (19, -7).\nTurn left to face North, 5 km: (19, -2).\nNet: 19 km east, 2 km south.\nSo the person is to the South-East of the start."
+ },
+ {
+  "topic": "syllogism",
+  "question": "Statements: Some lamps are not pens. No pens is hills. All hills are lamps.\nConclusions:\nI. No hills is pens.\nII. Some hills are not pens.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 0,
+  "explanation": "Draw the statements as Venn diagrams: Some lamps are not pens. No pens is hills. All hills are lamps.\nConclusion I (No hills is pens.) is true in every diagram the statements allow, so it follows.\nConclusion II (Some hills are not pens.) fails in at least one possible diagram, so it does not follow.\nAnswer: Only conclusion I follows."
+ },
+ {
+  "topic": "seating-arrangement",
+  "question": "5 friends Deepa, Jaya, Omkar, Priya, Varun sit in a straight row facing north. Jaya sits somewhere between Varun and Omkar. Omkar sits somewhere between Jaya and Deepa. Priya sits somewhere to the left of Omkar. Priya sits somewhere between Varun and Deepa. Omkar sits somewhere to the left of Deepa. Exactly one person sits between Jaya and Deepa.\nWho sits second from the left end?",
+  "options": [
+   "Jaya",
+   "Deepa",
+   "Priya",
+   "Omkar"
+  ],
+  "answer": 2,
+  "explanation": "Start with the clues that fix a position (ends, 'immediately left of'), then place the rest.\n• Jaya sits somewhere between Varun and Omkar.\n• Omkar sits somewhere between Jaya and Deepa.\n• Priya sits somewhere to the left of Omkar.\n• Priya sits somewhere between Varun and Deepa.\n• Omkar sits somewhere to the left of Deepa.\n• Exactly one person sits between Jaya and Deepa.\nOnly one order satisfies every clue, left to right: Varun, Priya, Jaya, Omkar, Deepa.\nWho sits second from the left end? Priya."
+ },
+ {
+  "topic": "direction-sense",
+  "question": "A person starts walking towards East and covers 3 km, then turns right and walks 8 km, then turns left and walks 2 km. In which direction is the person now with respect to the starting point?",
+  "options": [
+   "South-East",
+   "East",
+   "North",
+   "North-East"
+  ],
+  "answer": 0,
+  "explanation": "Use east as +x and north as +y. 3 km East: (3, 0).\nTurn right to face South, 8 km: (3, -8).\nTurn left to face East, 2 km: (5, -8).\nNet: 5 km east, 8 km south.\nSo the person is to the South-East of the start."
+ },
+ {
+  "topic": "number-series",
+  "question": "Find the missing number: 24, 61, 122, 213, ?, 509, 726",
+  "options": [
+   "289",
+   "342",
+   "340",
+   "255"
+  ],
+  "answer": 2,
+  "explanation": "Each term = n³ − 3 for n = 3, 4, …\nSo the missing term is 340.\nFull series: 24, 61, 122, 213, 340, 509, 726."
+ },
+ {
+  "topic": "seating-arrangement",
+  "question": "5 friends Chetan, Jaya, Tarun, Varun, Zoya sit in a straight row facing north. Varun and Jaya are not neighbours. Jaya and Tarun are not neighbours. Tarun sits somewhere between Zoya and Jaya. Varun sits immediately to the left of Zoya. Exactly one person sits between Varun and Tarun.\nWho sits at the extreme right end?",
+  "options": [
+   "Zoya",
+   "Tarun",
+   "Chetan",
+   "Jaya"
+  ],
+  "answer": 3,
+  "explanation": "Start with the clues that fix a position (ends, 'immediately left of'), then place the rest.\n• Varun and Jaya are not neighbours.\n• Jaya and Tarun are not neighbours.\n• Tarun sits somewhere between Zoya and Jaya.\n• Varun sits immediately to the left of Zoya.\n• Exactly one person sits between Varun and Tarun.\nOnly one order satisfies every clue, left to right: Varun, Zoya, Tarun, Chetan, Jaya.\nWho sits at the extreme right end? Jaya."
+ },
+ {
+  "topic": "direction-sense",
+  "question": "A person starts walking towards South and covers 9 km, then turns right and walks 9 km, then turns left and walks 7 km. In which direction is the person now with respect to the starting point?",
+  "options": [
+   "North-West",
+   "South-East",
+   "South-West",
+   "West"
+  ],
+  "answer": 2,
+  "explanation": "Use east as +x and north as +y. 9 km South: (0, -9).\nTurn right to face West, 9 km: (-9, -9).\nTurn left to face South, 7 km: (-9, -16).\nNet: 9 km west, 16 km south.\nSo the person is to the South-West of the start."
+ },
+ {
+  "topic": "seating-arrangement",
+  "question": "5 friends Chetan, Gautam, Neha, Rahul, Yash sit in a straight row facing north. Yash sits somewhere to the left of Gautam. Chetan sits somewhere to the left of Rahul. Exactly one person sits between Rahul and Gautam. Chetan sits somewhere between Yash and Rahul. Neha sits somewhere between Yash and Chetan.\nWho sits second from the left end?",
+  "options": [
+   "Rahul",
+   "Gautam",
+   "Neha",
+   "Chetan"
+  ],
+  "answer": 2,
+  "explanation": "Start with the clues that fix a position (ends, 'immediately left of'), then place the rest.\n• Yash sits somewhere to the left of Gautam.\n• Chetan sits somewhere to the left of Rahul.\n• Exactly one person sits between Rahul and Gautam.\n• Chetan sits somewhere between Yash and Rahul.\n• Neha sits somewhere between Yash and Chetan.\nOnly one order satisfies every clue, left to right: Yash, Neha, Gautam, Chetan, Rahul.\nWho sits second from the left end? Neha."
+ },
+ {
+  "topic": "direction-sense",
+  "question": "A person starts walking towards West and covers 6 km, then turns right and walks 9 km, then turns left and walks 4 km. In which direction is the person now with respect to the starting point?",
+  "options": [
+   "North-East",
+   "East",
+   "North",
+   "North-West"
+  ],
+  "answer": 3,
+  "explanation": "Use east as +x and north as +y. 6 km West: (-6, 0).\nTurn right to face North, 9 km: (-6, 9).\nTurn left to face West, 4 km: (-10, 9).\nNet: 10 km west, 9 km north.\nSo the person is to the North-West of the start."
+ },
+ {
+  "topic": "seating-arrangement",
+  "question": "5 friends Hema, Kiran, Priya, Tarun, Wasim sit in a straight row facing north. Exactly one person sits between Tarun and Kiran. Priya sits somewhere to the left of Kiran. Priya sits somewhere between Tarun and Kiran. Kiran sits somewhere between Tarun and Hema. Exactly one person sits between Kiran and Wasim.\nWho sits exactly in the middle?",
+  "options": [
+   "Wasim",
+   "Hema",
+   "Priya",
+   "Kiran"
+  ],
+  "answer": 3,
+  "explanation": "Start with the clues that fix a position (ends, 'immediately left of'), then place the rest.\n• Exactly one person sits between Tarun and Kiran.\n• Priya sits somewhere to the left of Kiran.\n• Priya sits somewhere between Tarun and Kiran.\n• Kiran sits somewhere between Tarun and Hema.\n• Exactly one person sits between Kiran and Wasim.\nOnly one order satisfies every clue, left to right: Tarun, Priya, Kiran, Hema, Wasim.\nWho sits exactly in the middle? Kiran."
+ },
+ {
+  "topic": "seating-arrangement",
+  "question": "5 friends Farah, Jaya, Kiran, Lata, Zoya sit in a straight row facing north. Jaya sits somewhere to the left of Lata. Kiran sits somewhere between Jaya and Lata. Lata and Zoya are not neighbours. Zoya and Kiran are not neighbours. Lata sits somewhere between Kiran and Farah. Zoya sits somewhere to the left of Lata.\nWho sits immediately to the right of Lata?",
+  "options": [
+   "Farah",
+   "Lata",
+   "Zoya",
+   "Kiran"
+  ],
+  "answer": 0,
+  "explanation": "Start with the clues that fix a position (ends, 'immediately left of'), then place the rest.\n• Jaya sits somewhere to the left of Lata.\n• Kiran sits somewhere between Jaya and Lata.\n• Lata and Zoya are not neighbours.\n• Zoya and Kiran are not neighbours.\n• Lata sits somewhere between Kiran and Farah.\n• Zoya sits somewhere to the left of Lata.\nOnly one order satisfies every clue, left to right: Zoya, Jaya, Kiran, Lata, Farah.\nWho sits immediately to the right of Lata? Farah."
+ },
+ {
+  "topic": "ranking",
+  "question": "In a class of 44 students, Sneha ranks 12th from the top. What is the rank from the bottom?",
+  "options": [
+   "16",
+   "33",
+   "32",
+   "41"
+  ],
+  "answer": 1,
+  "explanation": "11 students are above, so 44 − 12 = 32 are below.\nRank from the bottom = 32 + 1 = 33."
+ },
+ {
+  "topic": "ranking",
+  "question": "In a class of 33 students, Deepa ranks 19th from the top. What is the rank from the bottom?",
+  "options": [
+   "15",
+   "22",
+   "5",
+   "13"
+  ],
+  "answer": 0,
+  "explanation": "18 students are above, so 33 − 19 = 14 are below.\nRank from the bottom = 14 + 1 = 15."
+ },
+ {
+  "topic": "seating-arrangement",
+  "question": "5 friends Amit, Eshan, Farah, Sneha, Yash sit in a straight row facing north. Amit sits somewhere to the left of Yash. Exactly one person sits between Amit and Farah. Exactly one person sits between Amit and Sneha. Farah sits somewhere to the left of Sneha.\nWho sits exactly in the middle?",
+  "options": [
+   "Amit",
+   "Sneha",
+   "Farah",
+   "Yash"
+  ],
+  "answer": 0,
+  "explanation": "Start with the clues that fix a position (ends, 'immediately left of'), then place the rest.\n• Amit sits somewhere to the left of Yash.\n• Exactly one person sits between Amit and Farah.\n• Exactly one person sits between Amit and Sneha.\n• Farah sits somewhere to the left of Sneha.\nOnly one order satisfies every clue, left to right: Farah, Eshan, Amit, Yash, Sneha.\nWho sits exactly in the middle? Amit."
+ },
+ {
+  "topic": "number-series",
+  "question": "Find the missing number: 127, 218, 345, ?, 731, 1002, 1333",
+  "options": [
+   "437",
+   "257",
+   "514",
+   "517"
+  ],
+  "answer": 2,
+  "explanation": "Each term = n³ + 2 for n = 5, 6, …\nSo the missing term is 514.\nFull series: 127, 218, 345, 514, 731, 1002, 1333."
+ },
+ {
+  "topic": "coding-decoding",
+  "question": "In a certain code, COIN is written as DPJO. How will BANK be written in that code?",
+  "options": [
+   "AZMJ",
+   "CBOL",
+   "DCPM",
+   "KNAB"
+  ],
+  "answer": 1,
+  "explanation": "Compare COIN with DPJO letter by letter: C→D (+1), O→P (+1), I→J (+1), N→O (+1).\nRule: letters shifted by a fixed rule.\nApply it to BANK: B→C, A→B, N→O, K→L, giving CBOL."
+ },
+ {
+  "topic": "number-series",
+  "question": "Find the missing number: 5, 8, 13, 24, 21, 72, ?, 216",
+  "options": [
+   "26",
+   "14",
+   "30",
+   "29"
+  ],
+  "answer": 3,
+  "explanation": "Two series alternate: odd places add 8 (5, 13, 21, 29), even places multiply by 3 (8, 24, 72, 216).\nSo the missing term is 29.\nFull series: 5, 8, 13, 24, 21, 72, 29, 216."
+ },
+ {
+  "topic": "seating-arrangement",
+  "question": "5 friends Eshan, Lata, Neha, Rahul, Tarun sit in a straight row facing north. Tarun sits somewhere to the left of Neha. Lata sits at the extreme right end. Neha and Tarun are not neighbours. Rahul sits somewhere to the left of Neha. Exactly one person sits between Neha and Eshan.\nWho sits exactly in the middle?",
+  "options": [
+   "Tarun",
+   "Rahul",
+   "Eshan",
+   "Lata"
+  ],
+  "answer": 1,
+  "explanation": "Start with the clues that fix a position (ends, 'immediately left of'), then place the rest.\n• Tarun sits somewhere to the left of Neha.\n• Lata sits at the extreme right end.\n• Neha and Tarun are not neighbours.\n• Rahul sits somewhere to the left of Neha.\n• Exactly one person sits between Neha and Eshan.\nOnly one order satisfies every clue, left to right: Tarun, Eshan, Rahul, Neha, Lata.\nWho sits exactly in the middle? Rahul."
+ },
+ {
+  "topic": "seating-arrangement",
+  "question": "5 friends Manoj, Omkar, Sneha, Tarun, Usha sit in a straight row facing north. Sneha and Omkar are not neighbours. Manoj sits somewhere to the left of Usha. Exactly one person sits between Manoj and Usha. Manoj sits at one of the extreme ends. Tarun sits somewhere between Sneha and Omkar. Omkar sits at one of the extreme ends. Usha sits somewhere to the left of Tarun.\nWho sits exactly in the middle?",
+  "options": [
+   "Sneha",
+   "Usha",
+   "Manoj",
+   "Tarun"
+  ],
+  "answer": 1,
+  "explanation": "Start with the clues that fix a position (ends, 'immediately left of'), then place the rest.\n• Sneha and Omkar are not neighbours.\n• Manoj sits somewhere to the left of Usha.\n• Exactly one person sits between Manoj and Usha.\n• Manoj sits at one of the extreme ends.\n• Tarun sits somewhere between Sneha and Omkar.\n• Omkar sits at one of the extreme ends.\n• Usha sits somewhere to the left of Tarun.\nOnly one order satisfies every clue, left to right: Manoj, Sneha, Usha, Tarun, Omkar.\nWho sits exactly in the middle? Usha."
+ },
+ {
+  "topic": "number-series",
+  "question": "Find the missing number: 14, 19, 27, 38, 52, ?, 89",
+  "options": [
+   "69",
+   "52",
+   "104",
+   "70"
+  ],
+  "answer": 0,
+  "explanation": "Differences: 5, 8, 11, 14, 17, 20; each grows by 3.\nSo the missing term is 69.\nFull series: 14, 19, 27, 38, 52, 69, 89."
+ },
+ {
+  "topic": "seating-arrangement",
+  "question": "5 friends Amit, Bhavna, Farah, Lata, Usha sit in a straight row facing north. Usha and Amit are not neighbours. Usha sits at the extreme right end. Farah sits somewhere between Bhavna and Lata. Bhavna sits somewhere to the left of Farah. Exactly one person sits between Bhavna and Farah. Bhavna sits at the extreme left end.\nWho sits second from the left end?",
+  "options": [
+   "Amit",
+   "Bhavna",
+   "Lata",
+   "Usha"
+  ],
+  "answer": 0,
+  "explanation": "Start with the clues that fix a position (ends, 'immediately left of'), then place the rest.\n• Usha and Amit are not neighbours.\n• Usha sits at the extreme right end.\n• Farah sits somewhere between Bhavna and Lata.\n• Bhavna sits somewhere to the left of Farah.\n• Exactly one person sits between Bhavna and Farah.\n• Bhavna sits at the extreme left end.\nOnly one order satisfies every clue, left to right: Bhavna, Amit, Farah, Lata, Usha.\nWho sits second from the left end? Amit."
+ },
+ {
+  "topic": "syllogism",
+  "question": "Statements: No coins is flowers. Some flowers are boxes. All boxes are flowers.\nConclusions:\nI. Some boxes are flowers.\nII. No flowers is boxes.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 0,
+  "explanation": "Draw the statements as Venn diagrams: No coins is flowers. Some flowers are boxes. All boxes are flowers.\nConclusion I (Some boxes are flowers.) is true in every diagram the statements allow, so it follows.\nConclusion II (No flowers is boxes.) fails in at least one possible diagram, so it does not follow.\nAnswer: Only conclusion I follows."
+ },
+ {
+  "topic": "direction-sense",
+  "question": "A person starts walking towards East and covers 3 km, then turns right and walks 10 km, then turns right and walks 10 km, then turns left and walks 12 km. In which direction is the person now with respect to the starting point?",
+  "options": [
+   "South",
+   "North-East",
+   "North",
+   "South-West"
+  ],
+  "answer": 3,
+  "explanation": "Use east as +x and north as +y. 3 km East: (3, 0).\nTurn right to face South, 10 km: (3, -10).\nTurn right to face West, 10 km: (-7, -10).\nTurn left to face South, 12 km: (-7, -22).\nNet: 7 km west, 22 km south.\nSo the person is to the South-West of the start."
+ },
+ {
+  "topic": "ranking",
+  "question": "Neha ranks 12th from the top and 9th from the bottom in a class. How many students are in the class?",
+  "options": [
+   "20",
+   "10",
+   "23",
+   "17"
+  ],
+  "answer": 0,
+  "explanation": "Counting from the top (12) and from the bottom (9) counts this student twice.\nTotal = 12 + 9 − 1 = 20."
+ },
+ {
+  "topic": "syllogism",
+  "question": "Statements: Some flowers are not clocks. Some clocks are not chairs. All flowers are chairs.\nConclusions:\nI. No clocks is chairs.\nII. Some flowers are not clocks.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 1,
+  "explanation": "Draw the statements as Venn diagrams: Some flowers are not clocks. Some clocks are not chairs. All flowers are chairs.\nConclusion I (No clocks is chairs.) fails in at least one possible diagram, so it does not follow.\nConclusion II (Some flowers are not clocks.) is true in every diagram the statements allow, so it follows.\nAnswer: Only conclusion II follows."
+ },
+ {
+  "topic": "direction-sense",
+  "question": "A person starts walking towards North and covers 11 km, then turns left and walks 9 km, then turns right and walks 3 km, then turns right and walks 8 km. In which direction is the person now with respect to the starting point?",
+  "options": [
+   "South-West",
+   "West",
+   "South-East",
+   "North-West"
+  ],
+  "answer": 3,
+  "explanation": "Use east as +x and north as +y. 11 km North: (0, 11).\nTurn left to face West, 9 km: (-9, 11).\nTurn right to face North, 3 km: (-9, 14).\nTurn right to face East, 8 km: (-1, 14).\nNet: 1 km west, 14 km north.\nSo the person is to the North-West of the start."
+ },
+ {
+  "topic": "inequality",
+  "question": "Statements: M = U > D = J < T\nConclusions:\nI. J ≤ D\nII. J < M",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 4,
+  "explanation": "Read the chain M = U > D = J < T from J to D and from J to M. A mix of > and < (or ≥ and ≤) between two letters breaks the link.\nI: J ≤ D always holds in the chain, so it follows.\nII: J < M always holds in the chain, so it follows.\nAnswer: Both conclusions I and II follow."
+ },
+ {
+  "topic": "coding-decoding",
+  "question": "In a certain code, PRICE is written as QTLGJ. How will MONEY be written in that code?",
+  "options": [
+   "LMKAT",
+   "ORRJE",
+   "YENOM",
+   "NQQID"
+  ],
+  "answer": 3,
+  "explanation": "Compare PRICE with QTLGJ letter by letter: P→Q (+1), R→T (+2), I→L (+3), C→G (+4), E→J (+5).\nRule: letters shifted by a fixed rule.\nApply it to MONEY: M→N, O→Q, N→Q, E→I, Y→D, giving NQQID."
+ },
+ {
+  "topic": "seating-arrangement",
+  "question": "5 friends Chetan, Jaya, Neha, Sneha, Varun sit in a straight row facing north. Jaya sits somewhere between Neha and Varun. Chetan sits immediately to the left of Varun. Neha and Varun are not neighbours. Sneha sits at one of the extreme ends. Sneha sits somewhere to the left of Neha. Varun sits at one of the extreme ends. Chetan and Sneha are not neighbours. Sneha and Varun are not neighbours.\nWho sits at the extreme left end?",
+  "options": [
+   "Varun",
+   "Sneha",
+   "Jaya",
+   "Neha"
+  ],
+  "answer": 1,
+  "explanation": "Start with the clues that fix a position (ends, 'immediately left of'), then place the rest.\n• Jaya sits somewhere between Neha and Varun.\n• Chetan sits immediately to the left of Varun.\n• Neha and Varun are not neighbours.\n• Sneha sits at one of the extreme ends.\n• Sneha sits somewhere to the left of Neha.\n• Varun sits at one of the extreme ends.\n• Chetan and Sneha are not neighbours.\n• Sneha and Varun are not neighbours.\nOnly one order satisfies every clue, left to right: Sneha, Neha, Jaya, Chetan, Varun.\nWho sits at the extreme left end? Sneha."
+ },
+ {
+  "topic": "seating-arrangement",
+  "question": "5 friends Hema, Kiran, Omkar, Rahul, Tarun sit in a straight row facing north. Hema sits somewhere between Omkar and Tarun. Kiran and Tarun are not neighbours. Exactly one person sits between Kiran and Tarun. Omkar sits at one of the extreme ends. Omkar sits somewhere to the left of Tarun. Hema sits somewhere between Kiran and Tarun. Rahul sits somewhere between Omkar and Hema.\nWho sits exactly in the middle?",
+  "options": [
+   "Tarun",
+   "Rahul",
+   "Kiran",
+   "Omkar"
+  ],
+  "answer": 2,
+  "explanation": "Start with the clues that fix a position (ends, 'immediately left of'), then place the rest.\n• Hema sits somewhere between Omkar and Tarun.\n• Kiran and Tarun are not neighbours.\n• Exactly one person sits between Kiran and Tarun.\n• Omkar sits at one of the extreme ends.\n• Omkar sits somewhere to the left of Tarun.\n• Hema sits somewhere between Kiran and Tarun.\n• Rahul sits somewhere between Omkar and Hema.\nOnly one order satisfies every clue, left to right: Omkar, Rahul, Kiran, Hema, Tarun.\nWho sits exactly in the middle? Kiran."
+ },
+ {
+  "topic": "direction-sense",
+  "question": "A person starts walking towards North and covers 4 km, then turns right and walks 5 km, then turns right and walks 10 km. In which direction is the person now with respect to the starting point?",
+  "options": [
+   "North-East",
+   "South-West",
+   "South-East",
+   "North"
+  ],
+  "answer": 2,
+  "explanation": "Use east as +x and north as +y. 4 km North: (0, 4).\nTurn right to face East, 5 km: (5, 4).\nTurn right to face South, 10 km: (5, -6).\nNet: 5 km east, 6 km south.\nSo the person is to the South-East of the start."
+ },
+ {
+  "topic": "seating-arrangement",
+  "question": "5 friends Eshan, Gautam, Kiran, Tarun, Wasim sit in a straight row facing north. Exactly one person sits between Tarun and Kiran. Tarun sits somewhere between Gautam and Eshan. Eshan sits somewhere between Wasim and Kiran. Tarun and Wasim are not neighbours. Gautam sits immediately to the left of Tarun. Kiran sits at the extreme right end.\nWho sits second from the left end?",
+  "options": [
+   "Tarun",
+   "Kiran",
+   "Wasim",
+   "Gautam"
+  ],
+  "answer": 3,
+  "explanation": "Start with the clues that fix a position (ends, 'immediately left of'), then place the rest.\n• Exactly one person sits between Tarun and Kiran.\n• Tarun sits somewhere between Gautam and Eshan.\n• Eshan sits somewhere between Wasim and Kiran.\n• Tarun and Wasim are not neighbours.\n• Gautam sits immediately to the left of Tarun.\n• Kiran sits at the extreme right end.\nOnly one order satisfies every clue, left to right: Wasim, Gautam, Tarun, Eshan, Kiran.\nWho sits second from the left end? Gautam."
+ },
+ {
+  "topic": "inequality",
+  "question": "Statements: L ≤ A = D > M ≤ U\nConclusions:\nI. L > M\nII. A = D",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 1,
+  "explanation": "Read the chain L ≤ A = D > M ≤ U from L to M and from A to D. A mix of > and < (or ≥ and ≤) between two letters breaks the link.\nI: L > M can fail (e.g. L = 0, M = 0 fits every statement), so it does not follow.\nII: A = D always holds in the chain, so it follows.\nAnswer: Only conclusion II follows."
+ },
+ {
+  "topic": "seating-arrangement",
+  "question": "5 friends Bhavna, Deepa, Imran, Jaya, Sneha sit in a straight row facing north. Jaya sits at one of the extreme ends. Exactly one person sits between Jaya and Deepa. Bhavna sits somewhere to the left of Sneha. Imran sits somewhere between Jaya and Sneha. Deepa sits somewhere between Jaya and Sneha. Jaya sits immediately to the left of Bhavna.\nWho sits second from the left end?",
+  "options": [
+   "Sneha",
+   "Bhavna",
+   "Deepa",
+   "Jaya"
+  ],
+  "answer": 1,
+  "explanation": "Start with the clues that fix a position (ends, 'immediately left of'), then place the rest.\n• Jaya sits at one of the extreme ends.\n• Exactly one person sits between Jaya and Deepa.\n• Bhavna sits somewhere to the left of Sneha.\n• Imran sits somewhere between Jaya and Sneha.\n• Deepa sits somewhere between Jaya and Sneha.\n• Jaya sits immediately to the left of Bhavna.\nOnly one order satisfies every clue, left to right: Jaya, Bhavna, Deepa, Imran, Sneha.\nWho sits second from the left end? Bhavna."
+ },
+ {
+  "topic": "seating-arrangement",
+  "question": "5 friends Eshan, Gautam, Kiran, Neha, Tarun sit in a straight row facing north. Gautam sits somewhere between Kiran and Neha. Exactly one person sits between Neha and Eshan. Neha sits at the extreme right end. Eshan and Tarun are not neighbours.\nWho sits at the extreme left end?",
+  "options": [
+   "Kiran",
+   "Gautam",
+   "Neha",
+   "Tarun"
+  ],
+  "answer": 3,
+  "explanation": "Start with the clues that fix a position (ends, 'immediately left of'), then place the rest.\n• Gautam sits somewhere between Kiran and Neha.\n• Exactly one person sits between Neha and Eshan.\n• Neha sits at the extreme right end.\n• Eshan and Tarun are not neighbours.\nOnly one order satisfies every clue, left to right: Tarun, Kiran, Eshan, Gautam, Neha.\nWho sits at the extreme left end? Tarun."
+ },
+ {
+  "topic": "coding-decoding",
+  "question": "In a certain code, NOTE is written as PQVG. How will COIN be written in that code?",
+  "options": [
+   "EQKP",
+   "AMGL",
+   "FRLQ",
+   "NIOC"
+  ],
+  "answer": 0,
+  "explanation": "Compare NOTE with PQVG letter by letter: N→P (+2), O→Q (+2), T→V (+2), E→G (+2).\nRule: letters shifted by a fixed rule.\nApply it to COIN: C→E, O→Q, I→K, N→P, giving EQKP."
+ },
+ {
+  "topic": "inequality",
+  "question": "Statements: G ≥ K > J = N < A\nConclusions:\nI. A ≤ G\nII. J ≥ N",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 1,
+  "explanation": "Read the chain G ≥ K > J = N < A from A to G and from J to N. A mix of > and < (or ≥ and ≤) between two letters breaks the link.\nI: A ≤ G can fail (e.g. A = 2, G = 1 fits every statement), so it does not follow.\nII: J ≥ N always holds in the chain, so it follows.\nAnswer: Only conclusion II follows."
+ },
+ {
+  "topic": "ranking",
+  "question": "In a row of 37 people, P is 9th from the left and Q is 9th from the right. How many people are between them?",
+  "options": [
+   "23",
+   "20",
+   "19",
+   "21"
+  ],
+  "answer": 2,
+  "explanation": "P and everyone to P's left: 9. Q and everyone to Q's right: 9.\nSince 9 + 9 < 37, they don't overlap. Between them: 37 − (9 + 9) = 19."
+ },
+ {
+  "topic": "syllogism",
+  "question": "Statements: No books is doors. Some doors are not roads. Some roads are not books.\nConclusions:\nI. No roads is books.\nII. Some doors are books.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 3,
+  "explanation": "Draw the statements as Venn diagrams: No books is doors. Some doors are not roads. Some roads are not books.\nConclusion I (No roads is books.) fails in at least one possible diagram, so it does not follow.\nConclusion II (Some doors are books.) fails in at least one possible diagram, so it does not follow.\nAnswer: Neither conclusion I nor II follows."
+ },
+ {
+  "topic": "syllogism",
+  "question": "Statements: Some doors are not pens. Some pens are cups. Some cups are doors.\nConclusions:\nI. Some pens are cups.\nII. No pens is doors.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 0,
+  "explanation": "Draw the statements as Venn diagrams: Some doors are not pens. Some pens are cups. Some cups are doors.\nConclusion I (Some pens are cups.) is true in every diagram the statements allow, so it follows.\nConclusion II (No pens is doors.) fails in at least one possible diagram, so it does not follow.\nAnswer: Only conclusion I follows."
+ },
+ {
+  "topic": "direction-sense",
+  "question": "A person starts walking towards West and covers 2 km, then turns right and walks 6 km, then turns right and walks 11 km, then turns left and walks 4 km. In which direction is the person now with respect to the starting point?",
+  "options": [
+   "East",
+   "South",
+   "North-East",
+   "South-East"
+  ],
+  "answer": 2,
+  "explanation": "Use east as +x and north as +y. 2 km West: (-2, 0).\nTurn right to face North, 6 km: (-2, 6).\nTurn right to face East, 11 km: (9, 6).\nTurn left to face North, 4 km: (9, 10).\nNet: 9 km east, 10 km north.\nSo the person is to the North-East of the start."
+ },
+ {
+  "topic": "ranking",
+  "question": "Wasim ranks 8th from the top and 20th from the bottom in a class. How many students are in the class?",
+  "options": [
+   "27",
+   "31",
+   "34",
+   "40"
+  ],
+  "answer": 0,
+  "explanation": "Counting from the top (8) and from the bottom (20) counts this student twice.\nTotal = 8 + 20 − 1 = 27."
+ },
+ {
+  "topic": "direction-sense",
+  "question": "A person starts walking towards West and covers 7 km, then turns left and walks 9 km, then turns left and walks 7 km, then turns right and walks 3 km. In which direction is the person now with respect to the starting point?",
+  "options": [
+   "North-East",
+   "South",
+   "South-West",
+   "West"
+  ],
+  "answer": 1,
+  "explanation": "Use east as +x and north as +y. 7 km West: (-7, 0).\nTurn left to face South, 9 km: (-7, -9).\nTurn left to face East, 7 km: (0, -9).\nTurn right to face South, 3 km: (0, -12).\nNet: 0 km east, 12 km south.\nSo the person is to the South of the start."
+ },
+ {
+  "topic": "seating-arrangement",
+  "question": "5 friends Chetan, Jaya, Manoj, Rahul, Zoya sit in a straight row facing north. Zoya and Rahul are not neighbours. Exactly one person sits between Zoya and Rahul. Manoj sits somewhere between Rahul and Jaya. Manoj sits somewhere to the left of Jaya. Zoya and Chetan are not neighbours. Chetan and Rahul are not neighbours.\nWho sits exactly in the middle?",
+  "options": [
+   "Manoj",
+   "Rahul",
+   "Zoya",
+   "Chetan"
+  ],
+  "answer": 2,
+  "explanation": "Start with the clues that fix a position (ends, 'immediately left of'), then place the rest.\n• Zoya and Rahul are not neighbours.\n• Exactly one person sits between Zoya and Rahul.\n• Manoj sits somewhere between Rahul and Jaya.\n• Manoj sits somewhere to the left of Jaya.\n• Zoya and Chetan are not neighbours.\n• Chetan and Rahul are not neighbours.\nOnly one order satisfies every clue, left to right: Rahul, Manoj, Zoya, Jaya, Chetan.\nWho sits exactly in the middle? Zoya."
+ },
+ {
+  "topic": "direction-sense",
+  "question": "A person starts walking towards North and covers 11 km, then turns right and walks 9 km, then turns left and walks 3 km. In which direction is the person now with respect to the starting point?",
+  "options": [
+   "West",
+   "South-West",
+   "North-East",
+   "South"
+  ],
+  "answer": 2,
+  "explanation": "Use east as +x and north as +y. 11 km North: (0, 11).\nTurn right to face East, 9 km: (9, 11).\nTurn left to face North, 3 km: (9, 14).\nNet: 9 km east, 14 km north.\nSo the person is to the North-East of the start."
+ },
+ {
+  "topic": "number-series",
+  "question": "Find the missing number: 8, 3, 15, 6, 22, ?, 29, 24",
+  "options": [
+   "12",
+   "18",
+   "9",
+   "14"
+  ],
+  "answer": 0,
+  "explanation": "Two series alternate: odd places add 7 (8, 15, 22, 29), even places multiply by 2 (3, 6, 12, 24).\nSo the missing term is 12.\nFull series: 8, 3, 15, 6, 22, 12, 29, 24."
+ },
+ {
+  "topic": "number-series",
+  "question": "Find the missing number: 8, 10, 17, ?, 46, 68, 95",
+  "options": [
+   "22",
+   "34",
+   "29",
+   "33"
+  ],
+  "answer": 2,
+  "explanation": "Differences: 2, 7, 12, 17, 22, 27; each grows by 5.\nSo the missing term is 29.\nFull series: 8, 10, 17, 29, 46, 68, 95."
+ },
+ {
+  "topic": "ranking",
+  "question": "In a row of 27 people, P is 5th from the left and Q is 7th from the right. How many people are between them?",
+  "options": [
+   "15",
+   "25",
+   "16",
+   "5"
+  ],
+  "answer": 0,
+  "explanation": "P and everyone to P's left: 5. Q and everyone to Q's right: 7.\nSince 5 + 7 < 27, they don't overlap. Between them: 27 − (5 + 7) = 15."
+ },
+ {
+  "topic": "syllogism",
+  "question": "Statements: All clocks are boxes. Some boxes are not books. No clocks is books.\nConclusions:\nI. No clocks is books.\nII. Some clocks are not boxes.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 0,
+  "explanation": "Draw the statements as Venn diagrams: All clocks are boxes. Some boxes are not books. No clocks is books.\nConclusion I (No clocks is books.) is true in every diagram the statements allow, so it follows.\nConclusion II (Some clocks are not boxes.) fails in at least one possible diagram, so it does not follow.\nAnswer: Only conclusion I follows."
+ },
+ {
+  "topic": "direction-sense",
+  "question": "A person starts walking towards South and covers 2 km, then turns right and walks 2 km, then turns right and walks 4 km, then turns right and walks 10 km. In which direction is the person now with respect to the starting point?",
+  "options": [
+   "South-West",
+   "North-East",
+   "North",
+   "West"
+  ],
+  "answer": 1,
+  "explanation": "Use east as +x and north as +y. 2 km South: (0, -2).\nTurn right to face West, 2 km: (-2, -2).\nTurn right to face North, 4 km: (-2, 2).\nTurn right to face East, 10 km: (8, 2).\nNet: 8 km east, 2 km north.\nSo the person is to the North-East of the start."
+ },
+ {
+  "topic": "syllogism",
+  "question": "Statements: Some shirts are not flowers. Some flowers are not doors. All doors are flowers.\nConclusions:\nI. Some flowers are not doors.\nII. All flowers are doors.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 0,
+  "explanation": "Draw the statements as Venn diagrams: Some shirts are not flowers. Some flowers are not doors. All doors are flowers.\nConclusion I (Some flowers are not doors.) is true in every diagram the statements allow, so it follows.\nConclusion II (All flowers are doors.) fails in at least one possible diagram, so it does not follow.\nAnswer: Only conclusion I follows."
+ },
+ {
+  "topic": "seating-arrangement",
+  "question": "5 friends Amit, Farah, Kiran, Usha, Wasim sit in a straight row facing north. Farah and Usha are not neighbours. Kiran sits somewhere to the left of Usha. Farah sits at the extreme left end. Amit and Wasim are not neighbours. Exactly one person sits between Amit and Wasim. Exactly one person sits between Farah and Amit. Farah and Amit are not neighbours.\nWho sits immediately to the right of Kiran?",
+  "options": [
+   "Kiran",
+   "Usha",
+   "Amit",
+   "Wasim"
+  ],
+  "answer": 2,
+  "explanation": "Start with the clues that fix a position (ends, 'immediately left of'), then place the rest.\n• Farah and Usha are not neighbours.\n• Kiran sits somewhere to the left of Usha.\n• Farah sits at the extreme left end.\n• Amit and Wasim are not neighbours.\n• Exactly one person sits between Amit and Wasim.\n• Exactly one person sits between Farah and Amit.\n• Farah and Amit are not neighbours.\nOnly one order satisfies every clue, left to right: Farah, Kiran, Amit, Usha, Wasim.\nWho sits immediately to the right of Kiran? Amit."
+ },
+ {
+  "topic": "syllogism",
+  "question": "Statements: No pens is keys. Some keys are not chairs. Some keys are not pens.\nConclusions:\nI. No chairs is keys.\nII. Some keys are not pens.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 1,
+  "explanation": "Draw the statements as Venn diagrams: No pens is keys. Some keys are not chairs. Some keys are not pens.\nConclusion I (No chairs is keys.) fails in at least one possible diagram, so it does not follow.\nConclusion II (Some keys are not pens.) is true in every diagram the statements allow, so it follows.\nAnswer: Only conclusion II follows."
+ },
+ {
+  "topic": "ranking",
+  "question": "Eshan ranks 25th from the top and 23th from the bottom in a class. How many students are in the class?",
+  "options": [
+   "47",
+   "37",
+   "50",
+   "24"
+  ],
+  "answer": 0,
+  "explanation": "Counting from the top (25) and from the bottom (23) counts this student twice.\nTotal = 25 + 23 − 1 = 47."
+ },
+ {
+  "topic": "syllogism",
+  "question": "Statements: No boxes is rivers. Some rivers are trees. No trees is boxes.\nConclusions:\nI. Some rivers are not boxes.\nII. No rivers is trees.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 0,
+  "explanation": "Draw the statements as Venn diagrams: No boxes is rivers. Some rivers are trees. No trees is boxes.\nConclusion I (Some rivers are not boxes.) is true in every diagram the statements allow, so it follows.\nConclusion II (No rivers is trees.) fails in at least one possible diagram, so it does not follow.\nAnswer: Only conclusion I follows."
+ },
+ {
+  "topic": "ranking",
+  "question": "In a class of 45 students, Chetan ranks 14th from the top. What is the rank from the bottom?",
+  "options": [
+   "33",
+   "29",
+   "37",
+   "32"
+  ],
+  "answer": 3,
+  "explanation": "13 students are above, so 45 − 14 = 31 are below.\nRank from the bottom = 31 + 1 = 32."
+ },
+ {
+  "topic": "syllogism",
+  "question": "Statements: No cups is tables. No tables is boxes. All cups are tables.\nConclusions:\nI. All tables are cups.\nII. Some boxes are not cups.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 3,
+  "explanation": "Draw the statements as Venn diagrams: No cups is tables. No tables is boxes. All cups are tables.\nConclusion I (All tables are cups.) fails in at least one possible diagram, so it does not follow.\nConclusion II (Some boxes are not cups.) fails in at least one possible diagram, so it does not follow.\nAnswer: Neither conclusion I nor II follows."
+ },
+ {
+  "topic": "direction-sense",
+  "question": "A person starts walking towards East and covers 6 km, then turns right and walks 10 km, then turns left and walks 4 km. In which direction is the person now with respect to the starting point?",
+  "options": [
+   "West",
+   "South-East",
+   "South",
+   "East"
+  ],
+  "answer": 1,
+  "explanation": "Use east as +x and north as +y. 6 km East: (6, 0).\nTurn right to face South, 10 km: (6, -10).\nTurn left to face East, 4 km: (10, -10).\nNet: 10 km east, 10 km south.\nSo the person is to the South-East of the start."
+ },
+ {
+  "topic": "syllogism",
+  "question": "Statements: Some keys are not flowers. No flowers is rivers. No flowers is rivers.\nConclusions:\nI. Some flowers are not keys.\nII. Some rivers are not flowers.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 3,
+  "explanation": "Draw the statements as Venn diagrams: Some keys are not flowers. No flowers is rivers. No flowers is rivers.\nConclusion I (Some flowers are not keys.) fails in at least one possible diagram, so it does not follow.\nConclusion II (Some rivers are not flowers.) fails in at least one possible diagram, so it does not follow.\nAnswer: Neither conclusion I nor II follows."
+ },
+ {
+  "topic": "ranking",
+  "question": "Omkar ranks 12th from the top and 6th from the bottom in a class. How many students are in the class?",
+  "options": [
+   "26",
+   "13",
+   "7",
+   "17"
+  ],
+  "answer": 3,
+  "explanation": "Counting from the top (12) and from the bottom (6) counts this student twice.\nTotal = 12 + 6 − 1 = 17."
+ },
+ {
+  "topic": "coding-decoding",
+  "question": "In a certain code, SHARE is written as TJDVJ. How will COIN be written in that code?",
+  "options": [
+   "BMFJ",
+   "DQLR",
+   "ERMS",
+   "NIOC"
+  ],
+  "answer": 1,
+  "explanation": "Compare SHARE with TJDVJ letter by letter: S→T (+1), H→J (+2), A→D (+3), R→V (+4), E→J (+5).\nRule: letters shifted by a fixed rule.\nApply it to COIN: C→D, O→Q, I→L, N→R, giving DQLR."
+ },
+ {
+  "topic": "syllogism",
+  "question": "Statements: Some birds are not boxes. Some boxes are not lamps. All lamps are birds.\nConclusions:\nI. Some birds are not lamps.\nII. No birds is lamps.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 3,
+  "explanation": "Draw the statements as Venn diagrams: Some birds are not boxes. Some boxes are not lamps. All lamps are birds.\nConclusion I (Some birds are not lamps.) fails in at least one possible diagram, so it does not follow.\nConclusion II (No birds is lamps.) fails in at least one possible diagram, so it does not follow.\nAnswer: Neither conclusion I nor II follows."
+ },
+ {
+  "topic": "seating-arrangement",
+  "question": "5 friends Eshan, Farah, Imran, Rahul, Zoya sit in a straight row facing north. Eshan sits immediately to the left of Imran. Farah sits immediately to the left of Rahul. Eshan and Farah are not neighbours. Rahul sits somewhere to the left of Imran. Zoya sits somewhere between Farah and Imran. Eshan sits somewhere to the left of Imran.\nWho sits at the extreme left end?",
+  "options": [
+   "Farah",
+   "Eshan",
+   "Zoya",
+   "Rahul"
+  ],
+  "answer": 0,
+  "explanation": "Start with the clues that fix a position (ends, 'immediately left of'), then place the rest.\n• Eshan sits immediately to the left of Imran.\n• Farah sits immediately to the left of Rahul.\n• Eshan and Farah are not neighbours.\n• Rahul sits somewhere to the left of Imran.\n• Zoya sits somewhere between Farah and Imran.\n• Eshan sits somewhere to the left of Imran.\nOnly one order satisfies every clue, left to right: Farah, Rahul, Zoya, Eshan, Imran.\nWho sits at the extreme left end? Farah."
+ },
+ {
+  "topic": "direction-sense",
+  "question": "A person starts walking towards West and covers 9 km, then turns right and walks 2 km, then turns right and walks 3 km, then turns left and walks 12 km. In which direction is the person now with respect to the starting point?",
+  "options": [
+   "North",
+   "South-West",
+   "North-West",
+   "West"
+  ],
+  "answer": 2,
+  "explanation": "Use east as +x and north as +y. 9 km West: (-9, 0).\nTurn right to face North, 2 km: (-9, 2).\nTurn right to face East, 3 km: (-6, 2).\nTurn left to face North, 12 km: (-6, 14).\nNet: 6 km west, 14 km north.\nSo the person is to the North-West of the start."
+ },
+ {
+  "topic": "coding-decoding",
+  "question": "In a certain code, CODE is written as DQGI. How will CASH be written in that code?",
+  "options": [
+   "BYPD",
+   "EDWM",
+   "DCVL",
+   "HSAC"
+  ],
+  "answer": 2,
+  "explanation": "Compare CODE with DQGI letter by letter: C→D (+1), O→Q (+2), D→G (+3), E→I (+4).\nRule: letters shifted by a fixed rule.\nApply it to CASH: C→D, A→C, S→V, H→L, giving DCVL."
+ },
+ {
+  "topic": "ranking",
+  "question": "In a row of 37 people, P is 7th from the left and Q is 10th from the right. How many people are between them?",
+  "options": [
+   "25",
+   "20",
+   "15",
+   "16"
+  ],
+  "answer": 1,
+  "explanation": "P and everyone to P's left: 7. Q and everyone to Q's right: 10.\nSince 7 + 10 < 37, they don't overlap. Between them: 37 − (7 + 10) = 20."
+ },
+ {
+  "topic": "ranking",
+  "question": "In a class of 45 students, Imran ranks 15th from the top. What is the rank from the bottom?",
+  "options": [
+   "31",
+   "16",
+   "30",
+   "39"
+  ],
+  "answer": 0,
+  "explanation": "14 students are above, so 45 − 15 = 30 are below.\nRank from the bottom = 30 + 1 = 31."
+ },
+ {
+  "topic": "coding-decoding",
+  "question": "In a certain code, FUND is written as GVOE. How will PLAN be written in that code?",
+  "options": [
+   "OKZM",
+   "RNCP",
+   "QMBO",
+   "NALP"
+  ],
+  "answer": 2,
+  "explanation": "Compare FUND with GVOE letter by letter: F→G (+1), U→V (+1), N→O (+1), D→E (+1).\nRule: letters shifted by a fixed rule.\nApply it to PLAN: P→Q, L→M, A→B, N→O, giving QMBO."
+ },
+ {
+  "topic": "direction-sense",
+  "question": "A person starts walking towards West and covers 4 km, then turns left and walks 6 km, then turns right and walks 6 km, then turns right and walks 4 km. In which direction is the person now with respect to the starting point?",
+  "options": [
+   "South-West",
+   "North",
+   "North-East",
+   "East"
+  ],
+  "answer": 0,
+  "explanation": "Use east as +x and north as +y. 4 km West: (-4, 0).\nTurn left to face South, 6 km: (-4, -6).\nTurn right to face West, 6 km: (-10, -6).\nTurn right to face North, 4 km: (-10, -2).\nNet: 10 km west, 2 km south.\nSo the person is to the South-West of the start."
+ },
+ {
+  "topic": "coding-decoding",
+  "question": "In a certain code, CODE is written as DPEF. How will LOAN be written in that code?",
+  "options": [
+   "KNZM",
+   "NQCP",
+   "MPBO",
+   "NAOL"
+  ],
+  "answer": 2,
+  "explanation": "Compare CODE with DPEF letter by letter: C→D (+1), O→P (+1), D→E (+1), E→F (+1).\nRule: letters shifted by a fixed rule.\nApply it to LOAN: L→M, O→P, A→B, N→O, giving MPBO."
+ },
+ {
+  "topic": "syllogism",
+  "question": "Statements: Some stones are not birds. All birds are bags. Some birds are bags.\nConclusions:\nI. Some bags are birds.\nII. All bags are stones.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 0,
+  "explanation": "Draw the statements as Venn diagrams: Some stones are not birds. All birds are bags. Some birds are bags.\nConclusion I (Some bags are birds.) is true in every diagram the statements allow, so it follows.\nConclusion II (All bags are stones.) fails in at least one possible diagram, so it does not follow.\nAnswer: Only conclusion I follows."
+ },
+ {
+  "topic": "seating-arrangement",
+  "question": "5 friends Amit, Farah, Manoj, Priya, Tarun sit in a straight row facing north. Exactly one person sits between Tarun and Priya. Farah sits somewhere to the left of Amit. Manoj sits somewhere between Farah and Priya. Manoj and Amit are not neighbours. Amit and Tarun are not neighbours. Priya sits somewhere between Manoj and Amit. Tarun sits somewhere to the left of Amit.\nWho sits at the extreme left end?",
+  "options": [
+   "Manoj",
+   "Amit",
+   "Farah",
+   "Tarun"
+  ],
+  "answer": 2,
+  "explanation": "Start with the clues that fix a position (ends, 'immediately left of'), then place the rest.\n• Exactly one person sits between Tarun and Priya.\n• Farah sits somewhere to the left of Amit.\n• Manoj sits somewhere between Farah and Priya.\n• Manoj and Amit are not neighbours.\n• Amit and Tarun are not neighbours.\n• Priya sits somewhere between Manoj and Amit.\n• Tarun sits somewhere to the left of Amit.\nOnly one order satisfies every clue, left to right: Farah, Tarun, Manoj, Priya, Amit.\nWho sits at the extreme left end? Farah."
+ },
+ {
+  "topic": "number-series",
+  "question": "Find the missing number: 5, 13, 29, 61, 125, ?, 509",
+  "options": [
+   "253",
+   "256",
+   "190",
+   "250"
+  ],
+  "answer": 0,
+  "explanation": "Each term = previous × 2 + 3.\nSo the missing term is 253.\nFull series: 5, 13, 29, 61, 125, 253, 509."
+ },
+ {
+  "topic": "direction-sense",
+  "question": "A person starts walking towards South and covers 10 km, then turns right and walks 2 km, then turns right and walks 4 km. In which direction is the person now with respect to the starting point?",
+  "options": [
+   "North",
+   "South-East",
+   "North-West",
+   "South-West"
+  ],
+  "answer": 3,
+  "explanation": "Use east as +x and north as +y. 10 km South: (0, -10).\nTurn right to face West, 2 km: (-2, -10).\nTurn right to face North, 4 km: (-2, -6).\nNet: 2 km west, 6 km south.\nSo the person is to the South-West of the start."
+ },
+ {
+  "topic": "ranking",
+  "question": "In a row of 35 people, P is 6th from the left and Q is 8th from the right. How many people are between them?",
+  "options": [
+   "22",
+   "23",
+   "18",
+   "21"
+  ],
+  "answer": 3,
+  "explanation": "P and everyone to P's left: 6. Q and everyone to Q's right: 8.\nSince 6 + 8 < 35, they don't overlap. Between them: 35 − (6 + 8) = 21."
+ },
+ {
+  "topic": "number-series",
+  "question": "Find the missing number: 19, 22, 39, 46, 67, ?, 103",
+  "options": [
+   "88",
+   "78",
+   "83",
+   "90"
+  ],
+  "answer": 1,
+  "explanation": "Each term = n² + 3, then n² − 3, alternately, for n = 4, 5, …\nSo the missing term is 78.\nFull series: 19, 22, 39, 46, 67, 78, 103."
+ },
+ {
+  "topic": "coding-decoding",
+  "question": "In a certain code, TRADE is written as UTDHJ. How will BANK be written in that code?",
+  "options": [
+   "AYKG",
+   "CCQO",
+   "DDRP",
+   "KNAB"
+  ],
+  "answer": 1,
+  "explanation": "Compare TRADE with UTDHJ letter by letter: T→U (+1), R→T (+2), A→D (+3), D→H (+4), E→J (+5).\nRule: letters shifted by a fixed rule.\nApply it to BANK: B→C, A→C, N→Q, K→O, giving CCQO."
+ },
+ {
+  "topic": "seating-arrangement",
+  "question": "5 friends Lata, Rahul, Tarun, Usha, Varun sit in a straight row facing north. Varun sits somewhere to the left of Lata. Rahul sits somewhere between Varun and Tarun. Tarun and Rahul are not neighbours. Exactly one person sits between Usha and Lata. Rahul sits somewhere to the left of Lata. Usha sits somewhere between Varun and Rahul.\nWho sits exactly in the middle?",
+  "options": [
+   "Rahul",
+   "Varun",
+   "Lata",
+   "Usha"
+  ],
+  "answer": 0,
+  "explanation": "Start with the clues that fix a position (ends, 'immediately left of'), then place the rest.\n• Varun sits somewhere to the left of Lata.\n• Rahul sits somewhere between Varun and Tarun.\n• Tarun and Rahul are not neighbours.\n• Exactly one person sits between Usha and Lata.\n• Rahul sits somewhere to the left of Lata.\n• Usha sits somewhere between Varun and Rahul.\nOnly one order satisfies every clue, left to right: Varun, Usha, Rahul, Lata, Tarun.\nWho sits exactly in the middle? Rahul."
+ },
+ {
+  "topic": "seating-arrangement",
+  "question": "5 friends Imran, Tarun, Varun, Wasim, Yash sit in a straight row facing north. Varun sits somewhere to the left of Imran. Imran sits at one of the extreme ends. Exactly one person sits between Yash and Imran. Varun sits somewhere between Wasim and Imran. Tarun and Wasim are not neighbours.\nWho sits at the extreme left end?",
+  "options": [
+   "Yash",
+   "Varun",
+   "Tarun",
+   "Wasim"
+  ],
+  "answer": 3,
+  "explanation": "Start with the clues that fix a position (ends, 'immediately left of'), then place the rest.\n• Varun sits somewhere to the left of Imran.\n• Imran sits at one of the extreme ends.\n• Exactly one person sits between Yash and Imran.\n• Varun sits somewhere between Wasim and Imran.\n• Tarun and Wasim are not neighbours.\nOnly one order satisfies every clue, left to right: Wasim, Varun, Yash, Tarun, Imran.\nWho sits at the extreme left end? Wasim."
+ },
+ {
+  "topic": "ranking",
+  "question": "In a row of 40 people, P is 11th from the left and Q is 14th from the right. How many people are between them?",
+  "options": [
+   "16",
+   "15",
+   "20",
+   "11"
+  ],
+  "answer": 1,
+  "explanation": "P and everyone to P's left: 11. Q and everyone to Q's right: 14.\nSince 11 + 14 < 40, they don't overlap. Between them: 40 − (11 + 14) = 15."
+ },
+ {
+  "topic": "inequality",
+  "question": "Statements: G ≤ S < W < N > Q\nConclusions:\nI. N ≥ S\nII. Q ≥ S",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 0,
+  "explanation": "Read the chain G ≤ S < W < N > Q from N to S and from Q to S. A mix of > and < (or ≥ and ≤) between two letters breaks the link.\nI: N ≥ S always holds in the chain, so it follows.\nII: Q ≥ S can fail (e.g. Q = 0, S = 1 fits every statement), so it does not follow.\nAnswer: Only conclusion I follows."
+ },
+ {
+  "topic": "ranking",
+  "question": "In a row of 28 people, P is 10th from the left and Q is 6th from the right. How many people are between them?",
+  "options": [
+   "18",
+   "17",
+   "6",
+   "12"
+  ],
+  "answer": 3,
+  "explanation": "P and everyone to P's left: 10. Q and everyone to Q's right: 6.\nSince 10 + 6 < 28, they don't overlap. Between them: 28 − (10 + 6) = 12."
+ },
+ {
+  "topic": "direction-sense",
+  "question": "A person starts walking towards West and covers 9 km, then turns left and walks 6 km, then turns left and walks 10 km, then turns right and walks 12 km. In which direction is the person now with respect to the starting point?",
+  "options": [
+   "North",
+   "South",
+   "North-East",
+   "South-East"
+  ],
+  "answer": 3,
+  "explanation": "Use east as +x and north as +y. 9 km West: (-9, 0).\nTurn left to face South, 6 km: (-9, -6).\nTurn left to face East, 10 km: (1, -6).\nTurn right to face South, 12 km: (1, -18).\nNet: 1 km east, 18 km south.\nSo the person is to the South-East of the start."
+ },
+ {
+  "topic": "ranking",
+  "question": "Kiran ranks 7th from the top and 22th from the bottom in a class. How many students are in the class?",
+  "options": [
+   "38",
+   "34",
+   "28",
+   "30"
+  ],
+  "answer": 2,
+  "explanation": "Counting from the top (7) and from the bottom (22) counts this student twice.\nTotal = 7 + 22 − 1 = 28."
+ },
+ {
+  "topic": "seating-arrangement",
+  "question": "5 friends Chetan, Deepa, Tarun, Varun, Yash sit in a straight row facing north. Tarun sits somewhere between Chetan and Varun. Tarun sits immediately to the left of Deepa. Yash sits somewhere between Chetan and Deepa. Exactly one person sits between Deepa and Yash. Deepa sits somewhere to the left of Varun.\nWho sits at the extreme right end?",
+  "options": [
+   "Yash",
+   "Chetan",
+   "Deepa",
+   "Varun"
+  ],
+  "answer": 3,
+  "explanation": "Start with the clues that fix a position (ends, 'immediately left of'), then place the rest.\n• Tarun sits somewhere between Chetan and Varun.\n• Tarun sits immediately to the left of Deepa.\n• Yash sits somewhere between Chetan and Deepa.\n• Exactly one person sits between Deepa and Yash.\n• Deepa sits somewhere to the left of Varun.\nOnly one order satisfies every clue, left to right: Chetan, Yash, Tarun, Deepa, Varun.\nWho sits at the extreme right end? Varun."
+ },
+ {
+  "topic": "direction-sense",
+  "question": "A person starts walking towards West and covers 2 km, then turns left and walks 12 km, then turns left and walks 3 km. In which direction is the person now with respect to the starting point?",
+  "options": [
+   "North-West",
+   "North-East",
+   "South-East",
+   "North"
+  ],
+  "answer": 2,
+  "explanation": "Use east as +x and north as +y. 2 km West: (-2, 0).\nTurn left to face South, 12 km: (-2, -12).\nTurn left to face East, 3 km: (1, -12).\nNet: 1 km east, 12 km south.\nSo the person is to the South-East of the start."
+ },
+ {
+  "topic": "seating-arrangement",
+  "question": "5 friends Chetan, Deepa, Neha, Rahul, Sneha sit in a straight row facing north. Deepa and Chetan are not neighbours. Exactly one person sits between Chetan and Rahul. Neha sits immediately to the left of Deepa. Neha sits somewhere to the left of Chetan. Sneha sits somewhere to the left of Chetan.\nWho sits second from the left end?",
+  "options": [
+   "Neha",
+   "Chetan",
+   "Sneha",
+   "Deepa"
+  ],
+  "answer": 3,
+  "explanation": "Start with the clues that fix a position (ends, 'immediately left of'), then place the rest.\n• Deepa and Chetan are not neighbours.\n• Exactly one person sits between Chetan and Rahul.\n• Neha sits immediately to the left of Deepa.\n• Neha sits somewhere to the left of Chetan.\n• Sneha sits somewhere to the left of Chetan.\nOnly one order satisfies every clue, left to right: Neha, Deepa, Rahul, Sneha, Chetan.\nWho sits second from the left end? Deepa."
+ },
+ {
+  "topic": "inequality",
+  "question": "Statements: M = G < F = Y > V\nConclusions:\nI. F < M\nII. V < M",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 3,
+  "explanation": "Read the chain M = G < F = Y > V from F to M and from V to M. A mix of > and < (or ≥ and ≤) between two letters breaks the link.\nI: F < M can fail (e.g. F = 1, M = 0 fits every statement), so it does not follow.\nII: V < M can fail (e.g. V = 0, M = 0 fits every statement), so it does not follow.\nAnswer: Neither conclusion I nor II follows."
+ },
+ {
+  "topic": "seating-arrangement",
+  "question": "5 friends Amit, Eshan, Manoj, Priya, Rahul sit in a straight row facing north. Priya sits somewhere between Eshan and Amit. Manoj sits immediately to the left of Eshan. Amit and Eshan are not neighbours. Eshan sits somewhere to the left of Rahul. Rahul sits immediately to the left of Amit.\nWho sits at the extreme right end?",
+  "options": [
+   "Rahul",
+   "Amit",
+   "Manoj",
+   "Eshan"
+  ],
+  "answer": 1,
+  "explanation": "Start with the clues that fix a position (ends, 'immediately left of'), then place the rest.\n• Priya sits somewhere between Eshan and Amit.\n• Manoj sits immediately to the left of Eshan.\n• Amit and Eshan are not neighbours.\n• Eshan sits somewhere to the left of Rahul.\n• Rahul sits immediately to the left of Amit.\nOnly one order satisfies every clue, left to right: Manoj, Eshan, Priya, Rahul, Amit.\nWho sits at the extreme right end? Amit."
+ },
+ {
+  "topic": "direction-sense",
+  "question": "A person starts walking towards North and covers 4 km, then turns left and walks 8 km, then turns right and walks 5 km. In which direction is the person now with respect to the starting point?",
+  "options": [
+   "South-West",
+   "West",
+   "South",
+   "North-West"
+  ],
+  "answer": 3,
+  "explanation": "Use east as +x and north as +y. 4 km North: (0, 4).\nTurn left to face West, 8 km: (-8, 4).\nTurn right to face North, 5 km: (-8, 9).\nNet: 8 km west, 9 km north.\nSo the person is to the North-West of the start."
+ },
+ {
+  "topic": "seating-arrangement",
+  "question": "5 friends Deepa, Eshan, Lata, Neha, Yash sit in a straight row facing north. Neha and Yash are not neighbours. Eshan sits immediately to the left of Lata. Exactly one person sits between Lata and Yash. Neha sits at the extreme left end. Yash sits immediately to the left of Eshan.\nWho sits exactly in the middle?",
+  "options": [
+   "Eshan",
+   "Neha",
+   "Yash",
+   "Deepa"
+  ],
+  "answer": 2,
+  "explanation": "Start with the clues that fix a position (ends, 'immediately left of'), then place the rest.\n• Neha and Yash are not neighbours.\n• Eshan sits immediately to the left of Lata.\n• Exactly one person sits between Lata and Yash.\n• Neha sits at the extreme left end.\n• Yash sits immediately to the left of Eshan.\nOnly one order satisfies every clue, left to right: Neha, Deepa, Yash, Eshan, Lata.\nWho sits exactly in the middle? Yash."
+ },
+ {
+  "topic": "seating-arrangement",
+  "question": "5 friends Amit, Imran, Kiran, Neha, Varun sit in a straight row facing north. Imran sits somewhere between Amit and Kiran. Imran and Amit are not neighbours. Varun sits somewhere to the left of Kiran. Imran sits somewhere to the left of Varun. Kiran and Neha are not neighbours.\nWho sits exactly in the middle?",
+  "options": [
+   "Varun",
+   "Amit",
+   "Neha",
+   "Imran"
+  ],
+  "answer": 3,
+  "explanation": "Start with the clues that fix a position (ends, 'immediately left of'), then place the rest.\n• Imran sits somewhere between Amit and Kiran.\n• Imran and Amit are not neighbours.\n• Varun sits somewhere to the left of Kiran.\n• Imran sits somewhere to the left of Varun.\n• Kiran and Neha are not neighbours.\nOnly one order satisfies every clue, left to right: Amit, Neha, Imran, Varun, Kiran.\nWho sits exactly in the middle? Imran."
+ },
+ {
+  "topic": "inequality",
+  "question": "Statements: A < T = G ≥ C > F\nConclusions:\nI. T = C\nII. C ≤ G",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 1,
+  "explanation": "Read the chain A < T = G ≥ C > F from T to C and from C to G. A mix of > and < (or ≥ and ≤) between two letters breaks the link.\nI: T = C can fail (e.g. T = 2, C = 1 fits every statement), so it does not follow.\nII: C ≤ G always holds in the chain, so it follows.\nAnswer: Only conclusion II follows."
+ },
+ {
+  "topic": "syllogism",
+  "question": "Statements: All lamps are pens. No pens is boxes. No lamps is boxes.\nConclusions:\nI. Some lamps are not boxes.\nII. Some boxes are not pens.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 3,
+  "explanation": "Draw the statements as Venn diagrams: All lamps are pens. No pens is boxes. No lamps is boxes.\nConclusion I (Some lamps are not boxes.) fails in at least one possible diagram, so it does not follow.\nConclusion II (Some boxes are not pens.) fails in at least one possible diagram, so it does not follow.\nAnswer: Neither conclusion I nor II follows."
+ },
+ {
+  "topic": "syllogism",
+  "question": "Statements: All bags are chairs. Some chairs are books. No bags is books.\nConclusions:\nI. All bags are chairs.\nII. All bags are books.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 0,
+  "explanation": "Draw the statements as Venn diagrams: All bags are chairs. Some chairs are books. No bags is books.\nConclusion I (All bags are chairs.) is true in every diagram the statements allow, so it follows.\nConclusion II (All bags are books.) fails in at least one possible diagram, so it does not follow.\nAnswer: Only conclusion I follows."
+ },
+ {
+  "topic": "number-series",
+  "question": "Find the missing number: 7, 3, 15, 6, 23, ?, 31, 24",
+  "options": [
+   "10",
+   "11",
+   "12",
+   "9"
+  ],
+  "answer": 2,
+  "explanation": "Two series alternate: odd places add 8 (7, 15, 23, 31), even places multiply by 2 (3, 6, 12, 24).\nSo the missing term is 12.\nFull series: 7, 3, 15, 6, 23, 12, 31, 24."
+ },
+ {
+  "topic": "syllogism",
+  "question": "Statements: All roads are cups. Some cups are rivers. Some rivers are roads.\nConclusions:\nI. All roads are rivers.\nII. Some rivers are roads.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 1,
+  "explanation": "Draw the statements as Venn diagrams: All roads are cups. Some cups are rivers. Some rivers are roads.\nConclusion I (All roads are rivers.) fails in at least one possible diagram, so it does not follow.\nConclusion II (Some rivers are roads.) is true in every diagram the statements allow, so it follows.\nAnswer: Only conclusion II follows."
+ },
+ {
+  "topic": "syllogism",
+  "question": "Statements: All lamps are hills. Some hills are not cups. All lamps are hills.\nConclusions:\nI. No lamps is hills.\nII. All lamps are cups.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 3,
+  "explanation": "Draw the statements as Venn diagrams: All lamps are hills. Some hills are not cups. All lamps are hills.\nConclusion I (No lamps is hills.) fails in at least one possible diagram, so it does not follow.\nConclusion II (All lamps are cups.) fails in at least one possible diagram, so it does not follow.\nAnswer: Neither conclusion I nor II follows."
+ },
+ {
+  "topic": "inequality",
+  "question": "Statements: T > K ≤ V ≤ R ≤ B\nConclusions:\nI. R ≥ V\nII. K ≤ V",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 4,
+  "explanation": "Read the chain T > K ≤ V ≤ R ≤ B from R to V and from K to V. A mix of > and < (or ≥ and ≤) between two letters breaks the link.\nI: R ≥ V always holds in the chain, so it follows.\nII: K ≤ V always holds in the chain, so it follows.\nAnswer: Both conclusions I and II follow."
+ },
+ {
+  "topic": "syllogism",
+  "question": "Statements: No tables is keys. All keys are hills. No tables is keys.\nConclusions:\nI. Some keys are tables.\nII. Some tables are keys.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 3,
+  "explanation": "Draw the statements as Venn diagrams: No tables is keys. All keys are hills. No tables is keys.\nConclusion I (Some keys are tables.) fails in at least one possible diagram, so it does not follow.\nConclusion II (Some tables are keys.) fails in at least one possible diagram, so it does not follow.\nAnswer: Neither conclusion I nor II follows."
+ },
+ {
+  "topic": "syllogism",
+  "question": "Statements: No shirts is books. No books is bags. All bags are shirts.\nConclusions:\nI. All shirts are bags.\nII. Some books are not shirts.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 3,
+  "explanation": "Draw the statements as Venn diagrams: No shirts is books. No books is bags. All bags are shirts.\nConclusion I (All shirts are bags.) fails in at least one possible diagram, so it does not follow.\nConclusion II (Some books are not shirts.) fails in at least one possible diagram, so it does not follow.\nAnswer: Neither conclusion I nor II follows."
+ },
+ {
+  "topic": "inequality",
+  "question": "Statements: U ≥ F < R > A ≤ G\nConclusions:\nI. G < A\nII. F = R",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 3,
+  "explanation": "Read the chain U ≥ F < R > A ≤ G from G to A and from F to R. A mix of > and < (or ≥ and ≤) between two letters breaks the link.\nI: G < A can fail (e.g. G = 0, A = 0 fits every statement), so it does not follow.\nII: F = R can fail (e.g. F = 0, R = 1 fits every statement), so it does not follow.\nAnswer: Neither conclusion I nor II follows."
+ },
+ {
+  "topic": "seating-arrangement",
+  "question": "5 friends Amit, Farah, Hema, Imran, Neha sit in a straight row facing north. Imran and Amit are not neighbours. Farah sits somewhere between Imran and Neha. Hema sits somewhere between Amit and Neha. Amit sits at one of the extreme ends. Amit sits somewhere to the left of Farah. Farah sits somewhere between Amit and Neha.\nWho sits second from the left end?",
+  "options": [
+   "Neha",
+   "Amit",
+   "Hema",
+   "Farah"
+  ],
+  "answer": 2,
+  "explanation": "Start with the clues that fix a position (ends, 'immediately left of'), then place the rest.\n• Imran and Amit are not neighbours.\n• Farah sits somewhere between Imran and Neha.\n• Hema sits somewhere between Amit and Neha.\n• Amit sits at one of the extreme ends.\n• Amit sits somewhere to the left of Farah.\n• Farah sits somewhere between Amit and Neha.\nOnly one order satisfies every clue, left to right: Amit, Hema, Imran, Farah, Neha.\nWho sits second from the left end? Hema."
+ },
+ {
+  "topic": "seating-arrangement",
+  "question": "5 friends Bhavna, Manoj, Priya, Tarun, Zoya sit in a straight row facing north. Tarun sits immediately to the left of Bhavna. Bhavna sits somewhere to the left of Zoya. Exactly one person sits between Zoya and Priya. Exactly one person sits between Tarun and Priya. Exactly one person sits between Manoj and Bhavna.\nWho sits immediately to the right of Priya?",
+  "options": [
+   "Manoj",
+   "Priya",
+   "Zoya",
+   "Tarun"
+  ],
+  "answer": 0,
+  "explanation": "Start with the clues that fix a position (ends, 'immediately left of'), then place the rest.\n• Tarun sits immediately to the left of Bhavna.\n• Bhavna sits somewhere to the left of Zoya.\n• Exactly one person sits between Zoya and Priya.\n• Exactly one person sits between Tarun and Priya.\n• Exactly one person sits between Manoj and Bhavna.\nOnly one order satisfies every clue, left to right: Tarun, Bhavna, Priya, Manoj, Zoya.\nWho sits immediately to the right of Priya? Manoj."
+ },
+ {
+  "topic": "seating-arrangement",
+  "question": "5 friends Deepa, Manoj, Sneha, Yash, Zoya sit in a straight row facing north. Zoya sits immediately to the left of Deepa. Sneha and Zoya are not neighbours. Yash and Zoya are not neighbours. Sneha sits somewhere between Zoya and Manoj. Exactly one person sits between Sneha and Yash. Sneha sits somewhere between Zoya and Yash.\nWho sits at the extreme right end?",
+  "options": [
+   "Manoj",
+   "Zoya",
+   "Sneha",
+   "Yash"
+  ],
+  "answer": 3,
+  "explanation": "Start with the clues that fix a position (ends, 'immediately left of'), then place the rest.\n• Zoya sits immediately to the left of Deepa.\n• Sneha and Zoya are not neighbours.\n• Yash and Zoya are not neighbours.\n• Sneha sits somewhere between Zoya and Manoj.\n• Exactly one person sits between Sneha and Yash.\n• Sneha sits somewhere between Zoya and Yash.\nOnly one order satisfies every clue, left to right: Zoya, Deepa, Sneha, Manoj, Yash.\nWho sits at the extreme right end? Yash."
+ },
+ {
+  "topic": "syllogism",
+  "question": "Statements: No lamps is keys. Some keys are books. Some keys are books.\nConclusions:\nI. Some lamps are books.\nII. Some keys are not books.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 3,
+  "explanation": "Draw the statements as Venn diagrams: No lamps is keys. Some keys are books. Some keys are books.\nConclusion I (Some lamps are books.) fails in at least one possible diagram, so it does not follow.\nConclusion II (Some keys are not books.) fails in at least one possible diagram, so it does not follow.\nAnswer: Neither conclusion I nor II follows."
+ },
+ {
+  "topic": "ranking",
+  "question": "Imran ranks 7th from the top and 14th from the bottom in a class. How many students are in the class?",
+  "options": [
+   "18",
+   "10",
+   "24",
+   "20"
+  ],
+  "answer": 3,
+  "explanation": "Counting from the top (7) and from the bottom (14) counts this student twice.\nTotal = 7 + 14 − 1 = 20."
+ },
+ {
+  "topic": "syllogism",
+  "question": "Statements: No lamps is hills. Some hills are not books. All books are lamps.\nConclusions:\nI. No books is hills.\nII. No hills is lamps.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 4,
+  "explanation": "Draw the statements as Venn diagrams: No lamps is hills. Some hills are not books. All books are lamps.\nConclusion I (No books is hills.) is true in every diagram the statements allow, so it follows.\nConclusion II (No hills is lamps.) is true in every diagram the statements allow, so it follows.\nAnswer: Both conclusions I and II follow."
+ },
+ {
+  "topic": "inequality",
+  "question": "Statements: N ≥ W ≤ V ≥ K ≥ B\nConclusions:\nI. N ≤ V\nII. W ≥ K",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 3,
+  "explanation": "Read the chain N ≥ W ≤ V ≥ K ≥ B from N to V and from W to K. A mix of > and < (or ≥ and ≤) between two letters breaks the link.\nI: N ≤ V can fail (e.g. N = 1, V = 0 fits every statement), so it does not follow.\nII: W ≥ K can fail (e.g. W = 0, K = 1 fits every statement), so it does not follow.\nAnswer: Neither conclusion I nor II follows."
+ },
+ {
+  "topic": "syllogism",
+  "question": "Statements: All books are hills. Some hills are not pens. No hills is pens.\nConclusions:\nI. All hills are books.\nII. No hills is books.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 3,
+  "explanation": "Draw the statements as Venn diagrams: All books are hills. Some hills are not pens. No hills is pens.\nConclusion I (All hills are books.) fails in at least one possible diagram, so it does not follow.\nConclusion II (No hills is books.) fails in at least one possible diagram, so it does not follow.\nAnswer: Neither conclusion I nor II follows."
+ },
+ {
+  "topic": "syllogism",
+  "question": "Statements: All chairs are roads. Some roads are not trees. Some trees are chairs.\nConclusions:\nI. Some roads are chairs.\nII. Some chairs are roads.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 4,
+  "explanation": "Draw the statements as Venn diagrams: All chairs are roads. Some roads are not trees. Some trees are chairs.\nConclusion I (Some roads are chairs.) is true in every diagram the statements allow, so it follows.\nConclusion II (Some chairs are roads.) is true in every diagram the statements allow, so it follows.\nAnswer: Both conclusions I and II follow."
+ },
+ {
+  "topic": "syllogism",
+  "question": "Statements: All bags are doors. Some doors are not keys. No keys is bags.\nConclusions:\nI. All doors are keys.\nII. Some doors are bags.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 3,
+  "explanation": "Draw the statements as Venn diagrams: All bags are doors. Some doors are not keys. No keys is bags.\nConclusion I (All doors are keys.) fails in at least one possible diagram, so it does not follow.\nConclusion II (Some doors are bags.) fails in at least one possible diagram, so it does not follow.\nAnswer: Neither conclusion I nor II follows."
+ },
+ {
+  "topic": "syllogism",
+  "question": "Statements: Some lamps are stones. All stones are keys. Some stones are lamps.\nConclusions:\nI. Some lamps are not stones.\nII. All stones are lamps.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 3,
+  "explanation": "Draw the statements as Venn diagrams: Some lamps are stones. All stones are keys. Some stones are lamps.\nConclusion I (Some lamps are not stones.) fails in at least one possible diagram, so it does not follow.\nConclusion II (All stones are lamps.) fails in at least one possible diagram, so it does not follow.\nAnswer: Neither conclusion I nor II follows."
+ },
+ {
+  "topic": "seating-arrangement",
+  "question": "5 friends Gautam, Kiran, Manoj, Priya, Varun sit in a straight row facing north. Priya and Varun are not neighbours. Kiran sits somewhere between Priya and Manoj. Exactly one person sits between Varun and Kiran. Gautam and Kiran are not neighbours. Gautam sits somewhere to the left of Manoj. Kiran sits somewhere to the left of Manoj. Manoj and Priya are not neighbours.\nWho sits at the extreme right end?",
+  "options": [
+   "Kiran",
+   "Priya",
+   "Varun",
+   "Manoj"
+  ],
+  "answer": 2,
+  "explanation": "Start with the clues that fix a position (ends, 'immediately left of'), then place the rest.\n• Priya and Varun are not neighbours.\n• Kiran sits somewhere between Priya and Manoj.\n• Exactly one person sits between Varun and Kiran.\n• Gautam and Kiran are not neighbours.\n• Gautam sits somewhere to the left of Manoj.\n• Kiran sits somewhere to the left of Manoj.\n• Manoj and Priya are not neighbours.\nOnly one order satisfies every clue, left to right: Gautam, Priya, Kiran, Manoj, Varun.\nWho sits at the extreme right end? Varun."
+ },
+ {
+  "topic": "number-series",
+  "question": "Find the missing number: 6, 8, 15, 16, ?, 32, 33, 64",
+  "options": [
+   "26",
+   "29",
+   "21",
+   "24"
+  ],
+  "answer": 3,
+  "explanation": "Two series alternate: odd places add 9 (6, 15, 24, 33), even places multiply by 2 (8, 16, 32, 64).\nSo the missing term is 24.\nFull series: 6, 8, 15, 16, 24, 32, 33, 64."
+ },
+ {
+  "topic": "syllogism",
+  "question": "Statements: Some doors are not boxes. No boxes is lamps. No lamps is boxes.\nConclusions:\nI. No boxes is doors.\nII. Some lamps are boxes.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 3,
+  "explanation": "Draw the statements as Venn diagrams: Some doors are not boxes. No boxes is lamps. No lamps is boxes.\nConclusion I (No boxes is doors.) fails in at least one possible diagram, so it does not follow.\nConclusion II (Some lamps are boxes.) fails in at least one possible diagram, so it does not follow.\nAnswer: Neither conclusion I nor II follows."
+ },
+ {
+  "topic": "ranking",
+  "question": "Rahul ranks 23th from the top and 5th from the bottom in a class. How many students are in the class?",
+  "options": [
+   "23",
+   "27",
+   "26",
+   "20"
+  ],
+  "answer": 1,
+  "explanation": "Counting from the top (23) and from the bottom (5) counts this student twice.\nTotal = 23 + 5 − 1 = 27."
+ },
+ {
+  "topic": "direction-sense",
+  "question": "A person starts walking towards South and covers 6 km, then turns right and walks 12 km, then turns left and walks 10 km, then turns left and walks 3 km. In which direction is the person now with respect to the starting point?",
+  "options": [
+   "South-West",
+   "West",
+   "South",
+   "East"
+  ],
+  "answer": 0,
+  "explanation": "Use east as +x and north as +y. 6 km South: (0, -6).\nTurn right to face West, 12 km: (-12, -6).\nTurn left to face South, 10 km: (-12, -16).\nTurn left to face East, 3 km: (-9, -16).\nNet: 9 km west, 16 km south.\nSo the person is to the South-West of the start."
+ },
+ {
+  "topic": "coding-decoding",
+  "question": "In a certain code, TABLE is written as UCEPJ. How will SHARE be written in that code?",
+  "options": [
+   "RFXNZ",
+   "TJDVJ",
+   "UKEWK",
+   "ERAHS"
+  ],
+  "answer": 1,
+  "explanation": "Compare TABLE with UCEPJ letter by letter: T→U (+1), A→C (+2), B→E (+3), L→P (+4), E→J (+5).\nRule: letters shifted by a fixed rule.\nApply it to SHARE: S→T, H→J, A→D, R→V, E→J, giving TJDVJ."
+ },
+ {
+  "topic": "inequality",
+  "question": "Statements: T < J = N ≤ U > E\nConclusions:\nI. T = J\nII. N > J",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 3,
+  "explanation": "Read the chain T < J = N ≤ U > E from T to J and from N to J. A mix of > and < (or ≥ and ≤) between two letters breaks the link.\nI: T = J can fail (e.g. T = 0, J = 1 fits every statement), so it does not follow.\nII: N > J can fail (e.g. N = 1, J = 1 fits every statement), so it does not follow.\nAnswer: Neither conclusion I nor II follows."
+ },
+ {
+  "topic": "ranking",
+  "question": "In a class of 39 students, Farah ranks 15th from the top. What is the rank from the bottom?",
+  "options": [
+   "31",
+   "27",
+   "25",
+   "20"
+  ],
+  "answer": 2,
+  "explanation": "14 students are above, so 39 − 15 = 24 are below.\nRank from the bottom = 24 + 1 = 25."
+ },
+ {
+  "topic": "syllogism",
+  "question": "Statements: Some cups are chairs. Some chairs are not tables. All cups are tables.\nConclusions:\nI. Some tables are not cups.\nII. All chairs are tables.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 3,
+  "explanation": "Draw the statements as Venn diagrams: Some cups are chairs. Some chairs are not tables. All cups are tables.\nConclusion I (Some tables are not cups.) fails in at least one possible diagram, so it does not follow.\nConclusion II (All chairs are tables.) fails in at least one possible diagram, so it does not follow.\nAnswer: Neither conclusion I nor II follows."
+ },
+ {
+  "topic": "coding-decoding",
+  "question": "In a certain code, RATE is written as SCWI. How will BANK be written in that code?",
+  "options": [
+   "AYKG",
+   "CCQO",
+   "DDRP",
+   "KNAB"
+  ],
+  "answer": 1,
+  "explanation": "Compare RATE with SCWI letter by letter: R→S (+1), A→C (+2), T→W (+3), E→I (+4).\nRule: letters shifted by a fixed rule.\nApply it to BANK: B→C, A→C, N→Q, K→O, giving CCQO."
+ },
+ {
+  "topic": "inequality",
+  "question": "Statements: B < G ≤ J < W ≥ T\nConclusions:\nI. J > B\nII. B = W",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 0,
+  "explanation": "Read the chain B < G ≤ J < W ≥ T from J to B and from B to W. A mix of > and < (or ≥ and ≤) between two letters breaks the link.\nI: J > B always holds in the chain, so it follows.\nII: B = W can fail (e.g. B = 0, W = 2 fits every statement), so it does not follow.\nAnswer: Only conclusion I follows."
+ },
+ {
+  "topic": "direction-sense",
+  "question": "A person starts walking towards North and covers 2 km, then turns left and walks 6 km, then turns right and walks 6 km, then turns left and walks 12 km. In which direction is the person now with respect to the starting point?",
+  "options": [
+   "South-West",
+   "North-East",
+   "South-East",
+   "North-West"
+  ],
+  "answer": 3,
+  "explanation": "Use east as +x and north as +y. 2 km North: (0, 2).\nTurn left to face West, 6 km: (-6, 2).\nTurn right to face North, 6 km: (-6, 8).\nTurn left to face West, 12 km: (-18, 8).\nNet: 18 km west, 8 km north.\nSo the person is to the North-West of the start."
+ },
+ {
+  "topic": "syllogism",
+  "question": "Statements: All lamps are hills. Some hills are not coins. No lamps is hills.\nConclusions:\nI. All lamps are coins.\nII. Some hills are not lamps.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 4,
+  "explanation": "Draw the statements as Venn diagrams: All lamps are hills. Some hills are not coins. No lamps is hills.\nConclusion I (All lamps are coins.) is true in every diagram the statements allow, so it follows.\nConclusion II (Some hills are not lamps.) is true in every diagram the statements allow, so it follows.\nAnswer: Both conclusions I and II follow."
+ },
+ {
+  "topic": "ranking",
+  "question": "In a class of 43 students, Hema ranks 8th from the top. What is the rank from the bottom?",
+  "options": [
+   "43",
+   "36",
+   "27",
+   "29"
+  ],
+  "answer": 1,
+  "explanation": "7 students are above, so 43 − 8 = 35 are below.\nRank from the bottom = 35 + 1 = 36."
+ },
+ {
+  "topic": "seating-arrangement",
+  "question": "5 friends Eshan, Gautam, Hema, Tarun, Wasim sit in a straight row facing north. Eshan sits somewhere between Hema and Gautam. Exactly one person sits between Hema and Tarun. Hema sits immediately to the left of Eshan. Wasim sits somewhere to the left of Gautam. Wasim sits somewhere between Hema and Gautam. Eshan sits immediately to the left of Tarun.\nWho sits at the extreme left end?",
+  "options": [
+   "Gautam",
+   "Hema",
+   "Tarun",
+   "Wasim"
+  ],
+  "answer": 1,
+  "explanation": "Start with the clues that fix a position (ends, 'immediately left of'), then place the rest.\n• Eshan sits somewhere between Hema and Gautam.\n• Exactly one person sits between Hema and Tarun.\n• Hema sits immediately to the left of Eshan.\n• Wasim sits somewhere to the left of Gautam.\n• Wasim sits somewhere between Hema and Gautam.\n• Eshan sits immediately to the left of Tarun.\nOnly one order satisfies every clue, left to right: Hema, Eshan, Tarun, Wasim, Gautam.\nWho sits at the extreme left end? Hema."
+ },
+ {
+  "topic": "seating-arrangement",
+  "question": "5 friends Imran, Jaya, Manoj, Omkar, Zoya sit in a straight row facing north. Manoj and Zoya are not neighbours. Zoya sits at the extreme left end. Jaya and Zoya are not neighbours. Omkar sits immediately to the left of Jaya. Zoya sits immediately to the left of Omkar. Exactly one person sits between Imran and Omkar.\nWho sits exactly in the middle?",
+  "options": [
+   "Jaya",
+   "Omkar",
+   "Zoya",
+   "Imran"
+  ],
+  "answer": 0,
+  "explanation": "Start with the clues that fix a position (ends, 'immediately left of'), then place the rest.\n• Manoj and Zoya are not neighbours.\n• Zoya sits at the extreme left end.\n• Jaya and Zoya are not neighbours.\n• Omkar sits immediately to the left of Jaya.\n• Zoya sits immediately to the left of Omkar.\n• Exactly one person sits between Imran and Omkar.\nOnly one order satisfies every clue, left to right: Zoya, Omkar, Jaya, Imran, Manoj.\nWho sits exactly in the middle? Jaya."
+ },
+ {
+  "topic": "number-series",
+  "question": "Find the missing number: 9, 4, 15, 12, ?, 36, 27, 108",
+  "options": [
+   "21",
+   "32",
+   "10",
+   "17"
+  ],
+  "answer": 0,
+  "explanation": "Two series alternate: odd places add 6 (9, 15, 21, 27), even places multiply by 3 (4, 12, 36, 108).\nSo the missing term is 21.\nFull series: 9, 4, 15, 12, 21, 36, 27, 108."
+ },
+ {
+  "topic": "direction-sense",
+  "question": "A person starts walking towards North and covers 6 km, then turns left and walks 3 km, then turns right and walks 6 km, then turns right and walks 9 km. In which direction is the person now with respect to the starting point?",
+  "options": [
+   "North",
+   "South-East",
+   "West",
+   "North-East"
+  ],
+  "answer": 3,
+  "explanation": "Use east as +x and north as +y. 6 km North: (0, 6).\nTurn left to face West, 3 km: (-3, 6).\nTurn right to face North, 6 km: (-3, 12).\nTurn right to face East, 9 km: (6, 12).\nNet: 6 km east, 12 km north.\nSo the person is to the North-East of the start."
+ },
+ {
+  "topic": "syllogism",
+  "question": "Statements: No roads is chairs. All chairs are doors. All roads are doors.\nConclusions:\nI. Some roads are chairs.\nII. Some chairs are not roads.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 3,
+  "explanation": "Draw the statements as Venn diagrams: No roads is chairs. All chairs are doors. All roads are doors.\nConclusion I (Some roads are chairs.) fails in at least one possible diagram, so it does not follow.\nConclusion II (Some chairs are not roads.) fails in at least one possible diagram, so it does not follow.\nAnswer: Neither conclusion I nor II follows."
+ },
+ {
+  "topic": "seating-arrangement",
+  "question": "5 friends Eshan, Gautam, Sneha, Usha, Wasim sit in a straight row facing north. Wasim and Eshan are not neighbours. Gautam and Eshan are not neighbours. Wasim sits somewhere between Sneha and Gautam. Eshan sits at one of the extreme ends. Wasim sits somewhere to the left of Eshan. Sneha and Usha are not neighbours. Sneha sits somewhere to the left of Gautam.\nWho sits exactly in the middle?",
+  "options": [
+   "Sneha",
+   "Wasim",
+   "Gautam",
+   "Usha"
+  ],
+  "answer": 2,
+  "explanation": "Start with the clues that fix a position (ends, 'immediately left of'), then place the rest.\n• Wasim and Eshan are not neighbours.\n• Gautam and Eshan are not neighbours.\n• Wasim sits somewhere between Sneha and Gautam.\n• Eshan sits at one of the extreme ends.\n• Wasim sits somewhere to the left of Eshan.\n• Sneha and Usha are not neighbours.\n• Sneha sits somewhere to the left of Gautam.\nOnly one order satisfies every clue, left to right: Sneha, Wasim, Gautam, Usha, Eshan.\nWho sits exactly in the middle? Gautam."
+ },
+ {
+  "topic": "syllogism",
+  "question": "Statements: All cups are roads. All roads are coins. Some roads are cups.\nConclusions:\nI. No coins is cups.\nII. Some roads are cups.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 1,
+  "explanation": "Draw the statements as Venn diagrams: All cups are roads. All roads are coins. Some roads are cups.\nConclusion I (No coins is cups.) fails in at least one possible diagram, so it does not follow.\nConclusion II (Some roads are cups.) is true in every diagram the statements allow, so it follows.\nAnswer: Only conclusion II follows."
+ },
+ {
+  "topic": "inequality",
+  "question": "Statements: S ≤ N ≥ F ≥ B ≥ E\nConclusions:\nI. N ≥ F\nII. E ≤ S",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 0,
+  "explanation": "Read the chain S ≤ N ≥ F ≥ B ≥ E from N to F and from E to S. A mix of > and < (or ≥ and ≤) between two letters breaks the link.\nI: N ≥ F always holds in the chain, so it follows.\nII: E ≤ S can fail (e.g. E = 1, S = 0 fits every statement), so it does not follow.\nAnswer: Only conclusion I follows."
+ },
+ {
+  "topic": "number-series",
+  "question": "Find the missing number: 2, 8, 26, ?, 242, 728, 2186",
+  "options": [
+   "92",
+   "120",
+   "81",
+   "80"
+  ],
+  "answer": 3,
+  "explanation": "Each term = previous × 3 + 2.\nSo the missing term is 80.\nFull series: 2, 8, 26, 80, 242, 728, 2186."
+ },
+ {
+  "topic": "inequality",
+  "question": "Statements: F > X = T = V ≤ L\nConclusions:\nI. T = F\nII. T ≥ V",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 1,
+  "explanation": "Read the chain F > X = T = V ≤ L from T to F and from T to V. A mix of > and < (or ≥ and ≤) between two letters breaks the link.\nI: T = F can fail (e.g. T = 0, F = 1 fits every statement), so it does not follow.\nII: T ≥ V always holds in the chain, so it follows.\nAnswer: Only conclusion II follows."
+ },
+ {
+  "topic": "syllogism",
+  "question": "Statements: All rivers are tables. No tables is bags. All tables are rivers.\nConclusions:\nI. Some rivers are not bags.\nII. Some tables are bags.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 3,
+  "explanation": "Draw the statements as Venn diagrams: All rivers are tables. No tables is bags. All tables are rivers.\nConclusion I (Some rivers are not bags.) fails in at least one possible diagram, so it does not follow.\nConclusion II (Some tables are bags.) fails in at least one possible diagram, so it does not follow.\nAnswer: Neither conclusion I nor II follows."
+ },
+ {
+  "topic": "syllogism",
+  "question": "Statements: Some boxes are bags. Some bags are cups. No boxes is cups.\nConclusions:\nI. All bags are cups.\nII. Some boxes are not bags.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 3,
+  "explanation": "Draw the statements as Venn diagrams: Some boxes are bags. Some bags are cups. No boxes is cups.\nConclusion I (All bags are cups.) fails in at least one possible diagram, so it does not follow.\nConclusion II (Some boxes are not bags.) fails in at least one possible diagram, so it does not follow.\nAnswer: Neither conclusion I nor II follows."
+ },
+ {
+  "topic": "ranking",
+  "question": "In a row of 33 people, P is 8th from the left and Q is 9th from the right. How many people are between them?",
+  "options": [
+   "26",
+   "6",
+   "8",
+   "16"
+  ],
+  "answer": 3,
+  "explanation": "P and everyone to P's left: 8. Q and everyone to Q's right: 9.\nSince 8 + 9 < 33, they don't overlap. Between them: 33 − (8 + 9) = 16."
+ },
+ {
+  "topic": "inequality",
+  "question": "Statements: W ≥ Q ≥ D ≤ S ≥ R\nConclusions:\nI. S = R\nII. D > W",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 3,
+  "explanation": "Read the chain W ≥ Q ≥ D ≤ S ≥ R from S to R and from D to W. A mix of > and < (or ≥ and ≤) between two letters breaks the link.\nI: S = R can fail (e.g. S = 1, R = 0 fits every statement), so it does not follow.\nII: D > W can fail (e.g. D = 0, W = 0 fits every statement), so it does not follow.\nAnswer: Neither conclusion I nor II follows."
+ },
+ {
+  "topic": "direction-sense",
+  "question": "A person starts walking towards West and covers 6 km, then turns left and walks 2 km, then turns left and walks 9 km. In which direction is the person now with respect to the starting point?",
+  "options": [
+   "North-West",
+   "South",
+   "South-East",
+   "North"
+  ],
+  "answer": 2,
+  "explanation": "Use east as +x and north as +y. 6 km West: (-6, 0).\nTurn left to face South, 2 km: (-6, -2).\nTurn left to face East, 9 km: (3, -2).\nNet: 3 km east, 2 km south.\nSo the person is to the South-East of the start."
+ },
+ {
+  "topic": "direction-sense",
+  "question": "A person starts walking towards West and covers 10 km, then turns left and walks 3 km, then turns right and walks 6 km. In which direction is the person now with respect to the starting point?",
+  "options": [
+   "North-West",
+   "East",
+   "South-West",
+   "West"
+  ],
+  "answer": 2,
+  "explanation": "Use east as +x and north as +y. 10 km West: (-10, 0).\nTurn left to face South, 3 km: (-10, -3).\nTurn right to face West, 6 km: (-16, -3).\nNet: 16 km west, 3 km south.\nSo the person is to the South-West of the start."
+ },
+ {
+  "topic": "syllogism",
+  "question": "Statements: Some boxes are not rivers. Some rivers are cups. Some rivers are not cups.\nConclusions:\nI. No rivers is boxes.\nII. Some rivers are not cups.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 1,
+  "explanation": "Draw the statements as Venn diagrams: Some boxes are not rivers. Some rivers are cups. Some rivers are not cups.\nConclusion I (No rivers is boxes.) fails in at least one possible diagram, so it does not follow.\nConclusion II (Some rivers are not cups.) is true in every diagram the statements allow, so it follows.\nAnswer: Only conclusion II follows."
+ },
+ {
+  "topic": "syllogism",
+  "question": "Statements: No boxes is lamps. Some lamps are not books. Some books are lamps.\nConclusions:\nI. No books is lamps.\nII. Some books are lamps.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 1,
+  "explanation": "Draw the statements as Venn diagrams: No boxes is lamps. Some lamps are not books. Some books are lamps.\nConclusion I (No books is lamps.) fails in at least one possible diagram, so it does not follow.\nConclusion II (Some books are lamps.) is true in every diagram the statements allow, so it follows.\nAnswer: Only conclusion II follows."
+ },
+ {
+  "topic": "inequality",
+  "question": "Statements: Z = F ≥ N > K > S\nConclusions:\nI. F < Z\nII. N ≤ F",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 1,
+  "explanation": "Read the chain Z = F ≥ N > K > S from F to Z and from N to F. A mix of > and < (or ≥ and ≤) between two letters breaks the link.\nI: F < Z can fail (e.g. F = 2, Z = 2 fits every statement), so it does not follow.\nII: N ≤ F always holds in the chain, so it follows.\nAnswer: Only conclusion II follows."
+ },
+ {
+  "topic": "coding-decoding",
+  "question": "In a certain code, SCORE is written as TERVJ. How will PRICE be written in that code?",
+  "options": [
+   "OPFYZ",
+   "QTLGJ",
+   "RUMHK",
+   "ECIRP"
+  ],
+  "answer": 1,
+  "explanation": "Compare SCORE with TERVJ letter by letter: S→T (+1), C→E (+2), O→R (+3), R→V (+4), E→J (+5).\nRule: letters shifted by a fixed rule.\nApply it to PRICE: P→Q, R→T, I→L, C→G, E→J, giving QTLGJ."
+ },
+ {
+  "topic": "coding-decoding",
+  "question": "In a certain code, FUND is written as GWQH. How will DEBT be written in that code?",
+  "options": [
+   "CCYP",
+   "FHFY",
+   "EGEX",
+   "TBED"
+  ],
+  "answer": 2,
+  "explanation": "Compare FUND with GWQH letter by letter: F→G (+1), U→W (+2), N→Q (+3), D→H (+4).\nRule: letters shifted by a fixed rule.\nApply it to DEBT: D→E, E→G, B→E, T→X, giving EGEX."
+ },
+ {
+  "topic": "syllogism",
+  "question": "Statements: Some boxes are not books. Some books are not lamps. Some lamps are books.\nConclusions:\nI. No boxes is lamps.\nII. No lamps is books.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 3,
+  "explanation": "Draw the statements as Venn diagrams: Some boxes are not books. Some books are not lamps. Some lamps are books.\nConclusion I (No boxes is lamps.) fails in at least one possible diagram, so it does not follow.\nConclusion II (No lamps is books.) fails in at least one possible diagram, so it does not follow.\nAnswer: Neither conclusion I nor II follows."
+ },
+ {
+  "topic": "number-series",
+  "question": "Find the missing number: 2, 9, 9, 27, 16, 81, ?, 243",
+  "options": [
+   "21",
+   "23",
+   "17",
+   "22"
+  ],
+  "answer": 1,
+  "explanation": "Two series alternate: odd places add 7 (2, 9, 16, 23), even places multiply by 3 (9, 27, 81, 243).\nSo the missing term is 23.\nFull series: 2, 9, 9, 27, 16, 81, 23, 243."
+ },
+ {
+  "topic": "seating-arrangement",
+  "question": "5 friends Chetan, Farah, Sneha, Wasim, Yash sit in a straight row facing north. Farah and Chetan are not neighbours. Yash and Wasim are not neighbours. Chetan sits immediately to the left of Sneha. Farah sits somewhere to the left of Yash. Wasim sits somewhere between Sneha and Yash.\nWho sits exactly in the middle?",
+  "options": [
+   "Sneha",
+   "Farah",
+   "Yash",
+   "Wasim"
+  ],
+  "answer": 3,
+  "explanation": "Start with the clues that fix a position (ends, 'immediately left of'), then place the rest.\n• Farah and Chetan are not neighbours.\n• Yash and Wasim are not neighbours.\n• Chetan sits immediately to the left of Sneha.\n• Farah sits somewhere to the left of Yash.\n• Wasim sits somewhere between Sneha and Yash.\nOnly one order satisfies every clue, left to right: Chetan, Sneha, Wasim, Farah, Yash.\nWho sits exactly in the middle? Wasim."
+ },
+ {
+  "topic": "ranking",
+  "question": "In a row of 38 people, P is 11th from the left and Q is 9th from the right. How many people are between them?",
+  "options": [
+   "9",
+   "18",
+   "17",
+   "20"
+  ],
+  "answer": 1,
+  "explanation": "P and everyone to P's left: 11. Q and everyone to Q's right: 9.\nSince 11 + 9 < 38, they don't overlap. Between them: 38 − (11 + 9) = 18."
+ },
+ {
+  "topic": "syllogism",
+  "question": "Statements: No clocks is trees. No trees is lamps. Some trees are not lamps.\nConclusions:\nI. Some trees are lamps.\nII. Some clocks are trees.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 3,
+  "explanation": "Draw the statements as Venn diagrams: No clocks is trees. No trees is lamps. Some trees are not lamps.\nConclusion I (Some trees are lamps.) fails in at least one possible diagram, so it does not follow.\nConclusion II (Some clocks are trees.) fails in at least one possible diagram, so it does not follow.\nAnswer: Neither conclusion I nor II follows."
+ },
+ {
+  "topic": "ranking",
+  "question": "In a row of 30 people, P is 8th from the left and Q is 12th from the right. How many people are between them?",
+  "options": [
+   "5",
+   "10",
+   "7",
+   "8"
+  ],
+  "answer": 1,
+  "explanation": "P and everyone to P's left: 8. Q and everyone to Q's right: 12.\nSince 8 + 12 < 30, they don't overlap. Between them: 30 − (8 + 12) = 10."
+ },
+ {
+  "topic": "inequality",
+  "question": "Statements: U = S > E < Y ≥ G\nConclusions:\nI. G ≤ Y\nII. Y ≥ G",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 4,
+  "explanation": "Read the chain U = S > E < Y ≥ G from G to Y and from Y to G. A mix of > and < (or ≥ and ≤) between two letters breaks the link.\nI: G ≤ Y always holds in the chain, so it follows.\nII: Y ≥ G always holds in the chain, so it follows.\nAnswer: Both conclusions I and II follow."
+ },
+ {
+  "topic": "seating-arrangement",
+  "question": "5 friends Amit, Neha, Rahul, Tarun, Yash sit in a straight row facing north. Rahul sits somewhere between Neha and Tarun. Amit sits somewhere between Neha and Rahul. Neha sits at the extreme left end. Exactly one person sits between Yash and Amit.\nWho sits at the extreme right end?",
+  "options": [
+   "Rahul",
+   "Tarun",
+   "Amit",
+   "Neha"
+  ],
+  "answer": 1,
+  "explanation": "Start with the clues that fix a position (ends, 'immediately left of'), then place the rest.\n• Rahul sits somewhere between Neha and Tarun.\n• Amit sits somewhere between Neha and Rahul.\n• Neha sits at the extreme left end.\n• Exactly one person sits between Yash and Amit.\nOnly one order satisfies every clue, left to right: Neha, Amit, Rahul, Yash, Tarun.\nWho sits at the extreme right end? Tarun."
+ },
+ {
+  "topic": "seating-arrangement",
+  "question": "5 friends Amit, Imran, Jaya, Lata, Zoya sit in a straight row facing north. Lata sits somewhere between Zoya and Amit. Imran sits somewhere to the left of Amit. Exactly one person sits between Lata and Imran. Exactly one person sits between Jaya and Zoya. Jaya sits immediately to the left of Imran. Lata and Jaya are not neighbours.\nWho sits at the extreme left end?",
+  "options": [
+   "Imran",
+   "Zoya",
+   "Jaya",
+   "Lata"
+  ],
+  "answer": 2,
+  "explanation": "Start with the clues that fix a position (ends, 'immediately left of'), then place the rest.\n• Lata sits somewhere between Zoya and Amit.\n• Imran sits somewhere to the left of Amit.\n• Exactly one person sits between Lata and Imran.\n• Exactly one person sits between Jaya and Zoya.\n• Jaya sits immediately to the left of Imran.\n• Lata and Jaya are not neighbours.\nOnly one order satisfies every clue, left to right: Jaya, Imran, Zoya, Lata, Amit.\nWho sits at the extreme left end? Jaya."
+ },
+ {
+  "topic": "inequality",
+  "question": "Statements: F = D ≥ C ≤ V ≤ G\nConclusions:\nI. C ≤ V\nII. F ≤ D",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 4,
+  "explanation": "Read the chain F = D ≥ C ≤ V ≤ G from C to V and from F to D. A mix of > and < (or ≥ and ≤) between two letters breaks the link.\nI: C ≤ V always holds in the chain, so it follows.\nII: F ≤ D always holds in the chain, so it follows.\nAnswer: Both conclusions I and II follow."
+ },
+ {
+  "topic": "seating-arrangement",
+  "question": "5 friends Farah, Manoj, Priya, Sneha, Yash sit in a straight row facing north. Manoj and Yash are not neighbours. Priya and Sneha are not neighbours. Exactly one person sits between Priya and Yash. Sneha sits immediately to the left of Yash. Exactly one person sits between Yash and Manoj. Priya and Yash are not neighbours. Exactly one person sits between Farah and Sneha. Yash sits somewhere to the left of Farah.\nWho sits second from the left end?",
+  "options": [
+   "Priya",
+   "Farah",
+   "Manoj",
+   "Sneha"
+  ],
+  "answer": 3,
+  "explanation": "Start with the clues that fix a position (ends, 'immediately left of'), then place the rest.\n• Manoj and Yash are not neighbours.\n• Priya and Sneha are not neighbours.\n• Exactly one person sits between Priya and Yash.\n• Sneha sits immediately to the left of Yash.\n• Exactly one person sits between Yash and Manoj.\n• Priya and Yash are not neighbours.\n• Exactly one person sits between Farah and Sneha.\n• Yash sits somewhere to the left of Farah.\nOnly one order satisfies every clue, left to right: Manoj, Sneha, Yash, Farah, Priya.\nWho sits second from the left end? Sneha."
+ },
+ {
+  "topic": "seating-arrangement",
+  "question": "5 friends Gautam, Jaya, Priya, Tarun, Usha sit in a straight row facing north. Jaya and Priya are not neighbours. Jaya sits somewhere to the left of Priya. Jaya sits at the extreme left end. Jaya sits somewhere to the left of Gautam. Priya sits somewhere between Usha and Tarun. Priya sits immediately to the left of Gautam. Usha and Gautam are not neighbours. Usha sits somewhere to the left of Tarun. Priya sits somewhere between Jaya and Gautam.\nWho sits second from the left end?",
+  "options": [
+   "Tarun",
+   "Jaya",
+   "Priya",
+   "Usha"
+  ],
+  "answer": 3,
+  "explanation": "Start with the clues that fix a position (ends, 'immediately left of'), then place the rest.\n• Jaya and Priya are not neighbours.\n• Jaya sits somewhere to the left of Priya.\n• Jaya sits at the extreme left end.\n• Jaya sits somewhere to the left of Gautam.\n• Priya sits somewhere between Usha and Tarun.\n• Priya sits immediately to the left of Gautam.\n• Usha and Gautam are not neighbours.\n• Usha sits somewhere to the left of Tarun.\n• Priya sits somewhere between Jaya and Gautam.\nOnly one order satisfies every clue, left to right: Jaya, Usha, Priya, Gautam, Tarun.\nWho sits second from the left end? Usha."
+ },
+ {
+  "topic": "syllogism",
+  "question": "Statements: All keys are birds. Some birds are not boxes. Some birds are not boxes.\nConclusions:\nI. Some keys are not birds.\nII. All birds are keys.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 3,
+  "explanation": "Draw the statements as Venn diagrams: All keys are birds. Some birds are not boxes. Some birds are not boxes.\nConclusion I (Some keys are not birds.) fails in at least one possible diagram, so it does not follow.\nConclusion II (All birds are keys.) fails in at least one possible diagram, so it does not follow.\nAnswer: Neither conclusion I nor II follows."
+ },
+ {
+  "topic": "syllogism",
+  "question": "Statements: All pens are chairs. No chairs is boxes. No chairs is pens.\nConclusions:\nI. Some chairs are not pens.\nII. Some boxes are pens.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 3,
+  "explanation": "Draw the statements as Venn diagrams: All pens are chairs. No chairs is boxes. No chairs is pens.\nConclusion I (Some chairs are not pens.) fails in at least one possible diagram, so it does not follow.\nConclusion II (Some boxes are pens.) fails in at least one possible diagram, so it does not follow.\nAnswer: Neither conclusion I nor II follows."
+ },
+ {
+  "topic": "seating-arrangement",
+  "question": "5 friends Amit, Hema, Jaya, Usha, Yash sit in a straight row facing north. Amit sits somewhere between Usha and Jaya. Yash and Hema are not neighbours. Yash sits somewhere between Amit and Jaya. Jaya sits immediately to the left of Hema.\nWho sits at the extreme left end?",
+  "options": [
+   "Usha",
+   "Hema",
+   "Jaya",
+   "Yash"
+  ],
+  "answer": 0,
+  "explanation": "Start with the clues that fix a position (ends, 'immediately left of'), then place the rest.\n• Amit sits somewhere between Usha and Jaya.\n• Yash and Hema are not neighbours.\n• Yash sits somewhere between Amit and Jaya.\n• Jaya sits immediately to the left of Hema.\nOnly one order satisfies every clue, left to right: Usha, Amit, Yash, Jaya, Hema.\nWho sits at the extreme left end? Usha."
+ },
+ {
+  "topic": "ranking",
+  "question": "In a class of 42 students, Wasim ranks 10th from the top. What is the rank from the bottom?",
+  "options": [
+   "36",
+   "33",
+   "25",
+   "41"
+  ],
+  "answer": 1,
+  "explanation": "9 students are above, so 42 − 10 = 32 are below.\nRank from the bottom = 32 + 1 = 33."
+ },
+ {
+  "topic": "seating-arrangement",
+  "question": "5 friends Amit, Bhavna, Farah, Omkar, Yash sit in a straight row facing north. Bhavna sits immediately to the left of Amit. Farah sits somewhere to the left of Bhavna. Yash sits somewhere between Farah and Bhavna. Exactly one person sits between Yash and Omkar. Bhavna and Omkar are not neighbours. Yash sits somewhere between Farah and Amit.\nWho sits second from the left end?",
+  "options": [
+   "Amit",
+   "Omkar",
+   "Farah",
+   "Bhavna"
+  ],
+  "answer": 2,
+  "explanation": "Start with the clues that fix a position (ends, 'immediately left of'), then place the rest.\n• Bhavna sits immediately to the left of Amit.\n• Farah sits somewhere to the left of Bhavna.\n• Yash sits somewhere between Farah and Bhavna.\n• Exactly one person sits between Yash and Omkar.\n• Bhavna and Omkar are not neighbours.\n• Yash sits somewhere between Farah and Amit.\nOnly one order satisfies every clue, left to right: Omkar, Farah, Yash, Bhavna, Amit.\nWho sits second from the left end? Farah."
+ },
+ {
+  "topic": "ranking",
+  "question": "Jaya ranks 14th from the top and 16th from the bottom in a class. How many students are in the class?",
+  "options": [
+   "29",
+   "25",
+   "39",
+   "44"
+  ],
+  "answer": 0,
+  "explanation": "Counting from the top (14) and from the bottom (16) counts this student twice.\nTotal = 14 + 16 − 1 = 29."
+ },
+ {
+  "topic": "seating-arrangement",
+  "question": "5 friends Jaya, Lata, Manoj, Neha, Wasim sit in a straight row facing north. Manoj sits somewhere to the left of Wasim. Lata and Neha are not neighbours. Wasim sits somewhere to the left of Lata. Neha sits somewhere between Wasim and Lata.\nWho sits at the extreme left end?",
+  "options": [
+   "Manoj",
+   "Wasim",
+   "Jaya",
+   "Neha"
+  ],
+  "answer": 0,
+  "explanation": "Start with the clues that fix a position (ends, 'immediately left of'), then place the rest.\n• Manoj sits somewhere to the left of Wasim.\n• Lata and Neha are not neighbours.\n• Wasim sits somewhere to the left of Lata.\n• Neha sits somewhere between Wasim and Lata.\nOnly one order satisfies every clue, left to right: Manoj, Wasim, Neha, Jaya, Lata.\nWho sits at the extreme left end? Manoj."
+ },
+ {
+  "topic": "seating-arrangement",
+  "question": "5 friends Amit, Jaya, Kiran, Omkar, Tarun sit in a straight row facing north. Tarun sits somewhere between Omkar and Jaya. Tarun sits immediately to the left of Amit. Kiran and Omkar are not neighbours. Omkar sits immediately to the left of Tarun. Omkar and Jaya are not neighbours. Kiran sits somewhere between Amit and Jaya.\nWho sits at the extreme left end?",
+  "options": [
+   "Jaya",
+   "Omkar",
+   "Amit",
+   "Tarun"
+  ],
+  "answer": 1,
+  "explanation": "Start with the clues that fix a position (ends, 'immediately left of'), then place the rest.\n• Tarun sits somewhere between Omkar and Jaya.\n• Tarun sits immediately to the left of Amit.\n• Kiran and Omkar are not neighbours.\n• Omkar sits immediately to the left of Tarun.\n• Omkar and Jaya are not neighbours.\n• Kiran sits somewhere between Amit and Jaya.\nOnly one order satisfies every clue, left to right: Omkar, Tarun, Amit, Kiran, Jaya.\nWho sits at the extreme left end? Omkar."
+ },
+ {
+  "topic": "seating-arrangement",
+  "question": "5 friends Deepa, Hema, Jaya, Lata, Tarun sit in a straight row facing north. Lata sits somewhere between Tarun and Hema. Tarun sits somewhere to the left of Deepa. Hema and Tarun are not neighbours. Tarun and Deepa are not neighbours. Jaya sits at one of the extreme ends. Deepa sits somewhere between Jaya and Hema. Exactly one person sits between Jaya and Lata.\nWho sits second from the left end?",
+  "options": [
+   "Deepa",
+   "Jaya",
+   "Hema",
+   "Tarun"
+  ],
+  "answer": 3,
+  "explanation": "Start with the clues that fix a position (ends, 'immediately left of'), then place the rest.\n• Lata sits somewhere between Tarun and Hema.\n• Tarun sits somewhere to the left of Deepa.\n• Hema and Tarun are not neighbours.\n• Tarun and Deepa are not neighbours.\n• Jaya sits at one of the extreme ends.\n• Deepa sits somewhere between Jaya and Hema.\n• Exactly one person sits between Jaya and Lata.\nOnly one order satisfies every clue, left to right: Jaya, Tarun, Lata, Deepa, Hema.\nWho sits second from the left end? Tarun."
+ },
+ {
+  "topic": "syllogism",
+  "question": "Statements: No keys is boxes. No boxes is trees. No keys is boxes.\nConclusions:\nI. All boxes are trees.\nII. Some keys are not boxes.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 3,
+  "explanation": "Draw the statements as Venn diagrams: No keys is boxes. No boxes is trees. No keys is boxes.\nConclusion I (All boxes are trees.) fails in at least one possible diagram, so it does not follow.\nConclusion II (Some keys are not boxes.) fails in at least one possible diagram, so it does not follow.\nAnswer: Neither conclusion I nor II follows."
+ },
+ {
+  "topic": "syllogism",
+  "question": "Statements: All cups are tables. No tables is hills. All tables are cups.\nConclusions:\nI. All tables are hills.\nII. Some tables are hills.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 3,
+  "explanation": "Draw the statements as Venn diagrams: All cups are tables. No tables is hills. All tables are cups.\nConclusion I (All tables are hills.) fails in at least one possible diagram, so it does not follow.\nConclusion II (Some tables are hills.) fails in at least one possible diagram, so it does not follow.\nAnswer: Neither conclusion I nor II follows."
+ },
+ {
+  "topic": "syllogism",
+  "question": "Statements: All birds are flowers. Some flowers are lamps. Some birds are lamps.\nConclusions:\nI. Some birds are lamps.\nII. Some flowers are lamps.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Either conclusion I or II follows",
+   "Neither conclusion I nor II follows",
+   "Both conclusions I and II follow"
+  ],
+  "answer": 4,
+  "explanation": "Draw the statements as Venn diagrams: All birds are flowers. Some flowers are lamps. Some birds are lamps.\nConclusion I (Some birds are lamps.) is true in every diagram the statements allow, so it follows.\nConclusion II (Some flowers are lamps.) is true in every diagram the statements allow, so it follows.\nAnswer: Both conclusions I and II follow."
+ }
+]
