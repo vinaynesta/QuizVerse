@@ -172,15 +172,19 @@ def floor_puzzle(r, level, n):
 GENERATORS = {"medium": [di_table, floor_puzzle], "hard": [di_table, floor_puzzle]}
 
 
-def build(level, seed):
+def build(level, seed, prefix="g", avoid=()):
+    """SETS_PER_LEVEL sets; `avoid` holds set-ups of an earlier bank, which are skipped so nothing repeats."""
     r = random.Random(seed)
     out, n = [], 0
+    seen = {json.dumps(x, sort_keys=True) for x in avoid}
     while len(out) < SETS_PER_LEVEL:
         gen = GENERATORS[level][len(out) % len(GENERATORS[level])]
         s = gen(r, level, n)
         n += 1
-        if s and all(len(set(q["options"])) == 4 for q in s["questions"]):
-            s["id"] = f"g-{level}-{len(out) + 1}"
+        if s and all(len(set(q["options"])) == 4 for q in s["questions"]) \
+                and json.dumps(s["setup"], sort_keys=True) not in seen:
+            seen.add(json.dumps(s["setup"], sort_keys=True))
+            s["id"] = f"{prefix}-{level}-{len(out) + 1}"
             out.append(s)
         if n > 2000:
             raise RuntimeError(f"groups {level}: only {len(out)} sets")
@@ -194,3 +198,8 @@ if __name__ == "__main__":
         sets = build(level, 7000 + i)
         (out / f"groups_{level}.json").write_text(json.dumps(sets, indent=1, ensure_ascii=False) + "\n")
         print(f"groups_{level}: {len(sets)} sets, {sum(len(s['questions']) for s in sets)} questions")
+        # Second bank (Dec 2026), from another seed: 15 DI and 15 puzzle sets per level for RBI Grade A's quizzes
+        # 16-30 ("groups": "_2" on its generatedBlocks in build_exams.py). Other exams never read it.
+        more = build(level, 7100 + i, "g2", [x["setup"] for x in sets])
+        (out / f"groups_{level}_2.json").write_text(json.dumps(more, indent=1, ensure_ascii=False) + "\n")
+        print(f"groups_{level}_2: {len(more)} sets")

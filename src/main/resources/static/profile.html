@@ -60,6 +60,37 @@
             <button type="submit" class="start-quiz-button">Save</button>
         </form>
 
+        <section id="mcp-card" class="auth-card">
+            <h2>AI assistants (MCP)</h2>
+            <p class="card-sub">Let an AI assistant such as Claude use QuizVerse through the Model Context Protocol. Without a
+                token it can browse exams and practise with you; with a token it can also see your progress, and with
+                write access save practice sets and bookmarks. Timed quizzes and mocks stay on this site and are never ranked
+                from an assistant.</p>
+            <form id="mcp-form" novalidate>
+                <p class="form-error" role="alert" hidden></p>
+                <label>Name<input name="name" maxlength="60" required placeholder="e.g. Claude on my laptop"/></label>
+                <label class="check-row"><input type="checkbox" name="write"/> Allow saving practice, bookmarks and reports</label>
+                <label class="check-row" id="mcp-admin-row" hidden><input type="checkbox" name="admin"/> Admin tools (reports, draft review, question edits)</label>
+                <label>Expires after
+                    <select name="days">
+                        <option value="30">30 days</option>
+                        <option value="90" selected>90 days</option>
+                        <option value="365">1 year</option>
+                    </select>
+                </label>
+                <button type="submit" class="start-quiz-button">Create token</button>
+            </form>
+            <div id="mcp-new" class="mcp-new" hidden>
+                <p><strong>Copy this token now. It won't be shown again.</strong></p>
+                <code id="mcp-new-token" class="mcp-secret"></code>
+                <p class="card-sub">To connect Claude Code, run:</p>
+                <code id="mcp-new-command" class="mcp-secret"></code>
+                <button type="button" id="mcp-copy" class="btn-secondary">Copy command</button>
+            </div>
+            <p class="card-sub" id="mcp-endpoint"></p>
+            <ul id="mcp-list" class="mcp-list"></ul>
+        </section>
+
         <form id="password-form" class="auth-card" novalidate>
             <h2 id="password-title">Change password</h2>
             <p id="password-sub" class="card-sub" hidden>Your account uses Google sign-in. Set a password to also log in with your username or email.</p>

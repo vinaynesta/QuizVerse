@@ -1,5 +1,68 @@
 [
  {
+  "id": "q01fdcddd081",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "medium",
+  "question": "Who lives immediately above Kiran?",
+  "options": [
+   "Manoj",
+   "Rahul",
+   "Gautam",
+   "Omkar"
+  ],
+  "group": {
+   "id": "g0224a4f1c88",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "5 people, Gautam, Kiran, Manoj, Omkar, Rahul, live on the 5 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: black, blue, pink, red, white.\nRahul lives on an even-numbered floor.\nRahul lives on a floor above Gautam.\nManoj lives on a floor above Rahul.\nExactly one person lives between Kiran and Manoj.\nOmkar lives on an even-numbered floor.\nExactly one person lives between Gautam and Kiran.\nKiran lives immediately above Rahul.\nThe person on floor 2 likes white.\nKiran likes black.\nThe person on floor 4 likes blue.\nManoj likes red.\nThe person on floor 1 likes pink."
+  },
+  "answer": 3,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Gautam (pink), 2 Rahul (white), 3 Kiran (black), 4 Omkar (blue), 5 Manoj (red).\nFloor 4: Omkar."
+ },
+ {
+  "id": "q02002d4fd65",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "medium",
+  "question": "How many people live between Yash and Varun?",
+  "options": [
+   "2",
+   "1",
+   "0",
+   "3"
+  ],
+  "group": {
+   "id": "gee478e5c15a",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "5 people, Chetan, Deepa, Rahul, Varun, Yash, live on the 5 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: black, blue, green, pink, yellow.\nYash lives on an odd-numbered floor.\nChetan lives on a floor above Rahul.\nExactly one person lives between Deepa and Varun.\nVarun lives on an odd-numbered floor.\nVarun lives immediately above Chetan.\nRahul likes yellow.\nThe person on floor 4 likes blue.\nVarun likes black.\nThe person on floor 3 likes pink.\nThe person on floor 1 likes green."
+  },
+  "answer": 3,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Yash (green), 2 Rahul (yellow), 3 Deepa (pink), 4 Chetan (blue), 5 Varun (black).\nYash is on floor 1, Varun on floor 5: 3 between."
+ },
+ {
+  "id": "q03ec0b1fa1c",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "medium",
+  "question": "How many people live between Amit and Imran?",
+  "options": [
+   "1",
+   "0",
+   "2",
+   "3"
+  ],
+  "group": {
+   "id": "g54c69b522e3",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "5 people, Amit, Bhavna, Farah, Imran, Lata, live on the 5 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: black, blue, green, red, white.\nExactly one person lives between Imran and Lata.\nLata lives on an odd-numbered floor.\nExactly one person lives between Bhavna and Farah.\nImran lives on a floor above Lata.\nExactly one person lives between Lata and Amit.\nFarah lives immediately above Amit.\nThe person on floor 4 likes green.\nAmit likes red.\nLata likes black.\nFarah likes blue.\nImran likes white."
+  },
+  "answer": 3,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Amit (red), 2 Farah (blue), 3 Lata (black), 4 Bhavna (green), 5 Imran (white).\nAmit is on floor 1, Imran on floor 5: 3 between."
+ },
+ {
   "id": "q04e5fdeb6c6",
   "subject": "reasoning",
   "topic": "puzzle",
@@ -19,6 +82,48 @@
   },
   "answer": 0,
   "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Usha (blue), 2 Gautam (green), 3 Bhavna (red), 4 Varun (yellow), 5 Jaya (black).\nVarun is on floor 4, Jaya on floor 5: 0 between."
+ },
+ {
+  "id": "q051acf16bb1",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "medium",
+  "question": "Who lives on the top floor?",
+  "options": [
+   "Deepa",
+   "Manoj",
+   "Sneha",
+   "Neha"
+  ],
+  "group": {
+   "id": "g5ea321f0e45",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "5 people, Deepa, Manoj, Neha, Omkar, Sneha, live on the 5 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: blue, pink, red, white, yellow.\nManoj lives on an odd-numbered floor.\nSneha lives on an odd-numbered floor.\nExactly one person lives between Neha and Omkar.\nManoj lives on a floor above Neha.\nOmkar lives on a floor above Neha.\nNeha lives on a floor above Sneha.\nDeepa lives immediately above Neha.\nDeepa likes red.\nNeha likes blue.\nOmkar likes white.\nManoj likes yellow.\nSneha likes pink."
+  },
+  "answer": 1,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Sneha (pink), 2 Neha (blue), 3 Deepa (red), 4 Omkar (white), 5 Manoj (yellow).\nTop floor: Manoj."
+ },
+ {
+  "id": "q06d3f3c89dd",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "medium",
+  "question": "Which colour does Omkar like?",
+  "options": [
+   "pink",
+   "red",
+   "white",
+   "blue"
+  ],
+  "group": {
+   "id": "g5ea321f0e45",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "5 people, Deepa, Manoj, Neha, Omkar, Sneha, live on the 5 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: blue, pink, red, white, yellow.\nManoj lives on an odd-numbered floor.\nSneha lives on an odd-numbered floor.\nExactly one person lives between Neha and Omkar.\nManoj lives on a floor above Neha.\nOmkar lives on a floor above Neha.\nNeha lives on a floor above Sneha.\nDeepa lives immediately above Neha.\nDeepa likes red.\nNeha likes blue.\nOmkar likes white.\nManoj likes yellow.\nSneha likes pink."
+  },
+  "answer": 2,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Sneha (pink), 2 Neha (blue), 3 Deepa (red), 4 Omkar (white), 5 Manoj (yellow).\nOmkar: white."
  },
  {
   "id": "q077a79d7873",
@@ -61,6 +166,27 @@
   },
   "answer": 1,
   "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Jaya (yellow), 2 Amit (white), 3 Lata (black), 4 Sneha (blue), 5 Varun (green).\nblack is Lata's colour; Lata is on floor 3."
+ },
+ {
+  "id": "q082456c793d",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "medium",
+  "question": "Which colour does Gautam like?",
+  "options": [
+   "green",
+   "red",
+   "white",
+   "blue"
+  ],
+  "group": {
+   "id": "g001ccfcb052",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "5 people, Deepa, Gautam, Lata, Rahul, Wasim, live on the 5 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: black, blue, green, red, white.\nExactly one person lives between Gautam and Rahul.\nRahul lives on an even-numbered floor.\nWasim lives on a floor above Lata.\nExactly one person lives between Deepa and Lata.\nGautam lives on a floor above Lata.\nGautam lives on a floor above Rahul.\nExactly one person lives between Lata and Wasim.\nThe person on floor 5 likes red.\nLata likes blue.\nGautam likes green.\nThe person on floor 2 likes black.\nDeepa likes white."
+  },
+  "answer": 0,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Deepa (white), 2 Rahul (black), 3 Lata (blue), 4 Gautam (green), 5 Wasim (red).\nGautam: green."
  },
  {
   "id": "q08597eea229",
@@ -210,6 +336,27 @@
   "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Jaya (yellow), 2 Amit (white), 3 Lata (black), 4 Sneha (blue), 5 Varun (green).\nFloor 3: Lata."
  },
  {
+  "id": "q1318c0b25b7",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "medium",
+  "question": "Who lives immediately above Deepa?",
+  "options": [
+   "Manoj",
+   "Sneha",
+   "Deepa",
+   "Omkar"
+  ],
+  "group": {
+   "id": "g5ea321f0e45",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "5 people, Deepa, Manoj, Neha, Omkar, Sneha, live on the 5 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: blue, pink, red, white, yellow.\nManoj lives on an odd-numbered floor.\nSneha lives on an odd-numbered floor.\nExactly one person lives between Neha and Omkar.\nManoj lives on a floor above Neha.\nOmkar lives on a floor above Neha.\nNeha lives on a floor above Sneha.\nDeepa lives immediately above Neha.\nDeepa likes red.\nNeha likes blue.\nOmkar likes white.\nManoj likes yellow.\nSneha likes pink."
+  },
+  "answer": 3,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Sneha (pink), 2 Neha (blue), 3 Deepa (red), 4 Omkar (white), 5 Manoj (yellow).\nFloor 4: Omkar."
+ },
+ {
   "id": "q15383994e6a",
   "subject": "reasoning",
   "topic": "puzzle",
@@ -229,6 +376,27 @@
   },
   "answer": 0,
   "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Farah (yellow), 2 Zoya (green), 3 Rahul (black), 4 Yash (pink), 5 Chetan (white).\nTop floor: Chetan."
+ },
+ {
+  "id": "q157a76e34bb",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "medium",
+  "question": "Who lives on the top floor?",
+  "options": [
+   "Varun",
+   "Bhavna",
+   "Imran",
+   "Rahul"
+  ],
+  "group": {
+   "id": "g947e00035df",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "5 people, Bhavna, Imran, Rahul, Varun, Zoya, live on the 5 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: blue, pink, red, white, yellow.\nZoya lives on an odd-numbered floor.\nBhavna lives on a floor above Zoya.\nImran lives on an even-numbered floor.\nExactly one person lives between Imran and Varun.\nBhavna lives on a floor above Varun.\nRahul lives immediately above Imran.\nExactly one person lives between Rahul and Zoya.\nThe person on floor 5 likes yellow.\nZoya likes blue.\nVarun likes red.\nThe person on floor 3 likes pink.\nImran likes white."
+  },
+  "answer": 1,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Zoya (blue), 2 Imran (white), 3 Rahul (pink), 4 Varun (red), 5 Bhavna (yellow).\nTop floor: Bhavna."
  },
  {
   "id": "q159c989680b",
@@ -273,6 +441,27 @@
   "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Chetan (pink), 2 Usha (black), 3 Gautam (yellow), 4 Amit (red), 5 Deepa (blue).\nFloor 4: Amit."
  },
  {
+  "id": "q177803cb23b",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "medium",
+  "question": "On which floor does the person who likes green live?",
+  "options": [
+   "5",
+   "1",
+   "3",
+   "4"
+  ],
+  "group": {
+   "id": "gdf9277d8845",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "5 people, Deepa, Gautam, Imran, Rahul, Yash, live on the 5 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: black, green, pink, red, yellow.\nExactly one person lives between Imran and Rahul.\nExactly one person lives between Yash and Deepa.\nDeepa lives immediately above Rahul.\nImran lives on a floor above Yash.\nExactly one person lives between Rahul and Gautam.\nRahul likes black.\nDeepa likes yellow.\nThe person on floor 5 likes green.\nYash likes red.\nGautam likes pink."
+  },
+  "answer": 0,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Gautam (pink), 2 Yash (red), 3 Rahul (black), 4 Deepa (yellow), 5 Imran (green).\ngreen is Imran's colour; Imran is on floor 5."
+ },
+ {
   "id": "q1c09deac42a",
   "subject": "reasoning",
   "topic": "puzzle",
@@ -313,6 +502,27 @@
   },
   "answer": 3,
   "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Neha (yellow), 2 Kiran (black), 3 Gautam (blue), 4 Rahul (green), 5 Imran (red).\nFloor 5: Imran."
+ },
+ {
+  "id": "q1d86e5a15c7",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "medium",
+  "question": "Who lives immediately above Deepa?",
+  "options": [
+   "Deepa",
+   "Chetan",
+   "Varun",
+   "Rahul"
+  ],
+  "group": {
+   "id": "gee478e5c15a",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "5 people, Chetan, Deepa, Rahul, Varun, Yash, live on the 5 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: black, blue, green, pink, yellow.\nYash lives on an odd-numbered floor.\nChetan lives on a floor above Rahul.\nExactly one person lives between Deepa and Varun.\nVarun lives on an odd-numbered floor.\nVarun lives immediately above Chetan.\nRahul likes yellow.\nThe person on floor 4 likes blue.\nVarun likes black.\nThe person on floor 3 likes pink.\nThe person on floor 1 likes green."
+  },
+  "answer": 1,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Yash (green), 2 Rahul (yellow), 3 Deepa (pink), 4 Chetan (blue), 5 Varun (black).\nFloor 4: Chetan."
  },
  {
   "id": "q1e149d77656",
@@ -357,6 +567,69 @@
   "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Priya (red), 2 Imran (white), 3 Wasim (green), 4 Jaya (yellow), 5 Deepa (blue).\nDeepa is on floor 5, Wasim on floor 3: 1 between."
  },
  {
+  "id": "q219610622c5",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "medium",
+  "question": "Who lives immediately above Rahul?",
+  "options": [
+   "Rahul",
+   "Gautam",
+   "Yash",
+   "Deepa"
+  ],
+  "group": {
+   "id": "gdf9277d8845",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "5 people, Deepa, Gautam, Imran, Rahul, Yash, live on the 5 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: black, green, pink, red, yellow.\nExactly one person lives between Imran and Rahul.\nExactly one person lives between Yash and Deepa.\nDeepa lives immediately above Rahul.\nImran lives on a floor above Yash.\nExactly one person lives between Rahul and Gautam.\nRahul likes black.\nDeepa likes yellow.\nThe person on floor 5 likes green.\nYash likes red.\nGautam likes pink."
+  },
+  "answer": 3,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Gautam (pink), 2 Yash (red), 3 Rahul (black), 4 Deepa (yellow), 5 Imran (green).\nFloor 4: Deepa."
+ },
+ {
+  "id": "q22a67c2c254",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "medium",
+  "question": "On which floor does the person who likes blue live?",
+  "options": [
+   "2",
+   "1",
+   "5",
+   "3"
+  ],
+  "group": {
+   "id": "g5ea321f0e45",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "5 people, Deepa, Manoj, Neha, Omkar, Sneha, live on the 5 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: blue, pink, red, white, yellow.\nManoj lives on an odd-numbered floor.\nSneha lives on an odd-numbered floor.\nExactly one person lives between Neha and Omkar.\nManoj lives on a floor above Neha.\nOmkar lives on a floor above Neha.\nNeha lives on a floor above Sneha.\nDeepa lives immediately above Neha.\nDeepa likes red.\nNeha likes blue.\nOmkar likes white.\nManoj likes yellow.\nSneha likes pink."
+  },
+  "answer": 0,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Sneha (pink), 2 Neha (blue), 3 Deepa (red), 4 Omkar (white), 5 Manoj (yellow).\nblue is Neha's colour; Neha is on floor 2."
+ },
+ {
+  "id": "q256032346a3",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "medium",
+  "question": "Which colour does Usha like?",
+  "options": [
+   "green",
+   "yellow",
+   "blue",
+   "red"
+  ],
+  "group": {
+   "id": "g8931775c41d",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "5 people, Chetan, Eshan, Kiran, Rahul, Usha, live on the 5 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: blue, green, pink, red, yellow.\nEshan lives on a floor above Usha.\nExactly one person lives between Rahul and Kiran.\nExactly one person lives between Usha and Eshan.\nChetan lives immediately above Rahul.\nChetan likes red.\nRahul likes pink.\nEshan likes yellow.\nThe person on floor 2 likes green.\nThe person on floor 1 likes blue."
+  },
+  "answer": 2,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Usha (blue), 2 Kiran (green), 3 Eshan (yellow), 4 Rahul (pink), 5 Chetan (red).\nUsha: blue."
+ },
+ {
   "id": "q261d5dd38ba",
   "subject": "reasoning",
   "topic": "puzzle",
@@ -376,6 +649,132 @@
   },
   "answer": 0,
   "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Hema (red), 2 Chetan (white), 3 Neha (black), 4 Bhavna (green), 5 Rahul (blue).\nRahul is on floor 5, Bhavna on floor 4: 0 between."
+ },
+ {
+  "id": "q2768e4fbd0c",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "medium",
+  "question": "Who lives immediately above Lata?",
+  "options": [
+   "Imran",
+   "Bhavna",
+   "Amit",
+   "Farah"
+  ],
+  "group": {
+   "id": "g54c69b522e3",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "5 people, Amit, Bhavna, Farah, Imran, Lata, live on the 5 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: black, blue, green, red, white.\nExactly one person lives between Imran and Lata.\nLata lives on an odd-numbered floor.\nExactly one person lives between Bhavna and Farah.\nImran lives on a floor above Lata.\nExactly one person lives between Lata and Amit.\nFarah lives immediately above Amit.\nThe person on floor 4 likes green.\nAmit likes red.\nLata likes black.\nFarah likes blue.\nImran likes white."
+  },
+  "answer": 1,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Amit (red), 2 Farah (blue), 3 Lata (black), 4 Bhavna (green), 5 Imran (white).\nFloor 4: Bhavna."
+ },
+ {
+  "id": "q2952eeef4a5",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "medium",
+  "question": "How many people live between Farah and Gautam?",
+  "options": [
+   "2",
+   "0",
+   "3",
+   "1"
+  ],
+  "group": {
+   "id": "g008f2f44de9",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "5 people, Farah, Gautam, Hema, Priya, Sneha, live on the 5 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: black, green, pink, red, white.\nFarah lives on an even-numbered floor.\nExactly one person lives between Farah and Gautam.\nExactly one person lives between Hema and Priya.\nSneha lives on the ground floor (floor 1).\nGautam lives immediately above Sneha.\nHema lives on the top floor.\nHema likes green.\nPriya likes black.\nGautam likes white.\nSneha likes red.\nFarah likes pink."
+  },
+  "answer": 3,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Sneha (red), 2 Gautam (white), 3 Priya (black), 4 Farah (pink), 5 Hema (green).\nFarah is on floor 4, Gautam on floor 2: 1 between."
+ },
+ {
+  "id": "q2d283eabff8",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "medium",
+  "question": "Who lives immediately above Eshan?",
+  "options": [
+   "Chetan",
+   "Kiran",
+   "Eshan",
+   "Rahul"
+  ],
+  "group": {
+   "id": "g8931775c41d",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "5 people, Chetan, Eshan, Kiran, Rahul, Usha, live on the 5 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: blue, green, pink, red, yellow.\nEshan lives on a floor above Usha.\nExactly one person lives between Rahul and Kiran.\nExactly one person lives between Usha and Eshan.\nChetan lives immediately above Rahul.\nChetan likes red.\nRahul likes pink.\nEshan likes yellow.\nThe person on floor 2 likes green.\nThe person on floor 1 likes blue."
+  },
+  "answer": 3,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Usha (blue), 2 Kiran (green), 3 Eshan (yellow), 4 Rahul (pink), 5 Chetan (red).\nFloor 4: Rahul."
+ },
+ {
+  "id": "q2d4cb612b80",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "medium",
+  "question": "On which floor does the person who likes red live?",
+  "options": [
+   "4",
+   "2",
+   "1",
+   "3"
+  ],
+  "group": {
+   "id": "g947e00035df",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "5 people, Bhavna, Imran, Rahul, Varun, Zoya, live on the 5 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: blue, pink, red, white, yellow.\nZoya lives on an odd-numbered floor.\nBhavna lives on a floor above Zoya.\nImran lives on an even-numbered floor.\nExactly one person lives between Imran and Varun.\nBhavna lives on a floor above Varun.\nRahul lives immediately above Imran.\nExactly one person lives between Rahul and Zoya.\nThe person on floor 5 likes yellow.\nZoya likes blue.\nVarun likes red.\nThe person on floor 3 likes pink.\nImran likes white."
+  },
+  "answer": 0,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Zoya (blue), 2 Imran (white), 3 Rahul (pink), 4 Varun (red), 5 Bhavna (yellow).\nred is Varun's colour; Varun is on floor 4."
+ },
+ {
+  "id": "q2f672ec3b83",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "medium",
+  "question": "On which floor does the person who likes yellow live?",
+  "options": [
+   "4",
+   "1",
+   "3",
+   "5"
+  ],
+  "group": {
+   "id": "g48df70a3169",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "5 people, Eshan, Kiran, Lata, Rahul, Tarun, live on the 5 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: black, blue, green, pink, yellow.\nExactly one person lives between Tarun and Lata.\nRahul lives immediately above Lata.\nExactly one person lives between Eshan and Tarun.\nKiran likes yellow.\nTarun likes blue.\nThe person on floor 5 likes pink.\nThe person on floor 2 likes black.\nLata likes green."
+  },
+  "answer": 0,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Lata (green), 2 Rahul (black), 3 Tarun (blue), 4 Kiran (yellow), 5 Eshan (pink).\nyellow is Kiran's colour; Kiran is on floor 4."
+ },
+ {
+  "id": "q3064021538f",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "medium",
+  "question": "Who lives on the top floor?",
+  "options": [
+   "Rahul",
+   "Chetan",
+   "Eshan",
+   "Kiran"
+  ],
+  "group": {
+   "id": "g8931775c41d",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "5 people, Chetan, Eshan, Kiran, Rahul, Usha, live on the 5 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: blue, green, pink, red, yellow.\nEshan lives on a floor above Usha.\nExactly one person lives between Rahul and Kiran.\nExactly one person lives between Usha and Eshan.\nChetan lives immediately above Rahul.\nChetan likes red.\nRahul likes pink.\nEshan likes yellow.\nThe person on floor 2 likes green.\nThe person on floor 1 likes blue."
+  },
+  "answer": 1,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Usha (blue), 2 Kiran (green), 3 Eshan (yellow), 4 Rahul (pink), 5 Chetan (red).\nTop floor: Chetan."
  },
  {
   "id": "q31c7bdcccb6",
@@ -399,6 +798,27 @@
   "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Kiran (yellow), 2 Rahul (blue), 3 Manoj (white), 4 Jaya (pink), 5 Wasim (green).\nWasim is on floor 5, Jaya on floor 4: 0 between."
  },
  {
+  "id": "q33cd1399761",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "medium",
+  "question": "On which floor does the person who likes blue live?",
+  "options": [
+   "1",
+   "5",
+   "3",
+   "2"
+  ],
+  "group": {
+   "id": "g32821d9523b",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "5 people, Bhavna, Eshan, Lata, Usha, Varun, live on the 5 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: black, blue, green, red, yellow.\nBhavna lives on an odd-numbered floor.\nUsha lives immediately above Varun.\nVarun lives on a floor above Bhavna.\nExactly one person lives between Lata and Usha.\nUsha lives on an odd-numbered floor.\nVarun lives on a floor above Lata.\nLata likes blue.\nThe person on floor 1 likes red.\nThe person on floor 2 likes yellow.\nVarun likes green.\nUsha likes black."
+  },
+  "answer": 2,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Bhavna (red), 2 Eshan (yellow), 3 Lata (blue), 4 Varun (green), 5 Usha (black).\nblue is Lata's colour; Lata is on floor 3."
+ },
+ {
   "id": "q3404183eba5",
   "subject": "reasoning",
   "topic": "puzzle",
@@ -420,6 +840,48 @@
   "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Farah (yellow), 2 Zoya (green), 3 Rahul (black), 4 Yash (pink), 5 Chetan (white).\nChetan is on floor 5, Rahul on floor 3: 1 between."
  },
  {
+  "id": "q37ab9b9d430",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "medium",
+  "question": "Which colour does Yash like?",
+  "options": [
+   "green",
+   "black",
+   "pink",
+   "blue"
+  ],
+  "group": {
+   "id": "gee478e5c15a",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "5 people, Chetan, Deepa, Rahul, Varun, Yash, live on the 5 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: black, blue, green, pink, yellow.\nYash lives on an odd-numbered floor.\nChetan lives on a floor above Rahul.\nExactly one person lives between Deepa and Varun.\nVarun lives on an odd-numbered floor.\nVarun lives immediately above Chetan.\nRahul likes yellow.\nThe person on floor 4 likes blue.\nVarun likes black.\nThe person on floor 3 likes pink.\nThe person on floor 1 likes green."
+  },
+  "answer": 0,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Yash (green), 2 Rahul (yellow), 3 Deepa (pink), 4 Chetan (blue), 5 Varun (black).\nYash: green."
+ },
+ {
+  "id": "q3b1cba5da28",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "medium",
+  "question": "On which floor does the person who likes red live?",
+  "options": [
+   "4",
+   "5",
+   "1",
+   "3"
+  ],
+  "group": {
+   "id": "g008f2f44de9",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "5 people, Farah, Gautam, Hema, Priya, Sneha, live on the 5 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: black, green, pink, red, white.\nFarah lives on an even-numbered floor.\nExactly one person lives between Farah and Gautam.\nExactly one person lives between Hema and Priya.\nSneha lives on the ground floor (floor 1).\nGautam lives immediately above Sneha.\nHema lives on the top floor.\nHema likes green.\nPriya likes black.\nGautam likes white.\nSneha likes red.\nFarah likes pink."
+  },
+  "answer": 2,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Sneha (red), 2 Gautam (white), 3 Priya (black), 4 Farah (pink), 5 Hema (green).\nred is Sneha's colour; Sneha is on floor 1."
+ },
+ {
   "id": "q3bd11a65fd4",
   "subject": "reasoning",
   "topic": "puzzle",
@@ -439,6 +901,27 @@
   },
   "answer": 2,
   "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Rahul (pink), 2 Jaya (green), 3 Priya (yellow), 4 Imran (red), 5 Neha (black).\nJaya is on floor 2, Priya on floor 3: 0 between."
+ },
+ {
+  "id": "q3c2dc4962f7",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "medium",
+  "question": "Who lives on the top floor?",
+  "options": [
+   "Amit",
+   "Neha",
+   "Lata",
+   "Rahul"
+  ],
+  "group": {
+   "id": "g87a5fabe9de",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "5 people, Amit, Bhavna, Lata, Neha, Rahul, live on the 5 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: black, blue, green, red, white.\nRahul lives on a floor above Lata.\nNeha lives on a floor above Bhavna.\nLata lives on a floor above Neha.\nExactly one person lives between Amit and Bhavna.\nNeha likes blue.\nThe person on floor 5 likes white.\nThe person on floor 3 likes red.\nLata likes green.\nBhavna likes black."
+  },
+  "answer": 3,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Bhavna (black), 2 Neha (blue), 3 Amit (red), 4 Lata (green), 5 Rahul (white).\nTop floor: Rahul."
  },
  {
   "id": "q3ece368b867",
@@ -567,6 +1050,27 @@
   "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Bhavna (black), 2 Gautam (white), 3 Imran (blue), 4 Wasim (yellow), 5 Hema (red).\nFloor 4: Wasim."
  },
  {
+  "id": "q48c4544400a",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "medium",
+  "question": "Which colour does Tarun like?",
+  "options": [
+   "black",
+   "green",
+   "blue",
+   "yellow"
+  ],
+  "group": {
+   "id": "g48df70a3169",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "5 people, Eshan, Kiran, Lata, Rahul, Tarun, live on the 5 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: black, blue, green, pink, yellow.\nExactly one person lives between Tarun and Lata.\nRahul lives immediately above Lata.\nExactly one person lives between Eshan and Tarun.\nKiran likes yellow.\nTarun likes blue.\nThe person on floor 5 likes pink.\nThe person on floor 2 likes black.\nLata likes green."
+  },
+  "answer": 2,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Lata (green), 2 Rahul (black), 3 Tarun (blue), 4 Kiran (yellow), 5 Eshan (pink).\nTarun: blue."
+ },
+ {
   "id": "q4962166e3a0",
   "subject": "reasoning",
   "topic": "puzzle",
@@ -586,6 +1090,69 @@
   },
   "answer": 2,
   "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Usha (blue), 2 Gautam (green), 3 Bhavna (red), 4 Varun (yellow), 5 Jaya (black).\nFloor 3: Bhavna."
+ },
+ {
+  "id": "q4c9a2f6686e",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "medium",
+  "question": "Which colour does Lata like?",
+  "options": [
+   "blue",
+   "black",
+   "white",
+   "red"
+  ],
+  "group": {
+   "id": "g602c0419304",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "5 people, Bhavna, Eshan, Kiran, Lata, Varun, live on the 5 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: black, blue, green, red, white.\nVarun lives on a floor above Bhavna.\nKiran lives on an even-numbered floor.\nKiran lives on a floor above Lata.\nLata lives on a floor above Varun.\nLata likes white.\nEshan likes black.\nThe person on floor 2 likes green.\nBhavna likes red.\nThe person on floor 4 likes blue."
+  },
+  "answer": 2,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Bhavna (red), 2 Varun (green), 3 Lata (white), 4 Kiran (blue), 5 Eshan (black).\nLata: white."
+ },
+ {
+  "id": "q4cf7c248bbd",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "medium",
+  "question": "Which colour does Gautam like?",
+  "options": [
+   "black",
+   "blue",
+   "pink",
+   "red"
+  ],
+  "group": {
+   "id": "g0224a4f1c88",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "5 people, Gautam, Kiran, Manoj, Omkar, Rahul, live on the 5 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: black, blue, pink, red, white.\nRahul lives on an even-numbered floor.\nRahul lives on a floor above Gautam.\nManoj lives on a floor above Rahul.\nExactly one person lives between Kiran and Manoj.\nOmkar lives on an even-numbered floor.\nExactly one person lives between Gautam and Kiran.\nKiran lives immediately above Rahul.\nThe person on floor 2 likes white.\nKiran likes black.\nThe person on floor 4 likes blue.\nManoj likes red.\nThe person on floor 1 likes pink."
+  },
+  "answer": 2,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Gautam (pink), 2 Rahul (white), 3 Kiran (black), 4 Omkar (blue), 5 Manoj (red).\nGautam: pink."
+ },
+ {
+  "id": "q4e9da4bf415",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "medium",
+  "question": "On which floor does the person who likes white live?",
+  "options": [
+   "2",
+   "4",
+   "3",
+   "1"
+  ],
+  "group": {
+   "id": "g0224a4f1c88",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "5 people, Gautam, Kiran, Manoj, Omkar, Rahul, live on the 5 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: black, blue, pink, red, white.\nRahul lives on an even-numbered floor.\nRahul lives on a floor above Gautam.\nManoj lives on a floor above Rahul.\nExactly one person lives between Kiran and Manoj.\nOmkar lives on an even-numbered floor.\nExactly one person lives between Gautam and Kiran.\nKiran lives immediately above Rahul.\nThe person on floor 2 likes white.\nKiran likes black.\nThe person on floor 4 likes blue.\nManoj likes red.\nThe person on floor 1 likes pink."
+  },
+  "answer": 0,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Gautam (pink), 2 Rahul (white), 3 Kiran (black), 4 Omkar (blue), 5 Manoj (red).\nwhite is Rahul's colour; Rahul is on floor 2."
  },
  {
   "id": "q4f4849dcf33",
@@ -628,6 +1195,69 @@
   },
   "answer": 1,
   "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Priya (red), 2 Imran (white), 3 Wasim (green), 4 Jaya (yellow), 5 Deepa (blue).\nFloor 3: Wasim."
+ },
+ {
+  "id": "q55c5430f3e9",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "medium",
+  "question": "How many people live between Varun and Imran?",
+  "options": [
+   "0",
+   "1",
+   "2",
+   "3"
+  ],
+  "group": {
+   "id": "g947e00035df",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "5 people, Bhavna, Imran, Rahul, Varun, Zoya, live on the 5 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: blue, pink, red, white, yellow.\nZoya lives on an odd-numbered floor.\nBhavna lives on a floor above Zoya.\nImran lives on an even-numbered floor.\nExactly one person lives between Imran and Varun.\nBhavna lives on a floor above Varun.\nRahul lives immediately above Imran.\nExactly one person lives between Rahul and Zoya.\nThe person on floor 5 likes yellow.\nZoya likes blue.\nVarun likes red.\nThe person on floor 3 likes pink.\nImran likes white."
+  },
+  "answer": 1,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Zoya (blue), 2 Imran (white), 3 Rahul (pink), 4 Varun (red), 5 Bhavna (yellow).\nVarun is on floor 4, Imran on floor 2: 1 between."
+ },
+ {
+  "id": "q55e4f4e2034",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "medium",
+  "question": "Who lives on the top floor?",
+  "options": [
+   "Usha",
+   "Varun",
+   "Deepa",
+   "Priya"
+  ],
+  "group": {
+   "id": "g553be514726",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "5 people, Deepa, Priya, Sneha, Usha, Varun, live on the 5 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: black, blue, green, pink, red.\nExactly one person lives between Priya and Usha.\nVarun lives on a floor above Deepa.\nExactly one person lives between Usha and Sneha.\nSneha lives on the ground floor (floor 1).\nThe person on floor 3 likes red.\nPriya likes pink.\nThe person on floor 1 likes blue.\nThe person on floor 4 likes green.\nThe person on floor 2 likes black."
+  },
+  "answer": 3,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Sneha (blue), 2 Deepa (black), 3 Usha (red), 4 Varun (green), 5 Priya (pink).\nTop floor: Priya."
+ },
+ {
+  "id": "q562a384881c",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "medium",
+  "question": "How many people live between Eshan and Kiran?",
+  "options": [
+   "2",
+   "0",
+   "3",
+   "1"
+  ],
+  "group": {
+   "id": "g602c0419304",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "5 people, Bhavna, Eshan, Kiran, Lata, Varun, live on the 5 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: black, blue, green, red, white.\nVarun lives on a floor above Bhavna.\nKiran lives on an even-numbered floor.\nKiran lives on a floor above Lata.\nLata lives on a floor above Varun.\nLata likes white.\nEshan likes black.\nThe person on floor 2 likes green.\nBhavna likes red.\nThe person on floor 4 likes blue."
+  },
+  "answer": 1,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Bhavna (red), 2 Varun (green), 3 Lata (white), 4 Kiran (blue), 5 Eshan (black).\nEshan is on floor 5, Kiran on floor 4: 0 between."
  },
  {
   "id": "q585fef3d180",
@@ -693,6 +1323,90 @@
   "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Lata (red), 2 Gautam (white), 3 Tarun (yellow), 4 Priya (pink), 5 Imran (blue).\nTop floor: Imran."
  },
  {
+  "id": "q5b982f4d259",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "medium",
+  "question": "Who lives immediately above Eshan?",
+  "options": [
+   "Usha",
+   "Lata",
+   "Eshan",
+   "Varun"
+  ],
+  "group": {
+   "id": "g32821d9523b",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "5 people, Bhavna, Eshan, Lata, Usha, Varun, live on the 5 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: black, blue, green, red, yellow.\nBhavna lives on an odd-numbered floor.\nUsha lives immediately above Varun.\nVarun lives on a floor above Bhavna.\nExactly one person lives between Lata and Usha.\nUsha lives on an odd-numbered floor.\nVarun lives on a floor above Lata.\nLata likes blue.\nThe person on floor 1 likes red.\nThe person on floor 2 likes yellow.\nVarun likes green.\nUsha likes black."
+  },
+  "answer": 1,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Bhavna (red), 2 Eshan (yellow), 3 Lata (blue), 4 Varun (green), 5 Usha (black).\nFloor 3: Lata."
+ },
+ {
+  "id": "q5ba52a04f39",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "medium",
+  "question": "Which colour does Amit like?",
+  "options": [
+   "red",
+   "green",
+   "white",
+   "black"
+  ],
+  "group": {
+   "id": "g54c69b522e3",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "5 people, Amit, Bhavna, Farah, Imran, Lata, live on the 5 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: black, blue, green, red, white.\nExactly one person lives between Imran and Lata.\nLata lives on an odd-numbered floor.\nExactly one person lives between Bhavna and Farah.\nImran lives on a floor above Lata.\nExactly one person lives between Lata and Amit.\nFarah lives immediately above Amit.\nThe person on floor 4 likes green.\nAmit likes red.\nLata likes black.\nFarah likes blue.\nImran likes white."
+  },
+  "answer": 0,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Amit (red), 2 Farah (blue), 3 Lata (black), 4 Bhavna (green), 5 Imran (white).\nAmit: red."
+ },
+ {
+  "id": "q613ac032420",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "medium",
+  "question": "Who lives on the top floor?",
+  "options": [
+   "Bhavna",
+   "Lata",
+   "Eshan",
+   "Usha"
+  ],
+  "group": {
+   "id": "g32821d9523b",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "5 people, Bhavna, Eshan, Lata, Usha, Varun, live on the 5 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: black, blue, green, red, yellow.\nBhavna lives on an odd-numbered floor.\nUsha lives immediately above Varun.\nVarun lives on a floor above Bhavna.\nExactly one person lives between Lata and Usha.\nUsha lives on an odd-numbered floor.\nVarun lives on a floor above Lata.\nLata likes blue.\nThe person on floor 1 likes red.\nThe person on floor 2 likes yellow.\nVarun likes green.\nUsha likes black."
+  },
+  "answer": 3,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Bhavna (red), 2 Eshan (yellow), 3 Lata (blue), 4 Varun (green), 5 Usha (black).\nTop floor: Usha."
+ },
+ {
+  "id": "q621f4bb2ab6",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "medium",
+  "question": "Who lives on the top floor?",
+  "options": [
+   "Deepa",
+   "Imran",
+   "Yash",
+   "Gautam"
+  ],
+  "group": {
+   "id": "gdf9277d8845",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "5 people, Deepa, Gautam, Imran, Rahul, Yash, live on the 5 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: black, green, pink, red, yellow.\nExactly one person lives between Imran and Rahul.\nExactly one person lives between Yash and Deepa.\nDeepa lives immediately above Rahul.\nImran lives on a floor above Yash.\nExactly one person lives between Rahul and Gautam.\nRahul likes black.\nDeepa likes yellow.\nThe person on floor 5 likes green.\nYash likes red.\nGautam likes pink."
+  },
+  "answer": 1,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Gautam (pink), 2 Yash (red), 3 Rahul (black), 4 Deepa (yellow), 5 Imran (green).\nTop floor: Imran."
+ },
+ {
   "id": "q63bf90921fd",
   "subject": "reasoning",
   "topic": "puzzle",
@@ -756,6 +1470,27 @@
   "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Usha (yellow), 2 Varun (green), 3 Omkar (black), 4 Kiran (white), 5 Sneha (pink).\nTop floor: Sneha."
  },
  {
+  "id": "q67a1a5585ae",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "medium",
+  "question": "On which floor does the person who likes blue live?",
+  "options": [
+   "3",
+   "2",
+   "1",
+   "5"
+  ],
+  "group": {
+   "id": "g553be514726",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "5 people, Deepa, Priya, Sneha, Usha, Varun, live on the 5 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: black, blue, green, pink, red.\nExactly one person lives between Priya and Usha.\nVarun lives on a floor above Deepa.\nExactly one person lives between Usha and Sneha.\nSneha lives on the ground floor (floor 1).\nThe person on floor 3 likes red.\nPriya likes pink.\nThe person on floor 1 likes blue.\nThe person on floor 4 likes green.\nThe person on floor 2 likes black."
+  },
+  "answer": 2,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Sneha (blue), 2 Deepa (black), 3 Usha (red), 4 Varun (green), 5 Priya (pink).\nblue is Sneha's colour; Sneha is on floor 1."
+ },
+ {
   "id": "q67e795cbb8e",
   "subject": "reasoning",
   "topic": "puzzle",
@@ -777,6 +1512,27 @@
   "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Neha (yellow), 2 Kiran (black), 3 Gautam (blue), 4 Rahul (green), 5 Imran (red).\nKiran: black."
  },
  {
+  "id": "q6a1f433ab0e",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "medium",
+  "question": "How many people live between Lata and Rahul?",
+  "options": [
+   "1",
+   "3",
+   "2",
+   "0"
+  ],
+  "group": {
+   "id": "g87a5fabe9de",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "5 people, Amit, Bhavna, Lata, Neha, Rahul, live on the 5 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: black, blue, green, red, white.\nRahul lives on a floor above Lata.\nNeha lives on a floor above Bhavna.\nLata lives on a floor above Neha.\nExactly one person lives between Amit and Bhavna.\nNeha likes blue.\nThe person on floor 5 likes white.\nThe person on floor 3 likes red.\nLata likes green.\nBhavna likes black."
+  },
+  "answer": 3,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Bhavna (black), 2 Neha (blue), 3 Amit (red), 4 Lata (green), 5 Rahul (white).\nLata is on floor 4, Rahul on floor 5: 0 between."
+ },
+ {
   "id": "q6d3456e56f8",
   "subject": "reasoning",
   "topic": "puzzle",
@@ -796,6 +1552,90 @@
   },
   "answer": 0,
   "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Rahul (pink), 2 Jaya (green), 3 Priya (yellow), 4 Imran (red), 5 Neha (black).\nFloor 4: Imran."
+ },
+ {
+  "id": "q6fd42e9e4fa",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "medium",
+  "question": "Who lives on the top floor?",
+  "options": [
+   "Farah",
+   "Priya",
+   "Gautam",
+   "Hema"
+  ],
+  "group": {
+   "id": "g008f2f44de9",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "5 people, Farah, Gautam, Hema, Priya, Sneha, live on the 5 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: black, green, pink, red, white.\nFarah lives on an even-numbered floor.\nExactly one person lives between Farah and Gautam.\nExactly one person lives between Hema and Priya.\nSneha lives on the ground floor (floor 1).\nGautam lives immediately above Sneha.\nHema lives on the top floor.\nHema likes green.\nPriya likes black.\nGautam likes white.\nSneha likes red.\nFarah likes pink."
+  },
+  "answer": 3,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Sneha (red), 2 Gautam (white), 3 Priya (black), 4 Farah (pink), 5 Hema (green).\nTop floor: Hema."
+ },
+ {
+  "id": "q70de4a42c16",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "medium",
+  "question": "On which floor does the person who likes green live?",
+  "options": [
+   "2",
+   "3",
+   "5",
+   "1"
+  ],
+  "group": {
+   "id": "g8931775c41d",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "5 people, Chetan, Eshan, Kiran, Rahul, Usha, live on the 5 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: blue, green, pink, red, yellow.\nEshan lives on a floor above Usha.\nExactly one person lives between Rahul and Kiran.\nExactly one person lives between Usha and Eshan.\nChetan lives immediately above Rahul.\nChetan likes red.\nRahul likes pink.\nEshan likes yellow.\nThe person on floor 2 likes green.\nThe person on floor 1 likes blue."
+  },
+  "answer": 0,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Usha (blue), 2 Kiran (green), 3 Eshan (yellow), 4 Rahul (pink), 5 Chetan (red).\ngreen is Kiran's colour; Kiran is on floor 2."
+ },
+ {
+  "id": "q72da0a081bd",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "medium",
+  "question": "Who lives immediately above Farah?",
+  "options": [
+   "Farah",
+   "Hema",
+   "Priya",
+   "Gautam"
+  ],
+  "group": {
+   "id": "g008f2f44de9",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "5 people, Farah, Gautam, Hema, Priya, Sneha, live on the 5 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: black, green, pink, red, white.\nFarah lives on an even-numbered floor.\nExactly one person lives between Farah and Gautam.\nExactly one person lives between Hema and Priya.\nSneha lives on the ground floor (floor 1).\nGautam lives immediately above Sneha.\nHema lives on the top floor.\nHema likes green.\nPriya likes black.\nGautam likes white.\nSneha likes red.\nFarah likes pink."
+  },
+  "answer": 1,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Sneha (red), 2 Gautam (white), 3 Priya (black), 4 Farah (pink), 5 Hema (green).\nFloor 5: Hema."
+ },
+ {
+  "id": "q769b7e53045",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "medium",
+  "question": "Who lives on the top floor?",
+  "options": [
+   "Sneha",
+   "Gautam",
+   "Bhavna",
+   "Chetan"
+  ],
+  "group": {
+   "id": "g81b436e1f1a",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "5 people, Bhavna, Chetan, Gautam, Sneha, Yash, live on the 5 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: blue, green, pink, white, yellow.\nSneha lives on a floor above Yash.\nGautam lives on a floor above Bhavna.\nYash lives on the ground floor (floor 1).\nChetan lives on an even-numbered floor.\nGautam lives on a floor above Sneha.\nSneha lives on an odd-numbered floor.\nGautam lives immediately above Chetan.\nThe person on floor 2 likes blue.\nThe person on floor 3 likes pink.\nYash likes green.\nChetan likes yellow.\nGautam likes white."
+  },
+  "answer": 1,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Yash (green), 2 Bhavna (blue), 3 Sneha (pink), 4 Chetan (yellow), 5 Gautam (white).\nTop floor: Gautam."
  },
  {
   "id": "q775e63df32b",
@@ -882,6 +1722,27 @@
   "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Jaya (yellow), 2 Amit (white), 3 Lata (black), 4 Sneha (blue), 5 Varun (green).\nTop floor: Varun."
  },
  {
+  "id": "q801d822387a",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "medium",
+  "question": "How many people live between Sneha and Yash?",
+  "options": [
+   "0",
+   "1",
+   "2",
+   "3"
+  ],
+  "group": {
+   "id": "g81b436e1f1a",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "5 people, Bhavna, Chetan, Gautam, Sneha, Yash, live on the 5 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: blue, green, pink, white, yellow.\nSneha lives on a floor above Yash.\nGautam lives on a floor above Bhavna.\nYash lives on the ground floor (floor 1).\nChetan lives on an even-numbered floor.\nGautam lives on a floor above Sneha.\nSneha lives on an odd-numbered floor.\nGautam lives immediately above Chetan.\nThe person on floor 2 likes blue.\nThe person on floor 3 likes pink.\nYash likes green.\nChetan likes yellow.\nGautam likes white."
+  },
+  "answer": 1,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Yash (green), 2 Bhavna (blue), 3 Sneha (pink), 4 Chetan (yellow), 5 Gautam (white).\nSneha is on floor 3, Yash on floor 1: 1 between."
+ },
+ {
   "id": "q869955a579d",
   "subject": "reasoning",
   "topic": "puzzle",
@@ -901,6 +1762,69 @@
   },
   "answer": 1,
   "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Bhavna (black), 2 Gautam (white), 3 Imran (blue), 4 Wasim (yellow), 5 Hema (red).\nblack is Bhavna's colour; Bhavna is on floor 1."
+ },
+ {
+  "id": "q89420cd221a",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "medium",
+  "question": "How many people live between Manoj and Omkar?",
+  "options": [
+   "1",
+   "0",
+   "2",
+   "3"
+  ],
+  "group": {
+   "id": "g5ea321f0e45",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "5 people, Deepa, Manoj, Neha, Omkar, Sneha, live on the 5 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: blue, pink, red, white, yellow.\nManoj lives on an odd-numbered floor.\nSneha lives on an odd-numbered floor.\nExactly one person lives between Neha and Omkar.\nManoj lives on a floor above Neha.\nOmkar lives on a floor above Neha.\nNeha lives on a floor above Sneha.\nDeepa lives immediately above Neha.\nDeepa likes red.\nNeha likes blue.\nOmkar likes white.\nManoj likes yellow.\nSneha likes pink."
+  },
+  "answer": 1,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Sneha (pink), 2 Neha (blue), 3 Deepa (red), 4 Omkar (white), 5 Manoj (yellow).\nManoj is on floor 5, Omkar on floor 4: 0 between."
+ },
+ {
+  "id": "q92024c91fe3",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "medium",
+  "question": "How many people live between Wasim and Rahul?",
+  "options": [
+   "1",
+   "0",
+   "3",
+   "2"
+  ],
+  "group": {
+   "id": "g001ccfcb052",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "5 people, Deepa, Gautam, Lata, Rahul, Wasim, live on the 5 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: black, blue, green, red, white.\nExactly one person lives between Gautam and Rahul.\nRahul lives on an even-numbered floor.\nWasim lives on a floor above Lata.\nExactly one person lives between Deepa and Lata.\nGautam lives on a floor above Lata.\nGautam lives on a floor above Rahul.\nExactly one person lives between Lata and Wasim.\nThe person on floor 5 likes red.\nLata likes blue.\nGautam likes green.\nThe person on floor 2 likes black.\nDeepa likes white."
+  },
+  "answer": 3,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Deepa (white), 2 Rahul (black), 3 Lata (blue), 4 Gautam (green), 5 Wasim (red).\nWasim is on floor 5, Rahul on floor 2: 2 between."
+ },
+ {
+  "id": "q930f1eb1592",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "medium",
+  "question": "How many people live between Kiran and Eshan?",
+  "options": [
+   "2",
+   "0",
+   "1",
+   "3"
+  ],
+  "group": {
+   "id": "g8931775c41d",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "5 people, Chetan, Eshan, Kiran, Rahul, Usha, live on the 5 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: blue, green, pink, red, yellow.\nEshan lives on a floor above Usha.\nExactly one person lives between Rahul and Kiran.\nExactly one person lives between Usha and Eshan.\nChetan lives immediately above Rahul.\nChetan likes red.\nRahul likes pink.\nEshan likes yellow.\nThe person on floor 2 likes green.\nThe person on floor 1 likes blue."
+  },
+  "answer": 1,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Usha (blue), 2 Kiran (green), 3 Eshan (yellow), 4 Rahul (pink), 5 Chetan (red).\nKiran is on floor 2, Eshan on floor 3: 0 between."
  },
  {
   "id": "q9474c48d8d0",
@@ -924,6 +1848,48 @@
   "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Hema (red), 2 Chetan (white), 3 Neha (black), 4 Bhavna (green), 5 Rahul (blue).\nNeha: black."
  },
  {
+  "id": "q98519d73862",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "medium",
+  "question": "Who lives on the top floor?",
+  "options": [
+   "Rahul",
+   "Manoj",
+   "Omkar",
+   "Kiran"
+  ],
+  "group": {
+   "id": "g0224a4f1c88",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "5 people, Gautam, Kiran, Manoj, Omkar, Rahul, live on the 5 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: black, blue, pink, red, white.\nRahul lives on an even-numbered floor.\nRahul lives on a floor above Gautam.\nManoj lives on a floor above Rahul.\nExactly one person lives between Kiran and Manoj.\nOmkar lives on an even-numbered floor.\nExactly one person lives between Gautam and Kiran.\nKiran lives immediately above Rahul.\nThe person on floor 2 likes white.\nKiran likes black.\nThe person on floor 4 likes blue.\nManoj likes red.\nThe person on floor 1 likes pink."
+  },
+  "answer": 1,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Gautam (pink), 2 Rahul (white), 3 Kiran (black), 4 Omkar (blue), 5 Manoj (red).\nTop floor: Manoj."
+ },
+ {
+  "id": "q9b853b4c156",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "medium",
+  "question": "Who lives immediately above Chetan?",
+  "options": [
+   "Bhavna",
+   "Chetan",
+   "Sneha",
+   "Gautam"
+  ],
+  "group": {
+   "id": "g81b436e1f1a",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "5 people, Bhavna, Chetan, Gautam, Sneha, Yash, live on the 5 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: blue, green, pink, white, yellow.\nSneha lives on a floor above Yash.\nGautam lives on a floor above Bhavna.\nYash lives on the ground floor (floor 1).\nChetan lives on an even-numbered floor.\nGautam lives on a floor above Sneha.\nSneha lives on an odd-numbered floor.\nGautam lives immediately above Chetan.\nThe person on floor 2 likes blue.\nThe person on floor 3 likes pink.\nYash likes green.\nChetan likes yellow.\nGautam likes white."
+  },
+  "answer": 3,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Yash (green), 2 Bhavna (blue), 3 Sneha (pink), 4 Chetan (yellow), 5 Gautam (white).\nFloor 5: Gautam."
+ },
+ {
   "id": "q9dd459e2457",
   "subject": "reasoning",
   "topic": "puzzle",
@@ -943,6 +1909,27 @@
   },
   "answer": 2,
   "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Usha (yellow), 2 Varun (green), 3 Omkar (black), 4 Kiran (white), 5 Sneha (pink).\nFloor 5: Sneha."
+ },
+ {
+  "id": "q9eb7ec74468",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "medium",
+  "question": "Who lives immediately above Kiran?",
+  "options": [
+   "Bhavna",
+   "Lata",
+   "Varun",
+   "Eshan"
+  ],
+  "group": {
+   "id": "g602c0419304",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "5 people, Bhavna, Eshan, Kiran, Lata, Varun, live on the 5 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: black, blue, green, red, white.\nVarun lives on a floor above Bhavna.\nKiran lives on an even-numbered floor.\nKiran lives on a floor above Lata.\nLata lives on a floor above Varun.\nLata likes white.\nEshan likes black.\nThe person on floor 2 likes green.\nBhavna likes red.\nThe person on floor 4 likes blue."
+  },
+  "answer": 3,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Bhavna (red), 2 Varun (green), 3 Lata (white), 4 Kiran (blue), 5 Eshan (black).\nFloor 5: Eshan."
  },
  {
   "id": "qa08b935ec28",
@@ -966,6 +1953,27 @@
   "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Chetan (pink), 2 Usha (black), 3 Gautam (yellow), 4 Amit (red), 5 Deepa (blue).\nDeepa is on floor 5, Usha on floor 2: 2 between."
  },
  {
+  "id": "qa17f00257a2",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "medium",
+  "question": "Who lives immediately above Rahul?",
+  "options": [
+   "Deepa",
+   "Lata",
+   "Gautam",
+   "Rahul"
+  ],
+  "group": {
+   "id": "g001ccfcb052",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "5 people, Deepa, Gautam, Lata, Rahul, Wasim, live on the 5 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: black, blue, green, red, white.\nExactly one person lives between Gautam and Rahul.\nRahul lives on an even-numbered floor.\nWasim lives on a floor above Lata.\nExactly one person lives between Deepa and Lata.\nGautam lives on a floor above Lata.\nGautam lives on a floor above Rahul.\nExactly one person lives between Lata and Wasim.\nThe person on floor 5 likes red.\nLata likes blue.\nGautam likes green.\nThe person on floor 2 likes black.\nDeepa likes white."
+  },
+  "answer": 1,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Deepa (white), 2 Rahul (black), 3 Lata (blue), 4 Gautam (green), 5 Wasim (red).\nFloor 3: Lata."
+ },
+ {
   "id": "qa472c21ba90",
   "subject": "reasoning",
   "topic": "puzzle",
@@ -985,6 +1993,27 @@
   },
   "answer": 2,
   "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Jaya (yellow), 2 Amit (white), 3 Lata (black), 4 Sneha (blue), 5 Varun (green).\nLata is on floor 3, Jaya on floor 1: 1 between."
+ },
+ {
+  "id": "qa494b5c6e0c",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "medium",
+  "question": "Which colour does Priya like?",
+  "options": [
+   "black",
+   "red",
+   "green",
+   "white"
+  ],
+  "group": {
+   "id": "g008f2f44de9",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "5 people, Farah, Gautam, Hema, Priya, Sneha, live on the 5 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: black, green, pink, red, white.\nFarah lives on an even-numbered floor.\nExactly one person lives between Farah and Gautam.\nExactly one person lives between Hema and Priya.\nSneha lives on the ground floor (floor 1).\nGautam lives immediately above Sneha.\nHema lives on the top floor.\nHema likes green.\nPriya likes black.\nGautam likes white.\nSneha likes red.\nFarah likes pink."
+  },
+  "answer": 0,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Sneha (red), 2 Gautam (white), 3 Priya (black), 4 Farah (pink), 5 Hema (green).\nPriya: black."
  },
  {
   "id": "qa65f6cad17f",
@@ -1050,6 +2079,27 @@
   "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Priya (red), 2 Imran (white), 3 Wasim (green), 4 Jaya (yellow), 5 Deepa (blue).\nTop floor: Deepa."
  },
  {
+  "id": "qb422394ad6e",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "medium",
+  "question": "How many people live between Varun and Bhavna?",
+  "options": [
+   "1",
+   "0",
+   "3",
+   "2"
+  ],
+  "group": {
+   "id": "g32821d9523b",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "5 people, Bhavna, Eshan, Lata, Usha, Varun, live on the 5 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: black, blue, green, red, yellow.\nBhavna lives on an odd-numbered floor.\nUsha lives immediately above Varun.\nVarun lives on a floor above Bhavna.\nExactly one person lives between Lata and Usha.\nUsha lives on an odd-numbered floor.\nVarun lives on a floor above Lata.\nLata likes blue.\nThe person on floor 1 likes red.\nThe person on floor 2 likes yellow.\nVarun likes green.\nUsha likes black."
+  },
+  "answer": 3,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Bhavna (red), 2 Eshan (yellow), 3 Lata (blue), 4 Varun (green), 5 Usha (black).\nVarun is on floor 4, Bhavna on floor 1: 2 between."
+ },
+ {
   "id": "qb81cc8ed478",
   "subject": "reasoning",
   "topic": "puzzle",
@@ -1071,6 +2121,27 @@
   "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Usha (red), 2 Lata (yellow), 3 Sneha (green), 4 Priya (white), 5 Yash (blue).\nFloor 3: Sneha."
  },
  {
+  "id": "qb847aedfab9",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "medium",
+  "question": "How many people live between Tarun and Lata?",
+  "options": [
+   "3",
+   "1",
+   "0",
+   "2"
+  ],
+  "group": {
+   "id": "g48df70a3169",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "5 people, Eshan, Kiran, Lata, Rahul, Tarun, live on the 5 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: black, blue, green, pink, yellow.\nExactly one person lives between Tarun and Lata.\nRahul lives immediately above Lata.\nExactly one person lives between Eshan and Tarun.\nKiran likes yellow.\nTarun likes blue.\nThe person on floor 5 likes pink.\nThe person on floor 2 likes black.\nLata likes green."
+  },
+  "answer": 1,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Lata (green), 2 Rahul (black), 3 Tarun (blue), 4 Kiran (yellow), 5 Eshan (pink).\nTarun is on floor 3, Lata on floor 1: 1 between."
+ },
+ {
   "id": "qbb3e2a488cf",
   "subject": "reasoning",
   "topic": "puzzle",
@@ -1090,6 +2161,48 @@
   },
   "answer": 1,
   "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Lata (red), 2 Gautam (white), 3 Tarun (yellow), 4 Priya (pink), 5 Imran (blue).\nFloor 3: Tarun."
+ },
+ {
+  "id": "qbbb6fddb2b4",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "medium",
+  "question": "Who lives immediately above Usha?",
+  "options": [
+   "Usha",
+   "Varun",
+   "Deepa",
+   "Priya"
+  ],
+  "group": {
+   "id": "g553be514726",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "5 people, Deepa, Priya, Sneha, Usha, Varun, live on the 5 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: black, blue, green, pink, red.\nExactly one person lives between Priya and Usha.\nVarun lives on a floor above Deepa.\nExactly one person lives between Usha and Sneha.\nSneha lives on the ground floor (floor 1).\nThe person on floor 3 likes red.\nPriya likes pink.\nThe person on floor 1 likes blue.\nThe person on floor 4 likes green.\nThe person on floor 2 likes black."
+  },
+  "answer": 1,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Sneha (blue), 2 Deepa (black), 3 Usha (red), 4 Varun (green), 5 Priya (pink).\nFloor 4: Varun."
+ },
+ {
+  "id": "qbc5ddc5d875",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "medium",
+  "question": "Who lives on the top floor?",
+  "options": [
+   "Lata",
+   "Eshan",
+   "Kiran",
+   "Varun"
+  ],
+  "group": {
+   "id": "g602c0419304",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "5 people, Bhavna, Eshan, Kiran, Lata, Varun, live on the 5 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: black, blue, green, red, white.\nVarun lives on a floor above Bhavna.\nKiran lives on an even-numbered floor.\nKiran lives on a floor above Lata.\nLata lives on a floor above Varun.\nLata likes white.\nEshan likes black.\nThe person on floor 2 likes green.\nBhavna likes red.\nThe person on floor 4 likes blue."
+  },
+  "answer": 1,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Bhavna (red), 2 Varun (green), 3 Lata (white), 4 Kiran (blue), 5 Eshan (black).\nTop floor: Eshan."
  },
  {
   "id": "qbf114867681",
@@ -1176,6 +2289,132 @@
   "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Eshan (black), 2 Priya (red), 3 Chetan (pink), 4 Rahul (white), 5 Farah (blue).\nChetan: pink."
  },
  {
+  "id": "qc36938901c5",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "medium",
+  "question": "On which floor does the person who likes red live?",
+  "options": [
+   "2",
+   "1",
+   "5",
+   "4"
+  ],
+  "group": {
+   "id": "g001ccfcb052",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "5 people, Deepa, Gautam, Lata, Rahul, Wasim, live on the 5 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: black, blue, green, red, white.\nExactly one person lives between Gautam and Rahul.\nRahul lives on an even-numbered floor.\nWasim lives on a floor above Lata.\nExactly one person lives between Deepa and Lata.\nGautam lives on a floor above Lata.\nGautam lives on a floor above Rahul.\nExactly one person lives between Lata and Wasim.\nThe person on floor 5 likes red.\nLata likes blue.\nGautam likes green.\nThe person on floor 2 likes black.\nDeepa likes white."
+  },
+  "answer": 2,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Deepa (white), 2 Rahul (black), 3 Lata (blue), 4 Gautam (green), 5 Wasim (red).\nred is Wasim's colour; Wasim is on floor 5."
+ },
+ {
+  "id": "qc3c3603720b",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "medium",
+  "question": "Who lives on the top floor?",
+  "options": [
+   "Kiran",
+   "Eshan",
+   "Tarun",
+   "Rahul"
+  ],
+  "group": {
+   "id": "g48df70a3169",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "5 people, Eshan, Kiran, Lata, Rahul, Tarun, live on the 5 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: black, blue, green, pink, yellow.\nExactly one person lives between Tarun and Lata.\nRahul lives immediately above Lata.\nExactly one person lives between Eshan and Tarun.\nKiran likes yellow.\nTarun likes blue.\nThe person on floor 5 likes pink.\nThe person on floor 2 likes black.\nLata likes green."
+  },
+  "answer": 1,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Lata (green), 2 Rahul (black), 3 Tarun (blue), 4 Kiran (yellow), 5 Eshan (pink).\nTop floor: Eshan."
+ },
+ {
+  "id": "qc440146e2ee",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "medium",
+  "question": "How many people live between Omkar and Rahul?",
+  "options": [
+   "3",
+   "1",
+   "0",
+   "2"
+  ],
+  "group": {
+   "id": "g0224a4f1c88",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "5 people, Gautam, Kiran, Manoj, Omkar, Rahul, live on the 5 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: black, blue, pink, red, white.\nRahul lives on an even-numbered floor.\nRahul lives on a floor above Gautam.\nManoj lives on a floor above Rahul.\nExactly one person lives between Kiran and Manoj.\nOmkar lives on an even-numbered floor.\nExactly one person lives between Gautam and Kiran.\nKiran lives immediately above Rahul.\nThe person on floor 2 likes white.\nKiran likes black.\nThe person on floor 4 likes blue.\nManoj likes red.\nThe person on floor 1 likes pink."
+  },
+  "answer": 1,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Gautam (pink), 2 Rahul (white), 3 Kiran (black), 4 Omkar (blue), 5 Manoj (red).\nOmkar is on floor 4, Rahul on floor 2: 1 between."
+ },
+ {
+  "id": "qc44523ad962",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "medium",
+  "question": "Who lives on the top floor?",
+  "options": [
+   "Gautam",
+   "Lata",
+   "Deepa",
+   "Wasim"
+  ],
+  "group": {
+   "id": "g001ccfcb052",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "5 people, Deepa, Gautam, Lata, Rahul, Wasim, live on the 5 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: black, blue, green, red, white.\nExactly one person lives between Gautam and Rahul.\nRahul lives on an even-numbered floor.\nWasim lives on a floor above Lata.\nExactly one person lives between Deepa and Lata.\nGautam lives on a floor above Lata.\nGautam lives on a floor above Rahul.\nExactly one person lives between Lata and Wasim.\nThe person on floor 5 likes red.\nLata likes blue.\nGautam likes green.\nThe person on floor 2 likes black.\nDeepa likes white."
+  },
+  "answer": 3,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Deepa (white), 2 Rahul (black), 3 Lata (blue), 4 Gautam (green), 5 Wasim (red).\nTop floor: Wasim."
+ },
+ {
+  "id": "qc4c159705a9",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "medium",
+  "question": "Which colour does Varun like?",
+  "options": [
+   "green",
+   "red",
+   "yellow",
+   "black"
+  ],
+  "group": {
+   "id": "g32821d9523b",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "5 people, Bhavna, Eshan, Lata, Usha, Varun, live on the 5 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: black, blue, green, red, yellow.\nBhavna lives on an odd-numbered floor.\nUsha lives immediately above Varun.\nVarun lives on a floor above Bhavna.\nExactly one person lives between Lata and Usha.\nUsha lives on an odd-numbered floor.\nVarun lives on a floor above Lata.\nLata likes blue.\nThe person on floor 1 likes red.\nThe person on floor 2 likes yellow.\nVarun likes green.\nUsha likes black."
+  },
+  "answer": 0,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Bhavna (red), 2 Eshan (yellow), 3 Lata (blue), 4 Varun (green), 5 Usha (black).\nVarun: green."
+ },
+ {
+  "id": "qc71c8772525",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "medium",
+  "question": "Which colour does Imran like?",
+  "options": [
+   "yellow",
+   "blue",
+   "white",
+   "pink"
+  ],
+  "group": {
+   "id": "g947e00035df",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "5 people, Bhavna, Imran, Rahul, Varun, Zoya, live on the 5 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: blue, pink, red, white, yellow.\nZoya lives on an odd-numbered floor.\nBhavna lives on a floor above Zoya.\nImran lives on an even-numbered floor.\nExactly one person lives between Imran and Varun.\nBhavna lives on a floor above Varun.\nRahul lives immediately above Imran.\nExactly one person lives between Rahul and Zoya.\nThe person on floor 5 likes yellow.\nZoya likes blue.\nVarun likes red.\nThe person on floor 3 likes pink.\nImran likes white."
+  },
+  "answer": 2,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Zoya (blue), 2 Imran (white), 3 Rahul (pink), 4 Varun (red), 5 Bhavna (yellow).\nImran: white."
+ },
+ {
   "id": "qc991dd6ffa1",
   "subject": "reasoning",
   "topic": "puzzle",
@@ -1218,6 +2457,48 @@
   "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Kiran (yellow), 2 Rahul (blue), 3 Manoj (white), 4 Jaya (pink), 5 Wasim (green).\nJaya: pink."
  },
  {
+  "id": "qcb2ca2c9feb",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "medium",
+  "question": "On which floor does the person who likes red live?",
+  "options": [
+   "1",
+   "4",
+   "2",
+   "3"
+  ],
+  "group": {
+   "id": "g602c0419304",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "5 people, Bhavna, Eshan, Kiran, Lata, Varun, live on the 5 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: black, blue, green, red, white.\nVarun lives on a floor above Bhavna.\nKiran lives on an even-numbered floor.\nKiran lives on a floor above Lata.\nLata lives on a floor above Varun.\nLata likes white.\nEshan likes black.\nThe person on floor 2 likes green.\nBhavna likes red.\nThe person on floor 4 likes blue."
+  },
+  "answer": 0,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Bhavna (red), 2 Varun (green), 3 Lata (white), 4 Kiran (blue), 5 Eshan (black).\nred is Bhavna's colour; Bhavna is on floor 1."
+ },
+ {
+  "id": "qcb7d9d904b7",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "medium",
+  "question": "Who lives immediately above Rahul?",
+  "options": [
+   "Rahul",
+   "Lata",
+   "Eshan",
+   "Tarun"
+  ],
+  "group": {
+   "id": "g48df70a3169",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "5 people, Eshan, Kiran, Lata, Rahul, Tarun, live on the 5 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: black, blue, green, pink, yellow.\nExactly one person lives between Tarun and Lata.\nRahul lives immediately above Lata.\nExactly one person lives between Eshan and Tarun.\nKiran likes yellow.\nTarun likes blue.\nThe person on floor 5 likes pink.\nThe person on floor 2 likes black.\nLata likes green."
+  },
+  "answer": 3,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Lata (green), 2 Rahul (black), 3 Tarun (blue), 4 Kiran (yellow), 5 Eshan (pink).\nFloor 3: Tarun."
+ },
+ {
   "id": "qd10e737d638",
   "subject": "reasoning",
   "topic": "puzzle",
@@ -1258,6 +2539,48 @@
   },
   "answer": 0,
   "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Eshan (black), 2 Priya (red), 3 Chetan (pink), 4 Rahul (white), 5 Farah (blue).\nFloor 4: Rahul."
+ },
+ {
+  "id": "qd29228141c8",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "medium",
+  "question": "How many people live between Usha and Priya?",
+  "options": [
+   "0",
+   "2",
+   "3",
+   "1"
+  ],
+  "group": {
+   "id": "g553be514726",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "5 people, Deepa, Priya, Sneha, Usha, Varun, live on the 5 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: black, blue, green, pink, red.\nExactly one person lives between Priya and Usha.\nVarun lives on a floor above Deepa.\nExactly one person lives between Usha and Sneha.\nSneha lives on the ground floor (floor 1).\nThe person on floor 3 likes red.\nPriya likes pink.\nThe person on floor 1 likes blue.\nThe person on floor 4 likes green.\nThe person on floor 2 likes black."
+  },
+  "answer": 3,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Sneha (blue), 2 Deepa (black), 3 Usha (red), 4 Varun (green), 5 Priya (pink).\nUsha is on floor 3, Priya on floor 5: 1 between."
+ },
+ {
+  "id": "qd4014c349fa",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "medium",
+  "question": "Which colour does Neha like?",
+  "options": [
+   "blue",
+   "green",
+   "red",
+   "black"
+  ],
+  "group": {
+   "id": "g87a5fabe9de",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "5 people, Amit, Bhavna, Lata, Neha, Rahul, live on the 5 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: black, blue, green, red, white.\nRahul lives on a floor above Lata.\nNeha lives on a floor above Bhavna.\nLata lives on a floor above Neha.\nExactly one person lives between Amit and Bhavna.\nNeha likes blue.\nThe person on floor 5 likes white.\nThe person on floor 3 likes red.\nLata likes green.\nBhavna likes black."
+  },
+  "answer": 0,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Bhavna (black), 2 Neha (blue), 3 Amit (red), 4 Lata (green), 5 Rahul (white).\nNeha: blue."
  },
  {
   "id": "qd7ce945ac80",
@@ -1321,6 +2644,27 @@
   },
   "answer": 2,
   "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Farah (yellow), 2 Zoya (green), 3 Rahul (black), 4 Yash (pink), 5 Chetan (white).\nFloor 4: Yash."
+ },
+ {
+  "id": "qdab11a4dad4",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "medium",
+  "question": "On which floor does the person who likes white live?",
+  "options": [
+   "5",
+   "1",
+   "3",
+   "4"
+  ],
+  "group": {
+   "id": "g81b436e1f1a",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "5 people, Bhavna, Chetan, Gautam, Sneha, Yash, live on the 5 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: blue, green, pink, white, yellow.\nSneha lives on a floor above Yash.\nGautam lives on a floor above Bhavna.\nYash lives on the ground floor (floor 1).\nChetan lives on an even-numbered floor.\nGautam lives on a floor above Sneha.\nSneha lives on an odd-numbered floor.\nGautam lives immediately above Chetan.\nThe person on floor 2 likes blue.\nThe person on floor 3 likes pink.\nYash likes green.\nChetan likes yellow.\nGautam likes white."
+  },
+  "answer": 0,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Yash (green), 2 Bhavna (blue), 3 Sneha (pink), 4 Chetan (yellow), 5 Gautam (white).\nwhite is Gautam's colour; Gautam is on floor 5."
  },
  {
   "id": "qdbd45138957",
@@ -1407,6 +2751,69 @@
   "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Priya (red), 2 Imran (white), 3 Wasim (green), 4 Jaya (yellow), 5 Deepa (blue).\nwhite is Imran's colour; Imran is on floor 2."
  },
  {
+  "id": "qe2c768e61e9",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "medium",
+  "question": "How many people live between Rahul and Imran?",
+  "options": [
+   "0",
+   "1",
+   "3",
+   "2"
+  ],
+  "group": {
+   "id": "gdf9277d8845",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "5 people, Deepa, Gautam, Imran, Rahul, Yash, live on the 5 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: black, green, pink, red, yellow.\nExactly one person lives between Imran and Rahul.\nExactly one person lives between Yash and Deepa.\nDeepa lives immediately above Rahul.\nImran lives on a floor above Yash.\nExactly one person lives between Rahul and Gautam.\nRahul likes black.\nDeepa likes yellow.\nThe person on floor 5 likes green.\nYash likes red.\nGautam likes pink."
+  },
+  "answer": 1,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Gautam (pink), 2 Yash (red), 3 Rahul (black), 4 Deepa (yellow), 5 Imran (green).\nRahul is on floor 3, Imran on floor 5: 1 between."
+ },
+ {
+  "id": "qe6386a04cfc",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "medium",
+  "question": "Who lives on the top floor?",
+  "options": [
+   "Rahul",
+   "Deepa",
+   "Chetan",
+   "Varun"
+  ],
+  "group": {
+   "id": "gee478e5c15a",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "5 people, Chetan, Deepa, Rahul, Varun, Yash, live on the 5 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: black, blue, green, pink, yellow.\nYash lives on an odd-numbered floor.\nChetan lives on a floor above Rahul.\nExactly one person lives between Deepa and Varun.\nVarun lives on an odd-numbered floor.\nVarun lives immediately above Chetan.\nRahul likes yellow.\nThe person on floor 4 likes blue.\nVarun likes black.\nThe person on floor 3 likes pink.\nThe person on floor 1 likes green."
+  },
+  "answer": 3,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Yash (green), 2 Rahul (yellow), 3 Deepa (pink), 4 Chetan (blue), 5 Varun (black).\nTop floor: Varun."
+ },
+ {
+  "id": "qe643fd93c24",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "medium",
+  "question": "Which colour does Varun like?",
+  "options": [
+   "green",
+   "pink",
+   "red",
+   "black"
+  ],
+  "group": {
+   "id": "g553be514726",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "5 people, Deepa, Priya, Sneha, Usha, Varun, live on the 5 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: black, blue, green, pink, red.\nExactly one person lives between Priya and Usha.\nVarun lives on a floor above Deepa.\nExactly one person lives between Usha and Sneha.\nSneha lives on the ground floor (floor 1).\nThe person on floor 3 likes red.\nPriya likes pink.\nThe person on floor 1 likes blue.\nThe person on floor 4 likes green.\nThe person on floor 2 likes black."
+  },
+  "answer": 0,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Sneha (blue), 2 Deepa (black), 3 Usha (red), 4 Varun (green), 5 Priya (pink).\nVarun: green."
+ },
+ {
   "id": "qe686dd64abf",
   "subject": "reasoning",
   "topic": "puzzle",
@@ -1426,6 +2833,69 @@
   },
   "answer": 2,
   "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Hema (red), 2 Chetan (white), 3 Neha (black), 4 Bhavna (green), 5 Rahul (blue).\nFloor 4: Bhavna."
+ },
+ {
+  "id": "qe83ad5bafac",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "medium",
+  "question": "On which floor does the person who likes blue live?",
+  "options": [
+   "3",
+   "1",
+   "2",
+   "4"
+  ],
+  "group": {
+   "id": "g54c69b522e3",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "5 people, Amit, Bhavna, Farah, Imran, Lata, live on the 5 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: black, blue, green, red, white.\nExactly one person lives between Imran and Lata.\nLata lives on an odd-numbered floor.\nExactly one person lives between Bhavna and Farah.\nImran lives on a floor above Lata.\nExactly one person lives between Lata and Amit.\nFarah lives immediately above Amit.\nThe person on floor 4 likes green.\nAmit likes red.\nLata likes black.\nFarah likes blue.\nImran likes white."
+  },
+  "answer": 2,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Amit (red), 2 Farah (blue), 3 Lata (black), 4 Bhavna (green), 5 Imran (white).\nblue is Farah's colour; Farah is on floor 2."
+ },
+ {
+  "id": "qebd5e162a9a",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "medium",
+  "question": "On which floor does the person who likes green live?",
+  "options": [
+   "3",
+   "2",
+   "1",
+   "5"
+  ],
+  "group": {
+   "id": "gee478e5c15a",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "5 people, Chetan, Deepa, Rahul, Varun, Yash, live on the 5 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: black, blue, green, pink, yellow.\nYash lives on an odd-numbered floor.\nChetan lives on a floor above Rahul.\nExactly one person lives between Deepa and Varun.\nVarun lives on an odd-numbered floor.\nVarun lives immediately above Chetan.\nRahul likes yellow.\nThe person on floor 4 likes blue.\nVarun likes black.\nThe person on floor 3 likes pink.\nThe person on floor 1 likes green."
+  },
+  "answer": 2,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Yash (green), 2 Rahul (yellow), 3 Deepa (pink), 4 Chetan (blue), 5 Varun (black).\ngreen is Yash's colour; Yash is on floor 1."
+ },
+ {
+  "id": "qebedc3d9f44",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "medium",
+  "question": "Who lives immediately above Imran?",
+  "options": [
+   "Imran",
+   "Zoya",
+   "Varun",
+   "Rahul"
+  ],
+  "group": {
+   "id": "g947e00035df",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "5 people, Bhavna, Imran, Rahul, Varun, Zoya, live on the 5 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: blue, pink, red, white, yellow.\nZoya lives on an odd-numbered floor.\nBhavna lives on a floor above Zoya.\nImran lives on an even-numbered floor.\nExactly one person lives between Imran and Varun.\nBhavna lives on a floor above Varun.\nRahul lives immediately above Imran.\nExactly one person lives between Rahul and Zoya.\nThe person on floor 5 likes yellow.\nZoya likes blue.\nVarun likes red.\nThe person on floor 3 likes pink.\nImran likes white."
+  },
+  "answer": 3,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Zoya (blue), 2 Imran (white), 3 Rahul (pink), 4 Varun (red), 5 Bhavna (yellow).\nFloor 3: Rahul."
  },
  {
   "id": "qec5a0e827a6",
@@ -1468,6 +2938,27 @@
   },
   "answer": 2,
   "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Bhavna (black), 2 Gautam (white), 3 Imran (blue), 4 Wasim (yellow), 5 Hema (red).\nHema is on floor 5, Imran on floor 3: 1 between."
+ },
+ {
+  "id": "qef7025b49a1",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "medium",
+  "question": "On which floor does the person who likes white live?",
+  "options": [
+   "2",
+   "3",
+   "5",
+   "1"
+  ],
+  "group": {
+   "id": "g87a5fabe9de",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "5 people, Amit, Bhavna, Lata, Neha, Rahul, live on the 5 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: black, blue, green, red, white.\nRahul lives on a floor above Lata.\nNeha lives on a floor above Bhavna.\nLata lives on a floor above Neha.\nExactly one person lives between Amit and Bhavna.\nNeha likes blue.\nThe person on floor 5 likes white.\nThe person on floor 3 likes red.\nLata likes green.\nBhavna likes black."
+  },
+  "answer": 2,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Bhavna (black), 2 Neha (blue), 3 Amit (red), 4 Lata (green), 5 Rahul (white).\nwhite is Rahul's colour; Rahul is on floor 5."
  },
  {
   "id": "qf014e2267f1",
@@ -1554,6 +3045,90 @@
   "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Eshan (black), 2 Priya (red), 3 Chetan (pink), 4 Rahul (white), 5 Farah (blue).\nblack is Eshan's colour; Eshan is on floor 1."
  },
  {
+  "id": "qf1ebf2582e3",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "medium",
+  "question": "Who lives on the top floor?",
+  "options": [
+   "Lata",
+   "Farah",
+   "Bhavna",
+   "Imran"
+  ],
+  "group": {
+   "id": "g54c69b522e3",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "5 people, Amit, Bhavna, Farah, Imran, Lata, live on the 5 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: black, blue, green, red, white.\nExactly one person lives between Imran and Lata.\nLata lives on an odd-numbered floor.\nExactly one person lives between Bhavna and Farah.\nImran lives on a floor above Lata.\nExactly one person lives between Lata and Amit.\nFarah lives immediately above Amit.\nThe person on floor 4 likes green.\nAmit likes red.\nLata likes black.\nFarah likes blue.\nImran likes white."
+  },
+  "answer": 3,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Amit (red), 2 Farah (blue), 3 Lata (black), 4 Bhavna (green), 5 Imran (white).\nTop floor: Imran."
+ },
+ {
+  "id": "qf747a2b3b36",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "medium",
+  "question": "Who lives immediately above Neha?",
+  "options": [
+   "Bhavna",
+   "Amit",
+   "Neha",
+   "Lata"
+  ],
+  "group": {
+   "id": "g87a5fabe9de",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "5 people, Amit, Bhavna, Lata, Neha, Rahul, live on the 5 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: black, blue, green, red, white.\nRahul lives on a floor above Lata.\nNeha lives on a floor above Bhavna.\nLata lives on a floor above Neha.\nExactly one person lives between Amit and Bhavna.\nNeha likes blue.\nThe person on floor 5 likes white.\nThe person on floor 3 likes red.\nLata likes green.\nBhavna likes black."
+  },
+  "answer": 1,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Bhavna (black), 2 Neha (blue), 3 Amit (red), 4 Lata (green), 5 Rahul (white).\nFloor 3: Amit."
+ },
+ {
+  "id": "qf9a97b544e3",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "medium",
+  "question": "Which colour does Yash like?",
+  "options": [
+   "pink",
+   "white",
+   "green",
+   "yellow"
+  ],
+  "group": {
+   "id": "g81b436e1f1a",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "5 people, Bhavna, Chetan, Gautam, Sneha, Yash, live on the 5 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: blue, green, pink, white, yellow.\nSneha lives on a floor above Yash.\nGautam lives on a floor above Bhavna.\nYash lives on the ground floor (floor 1).\nChetan lives on an even-numbered floor.\nGautam lives on a floor above Sneha.\nSneha lives on an odd-numbered floor.\nGautam lives immediately above Chetan.\nThe person on floor 2 likes blue.\nThe person on floor 3 likes pink.\nYash likes green.\nChetan likes yellow.\nGautam likes white."
+  },
+  "answer": 2,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Yash (green), 2 Bhavna (blue), 3 Sneha (pink), 4 Chetan (yellow), 5 Gautam (white).\nYash: green."
+ },
+ {
+  "id": "qfa3c12fb260",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "medium",
+  "question": "Which colour does Yash like?",
+  "options": [
+   "pink",
+   "yellow",
+   "red",
+   "black"
+  ],
+  "group": {
+   "id": "gdf9277d8845",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "5 people, Deepa, Gautam, Imran, Rahul, Yash, live on the 5 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: black, green, pink, red, yellow.\nExactly one person lives between Imran and Rahul.\nExactly one person lives between Yash and Deepa.\nDeepa lives immediately above Rahul.\nImran lives on a floor above Yash.\nExactly one person lives between Rahul and Gautam.\nRahul likes black.\nDeepa likes yellow.\nThe person on floor 5 likes green.\nYash likes red.\nGautam likes pink."
+  },
+  "answer": 2,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Gautam (pink), 2 Yash (red), 3 Rahul (black), 4 Deepa (yellow), 5 Imran (green).\nYash: red."
+ },
+ {
   "id": "qfb68b0aae64",
   "subject": "reasoning",
   "topic": "puzzle",
@@ -1573,6 +3148,90 @@
   },
   "answer": 3,
   "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Yash (green), 2 Wasim (black), 3 Hema (white), 4 Zoya (yellow), 5 Rahul (blue).\nFloor 3: Hema."
+ },
+ {
+  "id": "q001164709e6",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "hard",
+  "question": "How many people live between Manoj and Wasim?",
+  "options": [
+   "2",
+   "0",
+   "3",
+   "4"
+  ],
+  "group": {
+   "id": "g3eb9a02ee9e",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "6 people, Kiran, Manoj, Sneha, Varun, Wasim, Zoya, live on the 6 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: blue, green, pink, red, white, yellow.\nExactly one person lives between Zoya and Kiran.\nVarun lives immediately above Wasim.\nKiran lives immediately above Sneha.\nSneha lives on a floor above Zoya.\nWasim lives immediately above Manoj.\nSneha lives on an odd-numbered floor.\nSneha likes pink.\nWasim likes blue.\nThe person on floor 3 likes white.\nThe person on floor 6 likes yellow.\nZoya likes red.\nThe person on floor 1 likes green."
+  },
+  "answer": 1,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Manoj (green), 2 Wasim (blue), 3 Varun (white), 4 Zoya (red), 5 Sneha (pink), 6 Kiran (yellow).\nManoj is on floor 1, Wasim on floor 2: 0 between."
+ },
+ {
+  "id": "q032f7d2c9b7",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "hard",
+  "question": "Who lives immediately above Kiran?",
+  "options": [
+   "Jaya",
+   "Tarun",
+   "Manoj",
+   "Kiran"
+  ],
+  "group": {
+   "id": "gce97087d5fe",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "6 people, Jaya, Kiran, Manoj, Rahul, Tarun, Yash, live on the 6 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: black, blue, green, pink, white, yellow.\nJaya lives on a floor above Rahul.\nExactly one person lives between Tarun and Yash.\nYash lives immediately above Manoj.\nYash lives on an even-numbered floor.\nJaya lives on a floor above Yash.\nRahul lives on a floor above Manoj.\nRahul lives immediately above Tarun.\nYash likes green.\nJaya likes pink.\nThe person on floor 3 likes yellow.\nTarun likes black.\nThe person on floor 1 likes blue.\nRahul likes white."
+  },
+  "answer": 1,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Manoj (blue), 2 Yash (green), 3 Kiran (yellow), 4 Tarun (black), 5 Rahul (white), 6 Jaya (pink).\nFloor 4: Tarun."
+ },
+ {
+  "id": "q06310764147",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "hard",
+  "question": "Who lives immediately above Rahul?",
+  "options": [
+   "Imran",
+   "Omkar",
+   "Eshan",
+   "Usha"
+  ],
+  "group": {
+   "id": "g02fd0a6e2e3",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "6 people, Eshan, Imran, Omkar, Rahul, Usha, Yash, live on the 6 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: black, blue, green, pink, white, yellow.\nImran lives on a floor above Yash.\nUsha lives on an odd-numbered floor.\nEshan lives on the top floor.\nRahul lives on an even-numbered floor.\nExactly one person lives between Imran and Rahul.\nOmkar lives on a floor above Imran.\nUsha lives on a floor above Yash.\nImran lives on a floor above Usha.\nOmkar likes blue.\nImran likes pink.\nThe person on floor 2 likes black.\nEshan likes white.\nYash likes yellow.\nThe person on floor 3 likes green."
+  },
+  "answer": 3,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Yash (yellow), 2 Rahul (black), 3 Usha (green), 4 Imran (pink), 5 Omkar (blue), 6 Eshan (white).\nFloor 3: Usha."
+ },
+ {
+  "id": "q06d8c23c6fb",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "hard",
+  "question": "Who lives on the top floor?",
+  "options": [
+   "Zoya",
+   "Farah",
+   "Chetan",
+   "Sneha"
+  ],
+  "group": {
+   "id": "g1824d9ed01d",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "6 people, Chetan, Farah, Manoj, Sneha, Wasim, Zoya, live on the 6 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: black, blue, green, red, white, yellow.\nSneha lives on the top floor.\nChetan lives on a floor above Farah.\nExactly one person lives between Zoya and Farah.\nExactly one person lives between Wasim and Farah.\nZoya lives on a floor above Farah.\nChetan likes black.\nZoya likes green.\nThe person on floor 1 likes yellow.\nManoj likes blue.\nFarah likes red.\nThe person on floor 6 likes white."
+  },
+  "answer": 3,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Wasim (yellow), 2 Manoj (blue), 3 Farah (red), 4 Chetan (black), 5 Zoya (green), 6 Sneha (white).\nTop floor: Sneha."
  },
  {
   "id": "q0744eda861d",
@@ -1596,6 +3255,48 @@
   "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Eshan (pink), 2 Usha (blue), 3 Omkar (black), 4 Yash (green), 5 Manoj (yellow), 6 Neha (red).\nFloor 4: Yash."
  },
  {
+  "id": "q0b4740af3a8",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "hard",
+  "question": "On which floor does the person who likes red live?",
+  "options": [
+   "5",
+   "1",
+   "2",
+   "3"
+  ],
+  "group": {
+   "id": "gebab7344224",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "6 people, Hema, Manoj, Priya, Rahul, Usha, Wasim, live on the 6 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: blue, green, pink, red, white, yellow.\nExactly one person lives between Priya and Hema.\nHema lives immediately above Manoj.\nExactly one person lives between Manoj and Rahul.\nHema lives on an odd-numbered floor.\nManoj lives on a floor above Usha.\nRahul lives on a floor above Hema.\nExactly one person lives between Hema and Usha.\nThe person on floor 5 likes yellow.\nThe person on floor 2 likes red.\nThe person on floor 4 likes white.\nThe person on floor 1 likes green.\nWasim likes pink.\nHema likes blue."
+  },
+  "answer": 2,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Usha (green), 2 Manoj (red), 3 Hema (blue), 4 Rahul (white), 5 Priya (yellow), 6 Wasim (pink).\nred is Manoj's colour; Manoj is on floor 2."
+ },
+ {
+  "id": "q0c5adda4eca",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "hard",
+  "question": "Who lives on the top floor?",
+  "options": [
+   "Bhavna",
+   "Hema",
+   "Sneha",
+   "Priya"
+  ],
+  "group": {
+   "id": "g4dc63b6c226",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "6 people, Bhavna, Deepa, Hema, Kiran, Priya, Sneha, live on the 6 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: blue, green, pink, red, white, yellow.\nBhavna lives on a floor above Deepa.\nExactly one person lives between Kiran and Hema.\nDeepa lives on an odd-numbered floor.\nDeepa lives immediately above Sneha.\nExactly one person lives between Sneha and Kiran.\nThe person on floor 4 likes green.\nThe person on floor 5 likes pink.\nThe person on floor 6 likes yellow.\nSneha likes blue.\nDeepa likes white.\nThe person on floor 1 likes red."
+  },
+  "answer": 1,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Priya (red), 2 Sneha (blue), 3 Deepa (white), 4 Kiran (green), 5 Bhavna (pink), 6 Hema (yellow).\nTop floor: Hema."
+ },
+ {
   "id": "q137c1257226",
   "subject": "reasoning",
   "topic": "puzzle",
@@ -1617,6 +3318,69 @@
   "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Sneha (red), 2 Deepa (white), 3 Omkar (blue), 4 Kiran (green), 5 Usha (yellow), 6 Gautam (black).\nSneha: red."
  },
  {
+  "id": "q145f0b6b445",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "hard",
+  "question": "Who lives on the top floor?",
+  "options": [
+   "Chetan",
+   "Yash",
+   "Neha",
+   "Farah"
+  ],
+  "group": {
+   "id": "g21054040598",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "6 people, Chetan, Farah, Neha, Priya, Usha, Yash, live on the 6 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: blue, green, pink, red, white, yellow.\nExactly one person lives between Chetan and Neha.\nFarah lives immediately above Usha.\nFarah lives on a floor above Neha.\nExactly one person lives between Farah and Chetan.\nPriya lives on a floor above Neha.\nChetan lives on a floor above Yash.\nChetan lives on a floor above Priya.\nThe person on floor 6 likes blue.\nThe person on floor 1 likes yellow.\nUsha likes green.\nThe person on floor 3 likes pink.\nNeha likes white.\nThe person on floor 4 likes red."
+  },
+  "answer": 3,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Yash (yellow), 2 Neha (white), 3 Priya (pink), 4 Chetan (red), 5 Usha (green), 6 Farah (blue).\nTop floor: Farah."
+ },
+ {
+  "id": "q18d29e3f121",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "hard",
+  "question": "Who lives on the top floor?",
+  "options": [
+   "Farah",
+   "Imran",
+   "Manoj",
+   "Chetan"
+  ],
+  "group": {
+   "id": "g2611a3208b9",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "6 people, Chetan, Farah, Imran, Lata, Manoj, Omkar, live on the 6 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: blue, green, pink, red, white, yellow.\nFarah lives immediately above Omkar.\nFarah lives on a floor above Lata.\nManoj lives on a floor above Omkar.\nExactly one person lives between Manoj and Imran.\nExactly one person lives between Manoj and Omkar.\nFarah likes white.\nThe person on floor 5 likes yellow.\nThe person on floor 1 likes red.\nThe person on floor 2 likes blue.\nThe person on floor 6 likes green.\nThe person on floor 4 likes pink."
+  },
+  "answer": 1,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Lata (red), 2 Omkar (blue), 3 Farah (white), 4 Manoj (pink), 5 Chetan (yellow), 6 Imran (green).\nTop floor: Imran."
+ },
+ {
+  "id": "q1931db3ffce",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "hard",
+  "question": "Who lives immediately above Rahul?",
+  "options": [
+   "Gautam",
+   "Kiran",
+   "Rahul",
+   "Lata"
+  ],
+  "group": {
+   "id": "g61794711a74",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "6 people, Gautam, Jaya, Kiran, Lata, Neha, Rahul, live on the 6 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: blue, green, pink, red, white, yellow.\nKiran lives on a floor above Lata.\nKiran lives on a floor above Jaya.\nLata lives on a floor above Rahul.\nExactly one person lives between Neha and Gautam.\nGautam lives on a floor above Neha.\nJaya lives on the ground floor (floor 1).\nNeha lives on a floor above Rahul.\nGautam lives on a floor above Kiran.\nNeha likes red.\nLata likes blue.\nThe person on floor 1 likes white.\nKiran likes pink.\nRahul likes yellow.\nThe person on floor 6 likes green."
+  },
+  "answer": 3,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Jaya (white), 2 Rahul (yellow), 3 Lata (blue), 4 Neha (red), 5 Kiran (pink), 6 Gautam (green).\nFloor 3: Lata."
+ },
+ {
   "id": "q19e0e5e3462",
   "subject": "reasoning",
   "topic": "puzzle",
@@ -1636,6 +3400,27 @@
   },
   "answer": 3,
   "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Zoya (pink), 2 Priya (yellow), 3 Varun (black), 4 Kiran (blue), 5 Omkar (green), 6 Imran (red).\nOmkar is on floor 5, Varun on floor 3: 1 between."
+ },
+ {
+  "id": "q1bf63cd00a5",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "hard",
+  "question": "Which colour does Chetan like?",
+  "options": [
+   "red",
+   "pink",
+   "yellow",
+   "blue"
+  ],
+  "group": {
+   "id": "g21054040598",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "6 people, Chetan, Farah, Neha, Priya, Usha, Yash, live on the 6 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: blue, green, pink, red, white, yellow.\nExactly one person lives between Chetan and Neha.\nFarah lives immediately above Usha.\nFarah lives on a floor above Neha.\nExactly one person lives between Farah and Chetan.\nPriya lives on a floor above Neha.\nChetan lives on a floor above Yash.\nChetan lives on a floor above Priya.\nThe person on floor 6 likes blue.\nThe person on floor 1 likes yellow.\nUsha likes green.\nThe person on floor 3 likes pink.\nNeha likes white.\nThe person on floor 4 likes red."
+  },
+  "answer": 0,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Yash (yellow), 2 Neha (white), 3 Priya (pink), 4 Chetan (red), 5 Usha (green), 6 Farah (blue).\nChetan: red."
  },
  {
   "id": "q1c4ebca25aa",
@@ -1743,6 +3528,90 @@
   "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Chetan (pink), 2 Usha (red), 3 Kiran (green), 4 Bhavna (white), 5 Zoya (yellow), 6 Eshan (black).\nUsha is on floor 2, Kiran on floor 3: 0 between."
  },
  {
+  "id": "q29afb6be60c",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "hard",
+  "question": "Which colour does Hema like?",
+  "options": [
+   "white",
+   "blue",
+   "yellow",
+   "red"
+  ],
+  "group": {
+   "id": "g4dc63b6c226",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "6 people, Bhavna, Deepa, Hema, Kiran, Priya, Sneha, live on the 6 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: blue, green, pink, red, white, yellow.\nBhavna lives on a floor above Deepa.\nExactly one person lives between Kiran and Hema.\nDeepa lives on an odd-numbered floor.\nDeepa lives immediately above Sneha.\nExactly one person lives between Sneha and Kiran.\nThe person on floor 4 likes green.\nThe person on floor 5 likes pink.\nThe person on floor 6 likes yellow.\nSneha likes blue.\nDeepa likes white.\nThe person on floor 1 likes red."
+  },
+  "answer": 2,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Priya (red), 2 Sneha (blue), 3 Deepa (white), 4 Kiran (green), 5 Bhavna (pink), 6 Hema (yellow).\nHema: yellow."
+ },
+ {
+  "id": "q2a79ed24d1d",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "hard",
+  "question": "How many people live between Usha and Deepa?",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "0"
+  ],
+  "group": {
+   "id": "gde5a586ae29",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "6 people, Deepa, Eshan, Hema, Manoj, Usha, Yash, live on the 6 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: black, blue, pink, red, white, yellow.\nEshan lives on an even-numbered floor.\nManoj lives on the top floor.\nEshan lives immediately above Usha.\nHema lives on an odd-numbered floor.\nUsha lives immediately above Deepa.\nHema lives on a floor above Deepa.\nUsha likes red.\nHema likes pink.\nThe person on floor 4 likes blue.\nManoj likes black.\nDeepa likes white.\nYash likes yellow."
+  },
+  "answer": 3,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Yash (yellow), 2 Deepa (white), 3 Usha (red), 4 Eshan (blue), 5 Hema (pink), 6 Manoj (black).\nUsha is on floor 3, Deepa on floor 2: 0 between."
+ },
+ {
+  "id": "q2b037e04105",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "hard",
+  "question": "Who lives on the top floor?",
+  "options": [
+   "Usha",
+   "Eshan",
+   "Imran",
+   "Omkar"
+  ],
+  "group": {
+   "id": "g02fd0a6e2e3",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "6 people, Eshan, Imran, Omkar, Rahul, Usha, Yash, live on the 6 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: black, blue, green, pink, white, yellow.\nImran lives on a floor above Yash.\nUsha lives on an odd-numbered floor.\nEshan lives on the top floor.\nRahul lives on an even-numbered floor.\nExactly one person lives between Imran and Rahul.\nOmkar lives on a floor above Imran.\nUsha lives on a floor above Yash.\nImran lives on a floor above Usha.\nOmkar likes blue.\nImran likes pink.\nThe person on floor 2 likes black.\nEshan likes white.\nYash likes yellow.\nThe person on floor 3 likes green."
+  },
+  "answer": 1,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Yash (yellow), 2 Rahul (black), 3 Usha (green), 4 Imran (pink), 5 Omkar (blue), 6 Eshan (white).\nTop floor: Eshan."
+ },
+ {
+  "id": "q2e2ded7defe",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "hard",
+  "question": "Who lives immediately above Chetan?",
+  "options": [
+   "Neha",
+   "Usha",
+   "Yash",
+   "Priya"
+  ],
+  "group": {
+   "id": "g21054040598",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "6 people, Chetan, Farah, Neha, Priya, Usha, Yash, live on the 6 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: blue, green, pink, red, white, yellow.\nExactly one person lives between Chetan and Neha.\nFarah lives immediately above Usha.\nFarah lives on a floor above Neha.\nExactly one person lives between Farah and Chetan.\nPriya lives on a floor above Neha.\nChetan lives on a floor above Yash.\nChetan lives on a floor above Priya.\nThe person on floor 6 likes blue.\nThe person on floor 1 likes yellow.\nUsha likes green.\nThe person on floor 3 likes pink.\nNeha likes white.\nThe person on floor 4 likes red."
+  },
+  "answer": 1,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Yash (yellow), 2 Neha (white), 3 Priya (pink), 4 Chetan (red), 5 Usha (green), 6 Farah (blue).\nFloor 5: Usha."
+ },
+ {
   "id": "q2ee252e0752",
   "subject": "reasoning",
   "topic": "puzzle",
@@ -1762,6 +3631,27 @@
   },
   "answer": 2,
   "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Bhavna (red), 2 Manoj (blue), 3 Farah (black), 4 Varun (green), 5 Jaya (pink), 6 Amit (white).\nred is Bhavna's colour; Bhavna is on floor 1."
+ },
+ {
+  "id": "q2fe03c51639",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "hard",
+  "question": "On which floor does the person who likes pink live?",
+  "options": [
+   "4",
+   "2",
+   "1",
+   "5"
+  ],
+  "group": {
+   "id": "g2611a3208b9",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "6 people, Chetan, Farah, Imran, Lata, Manoj, Omkar, live on the 6 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: blue, green, pink, red, white, yellow.\nFarah lives immediately above Omkar.\nFarah lives on a floor above Lata.\nManoj lives on a floor above Omkar.\nExactly one person lives between Manoj and Imran.\nExactly one person lives between Manoj and Omkar.\nFarah likes white.\nThe person on floor 5 likes yellow.\nThe person on floor 1 likes red.\nThe person on floor 2 likes blue.\nThe person on floor 6 likes green.\nThe person on floor 4 likes pink."
+  },
+  "answer": 0,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Lata (red), 2 Omkar (blue), 3 Farah (white), 4 Manoj (pink), 5 Chetan (yellow), 6 Imran (green).\npink is Manoj's colour; Manoj is on floor 4."
  },
  {
   "id": "q304d8b1a3d7",
@@ -1785,6 +3675,27 @@
   "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Bhavna (red), 2 Manoj (blue), 3 Farah (black), 4 Varun (green), 5 Jaya (pink), 6 Amit (white).\nTop floor: Amit."
  },
  {
+  "id": "q30cba597f06",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "hard",
+  "question": "Who lives immediately above Hema?",
+  "options": [
+   "Usha",
+   "Rahul",
+   "Manoj",
+   "Wasim"
+  ],
+  "group": {
+   "id": "gebab7344224",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "6 people, Hema, Manoj, Priya, Rahul, Usha, Wasim, live on the 6 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: blue, green, pink, red, white, yellow.\nExactly one person lives between Priya and Hema.\nHema lives immediately above Manoj.\nExactly one person lives between Manoj and Rahul.\nHema lives on an odd-numbered floor.\nManoj lives on a floor above Usha.\nRahul lives on a floor above Hema.\nExactly one person lives between Hema and Usha.\nThe person on floor 5 likes yellow.\nThe person on floor 2 likes red.\nThe person on floor 4 likes white.\nThe person on floor 1 likes green.\nWasim likes pink.\nHema likes blue."
+  },
+  "answer": 1,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Usha (green), 2 Manoj (red), 3 Hema (blue), 4 Rahul (white), 5 Priya (yellow), 6 Wasim (pink).\nFloor 4: Rahul."
+ },
+ {
   "id": "q3352a518458",
   "subject": "reasoning",
   "topic": "puzzle",
@@ -1804,6 +3715,27 @@
   },
   "answer": 3,
   "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Farah (pink), 2 Manoj (green), 3 Tarun (white), 4 Amit (yellow), 5 Neha (blue), 6 Eshan (red).\npink is Farah's colour; Farah is on floor 1."
+ },
+ {
+  "id": "q33e6ae02a74",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "hard",
+  "question": "Which colour does Manoj like?",
+  "options": [
+   "red",
+   "green",
+   "pink",
+   "blue"
+  ],
+  "group": {
+   "id": "g2611a3208b9",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "6 people, Chetan, Farah, Imran, Lata, Manoj, Omkar, live on the 6 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: blue, green, pink, red, white, yellow.\nFarah lives immediately above Omkar.\nFarah lives on a floor above Lata.\nManoj lives on a floor above Omkar.\nExactly one person lives between Manoj and Imran.\nExactly one person lives between Manoj and Omkar.\nFarah likes white.\nThe person on floor 5 likes yellow.\nThe person on floor 1 likes red.\nThe person on floor 2 likes blue.\nThe person on floor 6 likes green.\nThe person on floor 4 likes pink."
+  },
+  "answer": 2,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Lata (red), 2 Omkar (blue), 3 Farah (white), 4 Manoj (pink), 5 Chetan (yellow), 6 Imran (green).\nManoj: pink."
  },
  {
   "id": "q35130daa6fc",
@@ -1848,6 +3780,27 @@
   "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Farah (pink), 2 Manoj (green), 3 Tarun (white), 4 Amit (yellow), 5 Neha (blue), 6 Eshan (red).\nManoj is on floor 2, Tarun on floor 3: 0 between."
  },
  {
+  "id": "q36497164e05",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "hard",
+  "question": "On which floor does the person who likes green live?",
+  "options": [
+   "3",
+   "1",
+   "2",
+   "4"
+  ],
+  "group": {
+   "id": "gce97087d5fe",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "6 people, Jaya, Kiran, Manoj, Rahul, Tarun, Yash, live on the 6 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: black, blue, green, pink, white, yellow.\nJaya lives on a floor above Rahul.\nExactly one person lives between Tarun and Yash.\nYash lives immediately above Manoj.\nYash lives on an even-numbered floor.\nJaya lives on a floor above Yash.\nRahul lives on a floor above Manoj.\nRahul lives immediately above Tarun.\nYash likes green.\nJaya likes pink.\nThe person on floor 3 likes yellow.\nTarun likes black.\nThe person on floor 1 likes blue.\nRahul likes white."
+  },
+  "answer": 2,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Manoj (blue), 2 Yash (green), 3 Kiran (yellow), 4 Tarun (black), 5 Rahul (white), 6 Jaya (pink).\ngreen is Yash's colour; Yash is on floor 2."
+ },
+ {
   "id": "q391bc7626ed",
   "subject": "reasoning",
   "topic": "puzzle",
@@ -1888,6 +3841,27 @@
   },
   "answer": 1,
   "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Bhavna (red), 2 Farah (yellow), 3 Deepa (pink), 4 Wasim (white), 5 Tarun (blue), 6 Imran (black).\nDeepa is on floor 3, Tarun on floor 5: 1 between."
+ },
+ {
+  "id": "q3d6530a8b18",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "hard",
+  "question": "How many people live between Kiran and Manoj?",
+  "options": [
+   "0",
+   "4",
+   "1",
+   "3"
+  ],
+  "group": {
+   "id": "g764ff4fc0b2",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "6 people, Gautam, Imran, Kiran, Manoj, Priya, Varun, live on the 6 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: black, blue, green, pink, white, yellow.\nKiran lives on a floor above Gautam.\nExactly one person lives between Manoj and Varun.\nKiran lives on a floor above Manoj.\nImran lives on a floor above Manoj.\nKiran lives on an odd-numbered floor.\nExactly one person lives between Priya and Imran.\nGautam lives on a floor above Manoj.\nPriya lives on a floor above Imran.\nKiran likes white.\nImran likes pink.\nPriya likes green.\nThe person on floor 3 likes black.\nGautam likes yellow.\nManoj likes blue."
+  },
+  "answer": 3,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Manoj (blue), 2 Gautam (yellow), 3 Varun (black), 4 Imran (pink), 5 Kiran (white), 6 Priya (green).\nKiran is on floor 5, Manoj on floor 1: 3 between."
  },
  {
   "id": "q3f6cff39922",
@@ -1974,6 +3948,27 @@
   "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Priya (yellow), 2 Gautam (red), 3 Hema (black), 4 Yash (white), 5 Usha (pink), 6 Farah (blue).\nGautam: red."
  },
  {
+  "id": "q4760863f30c",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "hard",
+  "question": "On which floor does the person who likes pink live?",
+  "options": [
+   "5",
+   "2",
+   "3",
+   "6"
+  ],
+  "group": {
+   "id": "g3eb9a02ee9e",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "6 people, Kiran, Manoj, Sneha, Varun, Wasim, Zoya, live on the 6 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: blue, green, pink, red, white, yellow.\nExactly one person lives between Zoya and Kiran.\nVarun lives immediately above Wasim.\nKiran lives immediately above Sneha.\nSneha lives on a floor above Zoya.\nWasim lives immediately above Manoj.\nSneha lives on an odd-numbered floor.\nSneha likes pink.\nWasim likes blue.\nThe person on floor 3 likes white.\nThe person on floor 6 likes yellow.\nZoya likes red.\nThe person on floor 1 likes green."
+  },
+  "answer": 0,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Manoj (green), 2 Wasim (blue), 3 Varun (white), 4 Zoya (red), 5 Sneha (pink), 6 Kiran (yellow).\npink is Sneha's colour; Sneha is on floor 5."
+ },
+ {
   "id": "q4d733cc7c60",
   "subject": "reasoning",
   "topic": "puzzle",
@@ -1995,6 +3990,69 @@
   "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Gautam (red), 2 Deepa (black), 3 Hema (pink), 4 Lata (yellow), 5 Zoya (blue), 6 Rahul (white).\nGautam is on floor 1, Hema on floor 3: 1 between."
  },
  {
+  "id": "q4fd526e09e0",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "hard",
+  "question": "Who lives on the top floor?",
+  "options": [
+   "Usha",
+   "Eshan",
+   "Deepa",
+   "Manoj"
+  ],
+  "group": {
+   "id": "gde5a586ae29",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "6 people, Deepa, Eshan, Hema, Manoj, Usha, Yash, live on the 6 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: black, blue, pink, red, white, yellow.\nEshan lives on an even-numbered floor.\nManoj lives on the top floor.\nEshan lives immediately above Usha.\nHema lives on an odd-numbered floor.\nUsha lives immediately above Deepa.\nHema lives on a floor above Deepa.\nUsha likes red.\nHema likes pink.\nThe person on floor 4 likes blue.\nManoj likes black.\nDeepa likes white.\nYash likes yellow."
+  },
+  "answer": 3,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Yash (yellow), 2 Deepa (white), 3 Usha (red), 4 Eshan (blue), 5 Hema (pink), 6 Manoj (black).\nTop floor: Manoj."
+ },
+ {
+  "id": "q5060fc36e09",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "hard",
+  "question": "Who lives on the top floor?",
+  "options": [
+   "Varun",
+   "Manoj",
+   "Imran",
+   "Priya"
+  ],
+  "group": {
+   "id": "g764ff4fc0b2",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "6 people, Gautam, Imran, Kiran, Manoj, Priya, Varun, live on the 6 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: black, blue, green, pink, white, yellow.\nKiran lives on a floor above Gautam.\nExactly one person lives between Manoj and Varun.\nKiran lives on a floor above Manoj.\nImran lives on a floor above Manoj.\nKiran lives on an odd-numbered floor.\nExactly one person lives between Priya and Imran.\nGautam lives on a floor above Manoj.\nPriya lives on a floor above Imran.\nKiran likes white.\nImran likes pink.\nPriya likes green.\nThe person on floor 3 likes black.\nGautam likes yellow.\nManoj likes blue."
+  },
+  "answer": 3,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Manoj (blue), 2 Gautam (yellow), 3 Varun (black), 4 Imran (pink), 5 Kiran (white), 6 Priya (green).\nTop floor: Priya."
+ },
+ {
+  "id": "q51f01808252",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "hard",
+  "question": "On which floor does the person who likes black live?",
+  "options": [
+   "2",
+   "1",
+   "4",
+   "6"
+  ],
+  "group": {
+   "id": "g02fd0a6e2e3",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "6 people, Eshan, Imran, Omkar, Rahul, Usha, Yash, live on the 6 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: black, blue, green, pink, white, yellow.\nImran lives on a floor above Yash.\nUsha lives on an odd-numbered floor.\nEshan lives on the top floor.\nRahul lives on an even-numbered floor.\nExactly one person lives between Imran and Rahul.\nOmkar lives on a floor above Imran.\nUsha lives on a floor above Yash.\nImran lives on a floor above Usha.\nOmkar likes blue.\nImran likes pink.\nThe person on floor 2 likes black.\nEshan likes white.\nYash likes yellow.\nThe person on floor 3 likes green."
+  },
+  "answer": 0,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Yash (yellow), 2 Rahul (black), 3 Usha (green), 4 Imran (pink), 5 Omkar (blue), 6 Eshan (white).\nblack is Rahul's colour; Rahul is on floor 2."
+ },
+ {
   "id": "q52dd12b4ede",
   "subject": "reasoning",
   "topic": "puzzle",
@@ -2014,6 +4072,132 @@
   },
   "answer": 1,
   "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Chetan (black), 2 Deepa (blue), 3 Manoj (green), 4 Priya (white), 5 Lata (yellow), 6 Wasim (red).\nyellow is Lata's colour; Lata is on floor 5."
+ },
+ {
+  "id": "q531465f9cbe",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "hard",
+  "question": "How many people live between Eshan and Sneha?",
+  "options": [
+   "3",
+   "1",
+   "2",
+   "0"
+  ],
+  "group": {
+   "id": "g0b417131387",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "6 people, Amit, Bhavna, Eshan, Hema, Sneha, Zoya, live on the 6 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: black, blue, green, pink, white, yellow.\nEshan lives on an even-numbered floor.\nHema lives immediately above Amit.\nSneha lives on a floor above Hema.\nZoya lives immediately above Eshan.\nExactly one person lives between Bhavna and Hema.\nAmit likes blue.\nEshan likes pink.\nThe person on floor 1 likes black.\nThe person on floor 3 likes yellow.\nThe person on floor 6 likes white.\nThe person on floor 5 likes green."
+  },
+  "answer": 1,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Bhavna (black), 2 Amit (blue), 3 Hema (yellow), 4 Eshan (pink), 5 Zoya (green), 6 Sneha (white).\nEshan is on floor 4, Sneha on floor 6: 1 between."
+ },
+ {
+  "id": "q589baee5517",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "hard",
+  "question": "On which floor does the person who likes blue live?",
+  "options": [
+   "2",
+   "3",
+   "6",
+   "5"
+  ],
+  "group": {
+   "id": "g21054040598",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "6 people, Chetan, Farah, Neha, Priya, Usha, Yash, live on the 6 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: blue, green, pink, red, white, yellow.\nExactly one person lives between Chetan and Neha.\nFarah lives immediately above Usha.\nFarah lives on a floor above Neha.\nExactly one person lives between Farah and Chetan.\nPriya lives on a floor above Neha.\nChetan lives on a floor above Yash.\nChetan lives on a floor above Priya.\nThe person on floor 6 likes blue.\nThe person on floor 1 likes yellow.\nUsha likes green.\nThe person on floor 3 likes pink.\nNeha likes white.\nThe person on floor 4 likes red."
+  },
+  "answer": 2,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Yash (yellow), 2 Neha (white), 3 Priya (pink), 4 Chetan (red), 5 Usha (green), 6 Farah (blue).\nblue is Farah's colour; Farah is on floor 6."
+ },
+ {
+  "id": "q5953fc5a483",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "hard",
+  "question": "Who lives immediately above Hema?",
+  "options": [
+   "Amit",
+   "Hema",
+   "Bhavna",
+   "Eshan"
+  ],
+  "group": {
+   "id": "g0b417131387",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "6 people, Amit, Bhavna, Eshan, Hema, Sneha, Zoya, live on the 6 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: black, blue, green, pink, white, yellow.\nEshan lives on an even-numbered floor.\nHema lives immediately above Amit.\nSneha lives on a floor above Hema.\nZoya lives immediately above Eshan.\nExactly one person lives between Bhavna and Hema.\nAmit likes blue.\nEshan likes pink.\nThe person on floor 1 likes black.\nThe person on floor 3 likes yellow.\nThe person on floor 6 likes white.\nThe person on floor 5 likes green."
+  },
+  "answer": 3,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Bhavna (black), 2 Amit (blue), 3 Hema (yellow), 4 Eshan (pink), 5 Zoya (green), 6 Sneha (white).\nFloor 4: Eshan."
+ },
+ {
+  "id": "q5b764dfdfed",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "hard",
+  "question": "Who lives on the top floor?",
+  "options": [
+   "Tarun",
+   "Deepa",
+   "Amit",
+   "Rahul"
+  ],
+  "group": {
+   "id": "g8bdd5572152",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "6 people, Amit, Bhavna, Deepa, Neha, Rahul, Tarun, live on the 6 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: blue, green, pink, red, white, yellow.\nNeha lives on a floor above Amit.\nExactly one person lives between Bhavna and Deepa.\nDeepa lives on a floor above Amit.\nRahul lives on a floor above Amit.\nTarun lives immediately above Deepa.\nRahul lives on a floor above Neha.\nRahul lives on an even-numbered floor.\nBhavna lives on an odd-numbered floor.\nBhavna lives on the ground floor (floor 1).\nRahul likes white.\nThe person on floor 3 likes blue.\nThe person on floor 5 likes pink.\nAmit likes red.\nBhavna likes yellow.\nTarun likes green."
+  },
+  "answer": 3,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Bhavna (yellow), 2 Amit (red), 3 Deepa (blue), 4 Tarun (green), 5 Neha (pink), 6 Rahul (white).\nTop floor: Rahul."
+ },
+ {
+  "id": "q5f81d1257c5",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "hard",
+  "question": "Who lives immediately above Sneha?",
+  "options": [
+   "Sneha",
+   "Hema",
+   "Bhavna",
+   "Deepa"
+  ],
+  "group": {
+   "id": "g4dc63b6c226",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "6 people, Bhavna, Deepa, Hema, Kiran, Priya, Sneha, live on the 6 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: blue, green, pink, red, white, yellow.\nBhavna lives on a floor above Deepa.\nExactly one person lives between Kiran and Hema.\nDeepa lives on an odd-numbered floor.\nDeepa lives immediately above Sneha.\nExactly one person lives between Sneha and Kiran.\nThe person on floor 4 likes green.\nThe person on floor 5 likes pink.\nThe person on floor 6 likes yellow.\nSneha likes blue.\nDeepa likes white.\nThe person on floor 1 likes red."
+  },
+  "answer": 3,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Priya (red), 2 Sneha (blue), 3 Deepa (white), 4 Kiran (green), 5 Bhavna (pink), 6 Hema (yellow).\nFloor 3: Deepa."
+ },
+ {
+  "id": "q5f9c03966f4",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "hard",
+  "question": "Who lives on the top floor?",
+  "options": [
+   "Wasim",
+   "Kiran",
+   "Varun",
+   "Sneha"
+  ],
+  "group": {
+   "id": "g3eb9a02ee9e",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "6 people, Kiran, Manoj, Sneha, Varun, Wasim, Zoya, live on the 6 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: blue, green, pink, red, white, yellow.\nExactly one person lives between Zoya and Kiran.\nVarun lives immediately above Wasim.\nKiran lives immediately above Sneha.\nSneha lives on a floor above Zoya.\nWasim lives immediately above Manoj.\nSneha lives on an odd-numbered floor.\nSneha likes pink.\nWasim likes blue.\nThe person on floor 3 likes white.\nThe person on floor 6 likes yellow.\nZoya likes red.\nThe person on floor 1 likes green."
+  },
+  "answer": 1,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Manoj (green), 2 Wasim (blue), 3 Varun (white), 4 Zoya (red), 5 Sneha (pink), 6 Kiran (yellow).\nTop floor: Kiran."
  },
  {
   "id": "q5fb7a0acec5",
@@ -2058,6 +4242,27 @@
   "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Priya (yellow), 2 Chetan (pink), 3 Imran (blue), 4 Amit (green), 5 Omkar (black), 6 Zoya (white).\nblack is Omkar's colour; Omkar is on floor 5."
  },
  {
+  "id": "q6634f79f3fd",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "hard",
+  "question": "Who lives immediately above Kiran?",
+  "options": [
+   "Kiran",
+   "Priya",
+   "Manoj",
+   "Imran"
+  ],
+  "group": {
+   "id": "g764ff4fc0b2",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "6 people, Gautam, Imran, Kiran, Manoj, Priya, Varun, live on the 6 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: black, blue, green, pink, white, yellow.\nKiran lives on a floor above Gautam.\nExactly one person lives between Manoj and Varun.\nKiran lives on a floor above Manoj.\nImran lives on a floor above Manoj.\nKiran lives on an odd-numbered floor.\nExactly one person lives between Priya and Imran.\nGautam lives on a floor above Manoj.\nPriya lives on a floor above Imran.\nKiran likes white.\nImran likes pink.\nPriya likes green.\nThe person on floor 3 likes black.\nGautam likes yellow.\nManoj likes blue."
+  },
+  "answer": 1,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Manoj (blue), 2 Gautam (yellow), 3 Varun (black), 4 Imran (pink), 5 Kiran (white), 6 Priya (green).\nFloor 6: Priya."
+ },
+ {
   "id": "q67b44ac993a",
   "subject": "reasoning",
   "topic": "puzzle",
@@ -2077,6 +4282,27 @@
   },
   "answer": 0,
   "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Bhavna (red), 2 Farah (yellow), 3 Deepa (pink), 4 Wasim (white), 5 Tarun (blue), 6 Imran (black).\nyellow is Farah's colour; Farah is on floor 2."
+ },
+ {
+  "id": "q6b721973dae",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "hard",
+  "question": "Who lives on the top floor?",
+  "options": [
+   "Kiran",
+   "Tarun",
+   "Rahul",
+   "Jaya"
+  ],
+  "group": {
+   "id": "gce97087d5fe",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "6 people, Jaya, Kiran, Manoj, Rahul, Tarun, Yash, live on the 6 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: black, blue, green, pink, white, yellow.\nJaya lives on a floor above Rahul.\nExactly one person lives between Tarun and Yash.\nYash lives immediately above Manoj.\nYash lives on an even-numbered floor.\nJaya lives on a floor above Yash.\nRahul lives on a floor above Manoj.\nRahul lives immediately above Tarun.\nYash likes green.\nJaya likes pink.\nThe person on floor 3 likes yellow.\nTarun likes black.\nThe person on floor 1 likes blue.\nRahul likes white."
+  },
+  "answer": 3,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Manoj (blue), 2 Yash (green), 3 Kiran (yellow), 4 Tarun (black), 5 Rahul (white), 6 Jaya (pink).\nTop floor: Jaya."
  },
  {
   "id": "q6ec26ad47e5",
@@ -2140,6 +4366,27 @@
   },
   "answer": 0,
   "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Amit (blue), 2 Omkar (yellow), 3 Farah (green), 4 Deepa (black), 5 Neha (pink), 6 Wasim (white).\nTop floor: Wasim."
+ },
+ {
+  "id": "q73676c131f4",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "hard",
+  "question": "How many people live between Manoj and Sneha?",
+  "options": [
+   "4",
+   "0",
+   "2",
+   "3"
+  ],
+  "group": {
+   "id": "g1824d9ed01d",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "6 people, Chetan, Farah, Manoj, Sneha, Wasim, Zoya, live on the 6 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: black, blue, green, red, white, yellow.\nSneha lives on the top floor.\nChetan lives on a floor above Farah.\nExactly one person lives between Zoya and Farah.\nExactly one person lives between Wasim and Farah.\nZoya lives on a floor above Farah.\nChetan likes black.\nZoya likes green.\nThe person on floor 1 likes yellow.\nManoj likes blue.\nFarah likes red.\nThe person on floor 6 likes white."
+  },
+  "answer": 3,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Wasim (yellow), 2 Manoj (blue), 3 Farah (red), 4 Chetan (black), 5 Zoya (green), 6 Sneha (white).\nManoj is on floor 2, Sneha on floor 6: 3 between."
  },
  {
   "id": "q7655c031d65",
@@ -2289,6 +4536,48 @@
   "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Priya (yellow), 2 Chetan (pink), 3 Imran (blue), 4 Amit (green), 5 Omkar (black), 6 Zoya (white).\nTop floor: Zoya."
  },
  {
+  "id": "q8136ec57fd7",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "hard",
+  "question": "How many people live between Farah and Usha?",
+  "options": [
+   "4",
+   "1",
+   "3",
+   "0"
+  ],
+  "group": {
+   "id": "g21054040598",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "6 people, Chetan, Farah, Neha, Priya, Usha, Yash, live on the 6 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: blue, green, pink, red, white, yellow.\nExactly one person lives between Chetan and Neha.\nFarah lives immediately above Usha.\nFarah lives on a floor above Neha.\nExactly one person lives between Farah and Chetan.\nPriya lives on a floor above Neha.\nChetan lives on a floor above Yash.\nChetan lives on a floor above Priya.\nThe person on floor 6 likes blue.\nThe person on floor 1 likes yellow.\nUsha likes green.\nThe person on floor 3 likes pink.\nNeha likes white.\nThe person on floor 4 likes red."
+  },
+  "answer": 3,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Yash (yellow), 2 Neha (white), 3 Priya (pink), 4 Chetan (red), 5 Usha (green), 6 Farah (blue).\nFarah is on floor 6, Usha on floor 5: 0 between."
+ },
+ {
+  "id": "q81f464afb60",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "hard",
+  "question": "Who lives immediately above Bhavna?",
+  "options": [
+   "Priya",
+   "Omkar",
+   "Deepa",
+   "Usha"
+  ],
+  "group": {
+   "id": "ge1e05d77ab2",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "6 people, Bhavna, Deepa, Omkar, Priya, Usha, Wasim, live on the 6 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: black, blue, pink, red, white, yellow.\nDeepa lives on the top floor.\nPriya lives on a floor above Bhavna.\nExactly one person lives between Usha and Wasim.\nWasim lives on a floor above Priya.\nBhavna lives immediately above Omkar.\nPriya likes pink.\nThe person on floor 5 likes white.\nBhavna likes blue.\nThe person on floor 6 likes yellow.\nUsha likes red.\nThe person on floor 1 likes black."
+  },
+  "answer": 3,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Omkar (black), 2 Bhavna (blue), 3 Usha (red), 4 Priya (pink), 5 Wasim (white), 6 Deepa (yellow).\nFloor 3: Usha."
+ },
+ {
   "id": "q82493ac299a",
   "subject": "reasoning",
   "topic": "puzzle",
@@ -2331,6 +4620,48 @@
   "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Sneha (red), 2 Deepa (white), 3 Omkar (blue), 4 Kiran (green), 5 Usha (yellow), 6 Gautam (black).\nKiran is on floor 4, Gautam on floor 6: 1 between."
  },
  {
+  "id": "q82dadd2b500",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "hard",
+  "question": "Which colour does Tarun like?",
+  "options": [
+   "black",
+   "white",
+   "yellow",
+   "pink"
+  ],
+  "group": {
+   "id": "gce97087d5fe",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "6 people, Jaya, Kiran, Manoj, Rahul, Tarun, Yash, live on the 6 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: black, blue, green, pink, white, yellow.\nJaya lives on a floor above Rahul.\nExactly one person lives between Tarun and Yash.\nYash lives immediately above Manoj.\nYash lives on an even-numbered floor.\nJaya lives on a floor above Yash.\nRahul lives on a floor above Manoj.\nRahul lives immediately above Tarun.\nYash likes green.\nJaya likes pink.\nThe person on floor 3 likes yellow.\nTarun likes black.\nThe person on floor 1 likes blue.\nRahul likes white."
+  },
+  "answer": 0,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Manoj (blue), 2 Yash (green), 3 Kiran (yellow), 4 Tarun (black), 5 Rahul (white), 6 Jaya (pink).\nTarun: black."
+ },
+ {
+  "id": "q86400cbd376",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "hard",
+  "question": "Which colour does Omkar like?",
+  "options": [
+   "white",
+   "blue",
+   "black",
+   "pink"
+  ],
+  "group": {
+   "id": "ge1e05d77ab2",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "6 people, Bhavna, Deepa, Omkar, Priya, Usha, Wasim, live on the 6 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: black, blue, pink, red, white, yellow.\nDeepa lives on the top floor.\nPriya lives on a floor above Bhavna.\nExactly one person lives between Usha and Wasim.\nWasim lives on a floor above Priya.\nBhavna lives immediately above Omkar.\nPriya likes pink.\nThe person on floor 5 likes white.\nBhavna likes blue.\nThe person on floor 6 likes yellow.\nUsha likes red.\nThe person on floor 1 likes black."
+  },
+  "answer": 2,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Omkar (black), 2 Bhavna (blue), 3 Usha (red), 4 Priya (pink), 5 Wasim (white), 6 Deepa (yellow).\nOmkar: black."
+ },
+ {
   "id": "q8772c4a50e2",
   "subject": "reasoning",
   "topic": "puzzle",
@@ -2350,6 +4681,27 @@
   },
   "answer": 1,
   "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Amit (blue), 2 Omkar (yellow), 3 Farah (green), 4 Deepa (black), 5 Neha (pink), 6 Wasim (white).\nOmkar: yellow."
+ },
+ {
+  "id": "q8d65376fd34",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "hard",
+  "question": "How many people live between Usha and Deepa?",
+  "options": [
+   "4",
+   "2",
+   "0",
+   "1"
+  ],
+  "group": {
+   "id": "ge1e05d77ab2",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "6 people, Bhavna, Deepa, Omkar, Priya, Usha, Wasim, live on the 6 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: black, blue, pink, red, white, yellow.\nDeepa lives on the top floor.\nPriya lives on a floor above Bhavna.\nExactly one person lives between Usha and Wasim.\nWasim lives on a floor above Priya.\nBhavna lives immediately above Omkar.\nPriya likes pink.\nThe person on floor 5 likes white.\nBhavna likes blue.\nThe person on floor 6 likes yellow.\nUsha likes red.\nThe person on floor 1 likes black."
+  },
+  "answer": 1,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Omkar (black), 2 Bhavna (blue), 3 Usha (red), 4 Priya (pink), 5 Wasim (white), 6 Deepa (yellow).\nUsha is on floor 3, Deepa on floor 6: 2 between."
  },
  {
   "id": "q8ee84096e3c",
@@ -2394,6 +4746,27 @@
   "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Chetan (pink), 2 Usha (red), 3 Kiran (green), 4 Bhavna (white), 5 Zoya (yellow), 6 Eshan (black).\nred is Usha's colour; Usha is on floor 2."
  },
  {
+  "id": "q95a31e35b7a",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "hard",
+  "question": "On which floor does the person who likes black live?",
+  "options": [
+   "2",
+   "5",
+   "3",
+   "6"
+  ],
+  "group": {
+   "id": "g764ff4fc0b2",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "6 people, Gautam, Imran, Kiran, Manoj, Priya, Varun, live on the 6 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: black, blue, green, pink, white, yellow.\nKiran lives on a floor above Gautam.\nExactly one person lives between Manoj and Varun.\nKiran lives on a floor above Manoj.\nImran lives on a floor above Manoj.\nKiran lives on an odd-numbered floor.\nExactly one person lives between Priya and Imran.\nGautam lives on a floor above Manoj.\nPriya lives on a floor above Imran.\nKiran likes white.\nImran likes pink.\nPriya likes green.\nThe person on floor 3 likes black.\nGautam likes yellow.\nManoj likes blue."
+  },
+  "answer": 2,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Manoj (blue), 2 Gautam (yellow), 3 Varun (black), 4 Imran (pink), 5 Kiran (white), 6 Priya (green).\nblack is Varun's colour; Varun is on floor 3."
+ },
+ {
   "id": "q96e2dc241fa",
   "subject": "reasoning",
   "topic": "puzzle",
@@ -2436,6 +4809,48 @@
   "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Priya (yellow), 2 Gautam (red), 3 Hema (black), 4 Yash (white), 5 Usha (pink), 6 Farah (blue).\nblue is Farah's colour; Farah is on floor 6."
  },
  {
+  "id": "q9b994127ab0",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "hard",
+  "question": "Which colour does Manoj like?",
+  "options": [
+   "black",
+   "red",
+   "white",
+   "blue"
+  ],
+  "group": {
+   "id": "gde5a586ae29",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "6 people, Deepa, Eshan, Hema, Manoj, Usha, Yash, live on the 6 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: black, blue, pink, red, white, yellow.\nEshan lives on an even-numbered floor.\nManoj lives on the top floor.\nEshan lives immediately above Usha.\nHema lives on an odd-numbered floor.\nUsha lives immediately above Deepa.\nHema lives on a floor above Deepa.\nUsha likes red.\nHema likes pink.\nThe person on floor 4 likes blue.\nManoj likes black.\nDeepa likes white.\nYash likes yellow."
+  },
+  "answer": 0,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Yash (yellow), 2 Deepa (white), 3 Usha (red), 4 Eshan (blue), 5 Hema (pink), 6 Manoj (black).\nManoj: black."
+ },
+ {
+  "id": "q9cf95375fe2",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "hard",
+  "question": "Which colour does Tarun like?",
+  "options": [
+   "green",
+   "yellow",
+   "white",
+   "pink"
+  ],
+  "group": {
+   "id": "g8bdd5572152",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "6 people, Amit, Bhavna, Deepa, Neha, Rahul, Tarun, live on the 6 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: blue, green, pink, red, white, yellow.\nNeha lives on a floor above Amit.\nExactly one person lives between Bhavna and Deepa.\nDeepa lives on a floor above Amit.\nRahul lives on a floor above Amit.\nTarun lives immediately above Deepa.\nRahul lives on a floor above Neha.\nRahul lives on an even-numbered floor.\nBhavna lives on an odd-numbered floor.\nBhavna lives on the ground floor (floor 1).\nRahul likes white.\nThe person on floor 3 likes blue.\nThe person on floor 5 likes pink.\nAmit likes red.\nBhavna likes yellow.\nTarun likes green."
+  },
+  "answer": 0,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Bhavna (yellow), 2 Amit (red), 3 Deepa (blue), 4 Tarun (green), 5 Neha (pink), 6 Rahul (white).\nTarun: green."
+ },
+ {
   "id": "q9d820a7e542",
   "subject": "reasoning",
   "topic": "puzzle",
@@ -2455,6 +4870,132 @@
   },
   "answer": 2,
   "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Sneha (green), 2 Imran (red), 3 Jaya (white), 4 Zoya (black), 5 Omkar (pink), 6 Hema (yellow).\nHema: yellow."
+ },
+ {
+  "id": "q9e2a7e32a6a",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "hard",
+  "question": "How many people live between Usha and Rahul?",
+  "options": [
+   "1",
+   "0",
+   "4",
+   "2"
+  ],
+  "group": {
+   "id": "g02fd0a6e2e3",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "6 people, Eshan, Imran, Omkar, Rahul, Usha, Yash, live on the 6 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: black, blue, green, pink, white, yellow.\nImran lives on a floor above Yash.\nUsha lives on an odd-numbered floor.\nEshan lives on the top floor.\nRahul lives on an even-numbered floor.\nExactly one person lives between Imran and Rahul.\nOmkar lives on a floor above Imran.\nUsha lives on a floor above Yash.\nImran lives on a floor above Usha.\nOmkar likes blue.\nImran likes pink.\nThe person on floor 2 likes black.\nEshan likes white.\nYash likes yellow.\nThe person on floor 3 likes green."
+  },
+  "answer": 1,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Yash (yellow), 2 Rahul (black), 3 Usha (green), 4 Imran (pink), 5 Omkar (blue), 6 Eshan (white).\nUsha is on floor 3, Rahul on floor 2: 0 between."
+ },
+ {
+  "id": "qa096de3cee0",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "hard",
+  "question": "Who lives on the top floor?",
+  "options": [
+   "Rahul",
+   "Gautam",
+   "Neha",
+   "Lata"
+  ],
+  "group": {
+   "id": "g61794711a74",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "6 people, Gautam, Jaya, Kiran, Lata, Neha, Rahul, live on the 6 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: blue, green, pink, red, white, yellow.\nKiran lives on a floor above Lata.\nKiran lives on a floor above Jaya.\nLata lives on a floor above Rahul.\nExactly one person lives between Neha and Gautam.\nGautam lives on a floor above Neha.\nJaya lives on the ground floor (floor 1).\nNeha lives on a floor above Rahul.\nGautam lives on a floor above Kiran.\nNeha likes red.\nLata likes blue.\nThe person on floor 1 likes white.\nKiran likes pink.\nRahul likes yellow.\nThe person on floor 6 likes green."
+  },
+  "answer": 1,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Jaya (white), 2 Rahul (yellow), 3 Lata (blue), 4 Neha (red), 5 Kiran (pink), 6 Gautam (green).\nTop floor: Gautam."
+ },
+ {
+  "id": "qa229a7ca1a9",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "hard",
+  "question": "How many people live between Rahul and Hema?",
+  "options": [
+   "2",
+   "4",
+   "1",
+   "0"
+  ],
+  "group": {
+   "id": "gebab7344224",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "6 people, Hema, Manoj, Priya, Rahul, Usha, Wasim, live on the 6 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: blue, green, pink, red, white, yellow.\nExactly one person lives between Priya and Hema.\nHema lives immediately above Manoj.\nExactly one person lives between Manoj and Rahul.\nHema lives on an odd-numbered floor.\nManoj lives on a floor above Usha.\nRahul lives on a floor above Hema.\nExactly one person lives between Hema and Usha.\nThe person on floor 5 likes yellow.\nThe person on floor 2 likes red.\nThe person on floor 4 likes white.\nThe person on floor 1 likes green.\nWasim likes pink.\nHema likes blue."
+  },
+  "answer": 3,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Usha (green), 2 Manoj (red), 3 Hema (blue), 4 Rahul (white), 5 Priya (yellow), 6 Wasim (pink).\nRahul is on floor 4, Hema on floor 3: 0 between."
+ },
+ {
+  "id": "qa2526462b33",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "hard",
+  "question": "Which colour does Kiran like?",
+  "options": [
+   "white",
+   "blue",
+   "yellow",
+   "black"
+  ],
+  "group": {
+   "id": "g764ff4fc0b2",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "6 people, Gautam, Imran, Kiran, Manoj, Priya, Varun, live on the 6 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: black, blue, green, pink, white, yellow.\nKiran lives on a floor above Gautam.\nExactly one person lives between Manoj and Varun.\nKiran lives on a floor above Manoj.\nImran lives on a floor above Manoj.\nKiran lives on an odd-numbered floor.\nExactly one person lives between Priya and Imran.\nGautam lives on a floor above Manoj.\nPriya lives on a floor above Imran.\nKiran likes white.\nImran likes pink.\nPriya likes green.\nThe person on floor 3 likes black.\nGautam likes yellow.\nManoj likes blue."
+  },
+  "answer": 0,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Manoj (blue), 2 Gautam (yellow), 3 Varun (black), 4 Imran (pink), 5 Kiran (white), 6 Priya (green).\nKiran: white."
+ },
+ {
+  "id": "qa3db5850bdc",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "hard",
+  "question": "Who lives on the top floor?",
+  "options": [
+   "Hema",
+   "Sneha",
+   "Eshan",
+   "Bhavna"
+  ],
+  "group": {
+   "id": "g0b417131387",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "6 people, Amit, Bhavna, Eshan, Hema, Sneha, Zoya, live on the 6 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: black, blue, green, pink, white, yellow.\nEshan lives on an even-numbered floor.\nHema lives immediately above Amit.\nSneha lives on a floor above Hema.\nZoya lives immediately above Eshan.\nExactly one person lives between Bhavna and Hema.\nAmit likes blue.\nEshan likes pink.\nThe person on floor 1 likes black.\nThe person on floor 3 likes yellow.\nThe person on floor 6 likes white.\nThe person on floor 5 likes green."
+  },
+  "answer": 1,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Bhavna (black), 2 Amit (blue), 3 Hema (yellow), 4 Eshan (pink), 5 Zoya (green), 6 Sneha (white).\nTop floor: Sneha."
+ },
+ {
+  "id": "qa49322494ac",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "hard",
+  "question": "On which floor does the person who likes white live?",
+  "options": [
+   "5",
+   "2",
+   "3",
+   "4"
+  ],
+  "group": {
+   "id": "ge1e05d77ab2",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "6 people, Bhavna, Deepa, Omkar, Priya, Usha, Wasim, live on the 6 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: black, blue, pink, red, white, yellow.\nDeepa lives on the top floor.\nPriya lives on a floor above Bhavna.\nExactly one person lives between Usha and Wasim.\nWasim lives on a floor above Priya.\nBhavna lives immediately above Omkar.\nPriya likes pink.\nThe person on floor 5 likes white.\nBhavna likes blue.\nThe person on floor 6 likes yellow.\nUsha likes red.\nThe person on floor 1 likes black."
+  },
+  "answer": 0,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Omkar (black), 2 Bhavna (blue), 3 Usha (red), 4 Priya (pink), 5 Wasim (white), 6 Deepa (yellow).\nwhite is Wasim's colour; Wasim is on floor 5."
  },
  {
   "id": "qa4c254fde99",
@@ -2478,6 +5019,27 @@
   "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Gautam (red), 2 Deepa (black), 3 Hema (pink), 4 Lata (yellow), 5 Zoya (blue), 6 Rahul (white).\nTop floor: Rahul."
  },
  {
+  "id": "qa52e31c1d98",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "hard",
+  "question": "Which colour does Gautam like?",
+  "options": [
+   "red",
+   "yellow",
+   "green",
+   "pink"
+  ],
+  "group": {
+   "id": "g61794711a74",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "6 people, Gautam, Jaya, Kiran, Lata, Neha, Rahul, live on the 6 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: blue, green, pink, red, white, yellow.\nKiran lives on a floor above Lata.\nKiran lives on a floor above Jaya.\nLata lives on a floor above Rahul.\nExactly one person lives between Neha and Gautam.\nGautam lives on a floor above Neha.\nJaya lives on the ground floor (floor 1).\nNeha lives on a floor above Rahul.\nGautam lives on a floor above Kiran.\nNeha likes red.\nLata likes blue.\nThe person on floor 1 likes white.\nKiran likes pink.\nRahul likes yellow.\nThe person on floor 6 likes green."
+  },
+  "answer": 2,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Jaya (white), 2 Rahul (yellow), 3 Lata (blue), 4 Neha (red), 5 Kiran (pink), 6 Gautam (green).\nGautam: green."
+ },
+ {
   "id": "qa550263e65c",
   "subject": "reasoning",
   "topic": "puzzle",
@@ -2497,6 +5059,69 @@
   },
   "answer": 0,
   "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Zoya (pink), 2 Priya (yellow), 3 Varun (black), 4 Kiran (blue), 5 Omkar (green), 6 Imran (red).\nImran: red."
+ },
+ {
+  "id": "qa70b88738e6",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "hard",
+  "question": "How many people live between Kiran and Gautam?",
+  "options": [
+   "3",
+   "0",
+   "4",
+   "2"
+  ],
+  "group": {
+   "id": "g61794711a74",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "6 people, Gautam, Jaya, Kiran, Lata, Neha, Rahul, live on the 6 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: blue, green, pink, red, white, yellow.\nKiran lives on a floor above Lata.\nKiran lives on a floor above Jaya.\nLata lives on a floor above Rahul.\nExactly one person lives between Neha and Gautam.\nGautam lives on a floor above Neha.\nJaya lives on the ground floor (floor 1).\nNeha lives on a floor above Rahul.\nGautam lives on a floor above Kiran.\nNeha likes red.\nLata likes blue.\nThe person on floor 1 likes white.\nKiran likes pink.\nRahul likes yellow.\nThe person on floor 6 likes green."
+  },
+  "answer": 1,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Jaya (white), 2 Rahul (yellow), 3 Lata (blue), 4 Neha (red), 5 Kiran (pink), 6 Gautam (green).\nKiran is on floor 5, Gautam on floor 6: 0 between."
+ },
+ {
+  "id": "qa8405ce464f",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "hard",
+  "question": "Who lives immediately above Amit?",
+  "options": [
+   "Rahul",
+   "Deepa",
+   "Amit",
+   "Bhavna"
+  ],
+  "group": {
+   "id": "g8bdd5572152",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "6 people, Amit, Bhavna, Deepa, Neha, Rahul, Tarun, live on the 6 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: blue, green, pink, red, white, yellow.\nNeha lives on a floor above Amit.\nExactly one person lives between Bhavna and Deepa.\nDeepa lives on a floor above Amit.\nRahul lives on a floor above Amit.\nTarun lives immediately above Deepa.\nRahul lives on a floor above Neha.\nRahul lives on an even-numbered floor.\nBhavna lives on an odd-numbered floor.\nBhavna lives on the ground floor (floor 1).\nRahul likes white.\nThe person on floor 3 likes blue.\nThe person on floor 5 likes pink.\nAmit likes red.\nBhavna likes yellow.\nTarun likes green."
+  },
+  "answer": 1,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Bhavna (yellow), 2 Amit (red), 3 Deepa (blue), 4 Tarun (green), 5 Neha (pink), 6 Rahul (white).\nFloor 3: Deepa."
+ },
+ {
+  "id": "qacf2caec833",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "hard",
+  "question": "On which floor does the person who likes red live?",
+  "options": [
+   "3",
+   "2",
+   "6",
+   "4"
+  ],
+  "group": {
+   "id": "g02d01b619a7",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "6 people, Chetan, Eshan, Gautam, Imran, Kiran, Neha, live on the 6 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: black, blue, green, red, white, yellow.\nGautam lives on a floor above Neha.\nKiran lives on a floor above Imran.\nExactly one person lives between Eshan and Gautam.\nGautam lives on a floor above Imran.\nEshan lives on the top floor.\nKiran lives immediately above Imran.\nExactly one person lives between Imran and Neha.\nImran likes green.\nKiran likes white.\nThe person on floor 4 likes black.\nThe person on floor 6 likes yellow.\nNeha likes red.\nChetan likes blue."
+  },
+  "answer": 0,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Imran (green), 2 Kiran (white), 3 Neha (red), 4 Gautam (black), 5 Chetan (blue), 6 Eshan (yellow).\nred is Neha's colour; Neha is on floor 3."
  },
  {
   "id": "qad3c46801ad",
@@ -2520,6 +5145,48 @@
   "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Sneha (green), 2 Imran (red), 3 Jaya (white), 4 Zoya (black), 5 Omkar (pink), 6 Hema (yellow).\npink is Omkar's colour; Omkar is on floor 5."
  },
  {
+  "id": "qad87c709c4f",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "hard",
+  "question": "On which floor does the person who likes black live?",
+  "options": [
+   "1",
+   "6",
+   "2",
+   "4"
+  ],
+  "group": {
+   "id": "g0b417131387",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "6 people, Amit, Bhavna, Eshan, Hema, Sneha, Zoya, live on the 6 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: black, blue, green, pink, white, yellow.\nEshan lives on an even-numbered floor.\nHema lives immediately above Amit.\nSneha lives on a floor above Hema.\nZoya lives immediately above Eshan.\nExactly one person lives between Bhavna and Hema.\nAmit likes blue.\nEshan likes pink.\nThe person on floor 1 likes black.\nThe person on floor 3 likes yellow.\nThe person on floor 6 likes white.\nThe person on floor 5 likes green."
+  },
+  "answer": 0,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Bhavna (black), 2 Amit (blue), 3 Hema (yellow), 4 Eshan (pink), 5 Zoya (green), 6 Sneha (white).\nblack is Bhavna's colour; Bhavna is on floor 1."
+ },
+ {
+  "id": "qad979b2a197",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "hard",
+  "question": "Which colour does Kiran like?",
+  "options": [
+   "black",
+   "blue",
+   "white",
+   "yellow"
+  ],
+  "group": {
+   "id": "g02d01b619a7",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "6 people, Chetan, Eshan, Gautam, Imran, Kiran, Neha, live on the 6 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: black, blue, green, red, white, yellow.\nGautam lives on a floor above Neha.\nKiran lives on a floor above Imran.\nExactly one person lives between Eshan and Gautam.\nGautam lives on a floor above Imran.\nEshan lives on the top floor.\nKiran lives immediately above Imran.\nExactly one person lives between Imran and Neha.\nImran likes green.\nKiran likes white.\nThe person on floor 4 likes black.\nThe person on floor 6 likes yellow.\nNeha likes red.\nChetan likes blue."
+  },
+  "answer": 2,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Imran (green), 2 Kiran (white), 3 Neha (red), 4 Gautam (black), 5 Chetan (blue), 6 Eshan (yellow).\nKiran: white."
+ },
+ {
   "id": "qae1fc871b5e",
   "subject": "reasoning",
   "topic": "puzzle",
@@ -2539,6 +5206,69 @@
   },
   "answer": 0,
   "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Chetan (black), 2 Deepa (blue), 3 Manoj (green), 4 Priya (white), 5 Lata (yellow), 6 Wasim (red).\nFloor 3: Manoj."
+ },
+ {
+  "id": "qb347491be1c",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "hard",
+  "question": "Which colour does Rahul like?",
+  "options": [
+   "white",
+   "yellow",
+   "green",
+   "blue"
+  ],
+  "group": {
+   "id": "gebab7344224",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "6 people, Hema, Manoj, Priya, Rahul, Usha, Wasim, live on the 6 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: blue, green, pink, red, white, yellow.\nExactly one person lives between Priya and Hema.\nHema lives immediately above Manoj.\nExactly one person lives between Manoj and Rahul.\nHema lives on an odd-numbered floor.\nManoj lives on a floor above Usha.\nRahul lives on a floor above Hema.\nExactly one person lives between Hema and Usha.\nThe person on floor 5 likes yellow.\nThe person on floor 2 likes red.\nThe person on floor 4 likes white.\nThe person on floor 1 likes green.\nWasim likes pink.\nHema likes blue."
+  },
+  "answer": 0,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Usha (green), 2 Manoj (red), 3 Hema (blue), 4 Rahul (white), 5 Priya (yellow), 6 Wasim (pink).\nRahul: white."
+ },
+ {
+  "id": "qb4edbbec7a9",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "hard",
+  "question": "Which colour does Zoya like?",
+  "options": [
+   "green",
+   "pink",
+   "red",
+   "white"
+  ],
+  "group": {
+   "id": "g3eb9a02ee9e",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "6 people, Kiran, Manoj, Sneha, Varun, Wasim, Zoya, live on the 6 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: blue, green, pink, red, white, yellow.\nExactly one person lives between Zoya and Kiran.\nVarun lives immediately above Wasim.\nKiran lives immediately above Sneha.\nSneha lives on a floor above Zoya.\nWasim lives immediately above Manoj.\nSneha lives on an odd-numbered floor.\nSneha likes pink.\nWasim likes blue.\nThe person on floor 3 likes white.\nThe person on floor 6 likes yellow.\nZoya likes red.\nThe person on floor 1 likes green."
+  },
+  "answer": 2,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Manoj (green), 2 Wasim (blue), 3 Varun (white), 4 Zoya (red), 5 Sneha (pink), 6 Kiran (yellow).\nZoya: red."
+ },
+ {
+  "id": "qb5c5ecddb3c",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "hard",
+  "question": "Who lives immediately above Manoj?",
+  "options": [
+   "Chetan",
+   "Farah",
+   "Wasim",
+   "Sneha"
+  ],
+  "group": {
+   "id": "g1824d9ed01d",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "6 people, Chetan, Farah, Manoj, Sneha, Wasim, Zoya, live on the 6 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: black, blue, green, red, white, yellow.\nSneha lives on the top floor.\nChetan lives on a floor above Farah.\nExactly one person lives between Zoya and Farah.\nExactly one person lives between Wasim and Farah.\nZoya lives on a floor above Farah.\nChetan likes black.\nZoya likes green.\nThe person on floor 1 likes yellow.\nManoj likes blue.\nFarah likes red.\nThe person on floor 6 likes white."
+  },
+  "answer": 1,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Wasim (yellow), 2 Manoj (blue), 3 Farah (red), 4 Chetan (black), 5 Zoya (green), 6 Sneha (white).\nFloor 3: Farah."
  },
  {
   "id": "qb7e69818e99",
@@ -2604,6 +5334,48 @@
   "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Zoya (pink), 2 Priya (yellow), 3 Varun (black), 4 Kiran (blue), 5 Omkar (green), 6 Imran (red).\npink is Zoya's colour; Zoya is on floor 1."
  },
  {
+  "id": "qc4eb3d426c6",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "hard",
+  "question": "Who lives on the top floor?",
+  "options": [
+   "Usha",
+   "Deepa",
+   "Omkar",
+   "Bhavna"
+  ],
+  "group": {
+   "id": "ge1e05d77ab2",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "6 people, Bhavna, Deepa, Omkar, Priya, Usha, Wasim, live on the 6 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: black, blue, pink, red, white, yellow.\nDeepa lives on the top floor.\nPriya lives on a floor above Bhavna.\nExactly one person lives between Usha and Wasim.\nWasim lives on a floor above Priya.\nBhavna lives immediately above Omkar.\nPriya likes pink.\nThe person on floor 5 likes white.\nBhavna likes blue.\nThe person on floor 6 likes yellow.\nUsha likes red.\nThe person on floor 1 likes black."
+  },
+  "answer": 1,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Omkar (black), 2 Bhavna (blue), 3 Usha (red), 4 Priya (pink), 5 Wasim (white), 6 Deepa (yellow).\nTop floor: Deepa."
+ },
+ {
+  "id": "qc5d20854193",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "hard",
+  "question": "On which floor does the person who likes blue live?",
+  "options": [
+   "3",
+   "2",
+   "4",
+   "1"
+  ],
+  "group": {
+   "id": "gde5a586ae29",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "6 people, Deepa, Eshan, Hema, Manoj, Usha, Yash, live on the 6 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: black, blue, pink, red, white, yellow.\nEshan lives on an even-numbered floor.\nManoj lives on the top floor.\nEshan lives immediately above Usha.\nHema lives on an odd-numbered floor.\nUsha lives immediately above Deepa.\nHema lives on a floor above Deepa.\nUsha likes red.\nHema likes pink.\nThe person on floor 4 likes blue.\nManoj likes black.\nDeepa likes white.\nYash likes yellow."
+  },
+  "answer": 2,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Yash (yellow), 2 Deepa (white), 3 Usha (red), 4 Eshan (blue), 5 Hema (pink), 6 Manoj (black).\nblue is Eshan's colour; Eshan is on floor 4."
+ },
+ {
   "id": "qc87591e552f",
   "subject": "reasoning",
   "topic": "puzzle",
@@ -2644,6 +5416,48 @@
   },
   "answer": 2,
   "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Chetan (black), 2 Deepa (blue), 3 Manoj (green), 4 Priya (white), 5 Lata (yellow), 6 Wasim (red).\nDeepa is on floor 2, Lata on floor 5: 2 between."
+ },
+ {
+  "id": "qcc03f3049fa",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "hard",
+  "question": "Who lives immediately above Neha?",
+  "options": [
+   "Imran",
+   "Chetan",
+   "Eshan",
+   "Gautam"
+  ],
+  "group": {
+   "id": "g02d01b619a7",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "6 people, Chetan, Eshan, Gautam, Imran, Kiran, Neha, live on the 6 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: black, blue, green, red, white, yellow.\nGautam lives on a floor above Neha.\nKiran lives on a floor above Imran.\nExactly one person lives between Eshan and Gautam.\nGautam lives on a floor above Imran.\nEshan lives on the top floor.\nKiran lives immediately above Imran.\nExactly one person lives between Imran and Neha.\nImran likes green.\nKiran likes white.\nThe person on floor 4 likes black.\nThe person on floor 6 likes yellow.\nNeha likes red.\nChetan likes blue."
+  },
+  "answer": 3,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Imran (green), 2 Kiran (white), 3 Neha (red), 4 Gautam (black), 5 Chetan (blue), 6 Eshan (yellow).\nFloor 4: Gautam."
+ },
+ {
+  "id": "qcd05bd38ab1",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "hard",
+  "question": "How many people live between Rahul and Tarun?",
+  "options": [
+   "3",
+   "1",
+   "4",
+   "0"
+  ],
+  "group": {
+   "id": "gce97087d5fe",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "6 people, Jaya, Kiran, Manoj, Rahul, Tarun, Yash, live on the 6 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: black, blue, green, pink, white, yellow.\nJaya lives on a floor above Rahul.\nExactly one person lives between Tarun and Yash.\nYash lives immediately above Manoj.\nYash lives on an even-numbered floor.\nJaya lives on a floor above Yash.\nRahul lives on a floor above Manoj.\nRahul lives immediately above Tarun.\nYash likes green.\nJaya likes pink.\nThe person on floor 3 likes yellow.\nTarun likes black.\nThe person on floor 1 likes blue.\nRahul likes white."
+  },
+  "answer": 3,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Manoj (blue), 2 Yash (green), 3 Kiran (yellow), 4 Tarun (black), 5 Rahul (white), 6 Jaya (pink).\nRahul is on floor 5, Tarun on floor 4: 0 between."
  },
  {
   "id": "qcd59939e5e7",
@@ -2730,6 +5544,27 @@
   "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Omkar (black), 2 Lata (red), 3 Wasim (white), 4 Bhavna (green), 5 Rahul (blue), 6 Manoj (pink).\nBhavna: green."
  },
  {
+  "id": "qd61119c3acd",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "hard",
+  "question": "Who lives immediately above Wasim?",
+  "options": [
+   "Manoj",
+   "Sneha",
+   "Wasim",
+   "Varun"
+  ],
+  "group": {
+   "id": "g3eb9a02ee9e",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "6 people, Kiran, Manoj, Sneha, Varun, Wasim, Zoya, live on the 6 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: blue, green, pink, red, white, yellow.\nExactly one person lives between Zoya and Kiran.\nVarun lives immediately above Wasim.\nKiran lives immediately above Sneha.\nSneha lives on a floor above Zoya.\nWasim lives immediately above Manoj.\nSneha lives on an odd-numbered floor.\nSneha likes pink.\nWasim likes blue.\nThe person on floor 3 likes white.\nThe person on floor 6 likes yellow.\nZoya likes red.\nThe person on floor 1 likes green."
+  },
+  "answer": 3,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Manoj (green), 2 Wasim (blue), 3 Varun (white), 4 Zoya (red), 5 Sneha (pink), 6 Kiran (yellow).\nFloor 3: Varun."
+ },
+ {
   "id": "qd8b74207bda",
   "subject": "reasoning",
   "topic": "puzzle",
@@ -2751,6 +5586,27 @@
   "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Bhavna (red), 2 Farah (yellow), 3 Deepa (pink), 4 Wasim (white), 5 Tarun (blue), 6 Imran (black).\nTop floor: Imran."
  },
  {
+  "id": "qd91b05f46b4",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "hard",
+  "question": "Who lives immediately above Deepa?",
+  "options": [
+   "Deepa",
+   "Usha",
+   "Hema",
+   "Eshan"
+  ],
+  "group": {
+   "id": "gde5a586ae29",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "6 people, Deepa, Eshan, Hema, Manoj, Usha, Yash, live on the 6 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: black, blue, pink, red, white, yellow.\nEshan lives on an even-numbered floor.\nManoj lives on the top floor.\nEshan lives immediately above Usha.\nHema lives on an odd-numbered floor.\nUsha lives immediately above Deepa.\nHema lives on a floor above Deepa.\nUsha likes red.\nHema likes pink.\nThe person on floor 4 likes blue.\nManoj likes black.\nDeepa likes white.\nYash likes yellow."
+  },
+  "answer": 1,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Yash (yellow), 2 Deepa (white), 3 Usha (red), 4 Eshan (blue), 5 Hema (pink), 6 Manoj (black).\nFloor 3: Usha."
+ },
+ {
   "id": "qd99b4aaa325",
   "subject": "reasoning",
   "topic": "puzzle",
@@ -2770,6 +5626,27 @@
   },
   "answer": 2,
   "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Gautam (red), 2 Deepa (black), 3 Hema (pink), 4 Lata (yellow), 5 Zoya (blue), 6 Rahul (white).\nHema: pink."
+ },
+ {
+  "id": "qd9d9192b4de",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "hard",
+  "question": "Who lives immediately above Omkar?",
+  "options": [
+   "Omkar",
+   "Manoj",
+   "Chetan",
+   "Farah"
+  ],
+  "group": {
+   "id": "g2611a3208b9",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "6 people, Chetan, Farah, Imran, Lata, Manoj, Omkar, live on the 6 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: blue, green, pink, red, white, yellow.\nFarah lives immediately above Omkar.\nFarah lives on a floor above Lata.\nManoj lives on a floor above Omkar.\nExactly one person lives between Manoj and Imran.\nExactly one person lives between Manoj and Omkar.\nFarah likes white.\nThe person on floor 5 likes yellow.\nThe person on floor 1 likes red.\nThe person on floor 2 likes blue.\nThe person on floor 6 likes green.\nThe person on floor 4 likes pink."
+  },
+  "answer": 3,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Lata (red), 2 Omkar (blue), 3 Farah (white), 4 Manoj (pink), 5 Chetan (yellow), 6 Imran (green).\nFloor 3: Farah."
  },
  {
   "id": "qda3dcd396c2",
@@ -2835,6 +5712,69 @@
   "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Bhavna (red), 2 Manoj (blue), 3 Farah (black), 4 Varun (green), 5 Jaya (pink), 6 Amit (white).\nJaya is on floor 5, Varun on floor 4: 0 between."
  },
  {
+  "id": "qdb5090a3ab6",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "hard",
+  "question": "Which colour does Sneha like?",
+  "options": [
+   "yellow",
+   "blue",
+   "white",
+   "green"
+  ],
+  "group": {
+   "id": "g0b417131387",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "6 people, Amit, Bhavna, Eshan, Hema, Sneha, Zoya, live on the 6 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: black, blue, green, pink, white, yellow.\nEshan lives on an even-numbered floor.\nHema lives immediately above Amit.\nSneha lives on a floor above Hema.\nZoya lives immediately above Eshan.\nExactly one person lives between Bhavna and Hema.\nAmit likes blue.\nEshan likes pink.\nThe person on floor 1 likes black.\nThe person on floor 3 likes yellow.\nThe person on floor 6 likes white.\nThe person on floor 5 likes green."
+  },
+  "answer": 2,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Bhavna (black), 2 Amit (blue), 3 Hema (yellow), 4 Eshan (pink), 5 Zoya (green), 6 Sneha (white).\nSneha: white."
+ },
+ {
+  "id": "qdc8f43697dd",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "hard",
+  "question": "On which floor does the person who likes green live?",
+  "options": [
+   "1",
+   "3",
+   "4",
+   "5"
+  ],
+  "group": {
+   "id": "g8bdd5572152",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "6 people, Amit, Bhavna, Deepa, Neha, Rahul, Tarun, live on the 6 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: blue, green, pink, red, white, yellow.\nNeha lives on a floor above Amit.\nExactly one person lives between Bhavna and Deepa.\nDeepa lives on a floor above Amit.\nRahul lives on a floor above Amit.\nTarun lives immediately above Deepa.\nRahul lives on a floor above Neha.\nRahul lives on an even-numbered floor.\nBhavna lives on an odd-numbered floor.\nBhavna lives on the ground floor (floor 1).\nRahul likes white.\nThe person on floor 3 likes blue.\nThe person on floor 5 likes pink.\nAmit likes red.\nBhavna likes yellow.\nTarun likes green."
+  },
+  "answer": 2,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Bhavna (yellow), 2 Amit (red), 3 Deepa (blue), 4 Tarun (green), 5 Neha (pink), 6 Rahul (white).\ngreen is Tarun's colour; Tarun is on floor 4."
+ },
+ {
+  "id": "qdfdbad6b692",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "hard",
+  "question": "Which colour does Sneha like?",
+  "options": [
+   "white",
+   "red",
+   "yellow",
+   "green"
+  ],
+  "group": {
+   "id": "g1824d9ed01d",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "6 people, Chetan, Farah, Manoj, Sneha, Wasim, Zoya, live on the 6 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: black, blue, green, red, white, yellow.\nSneha lives on the top floor.\nChetan lives on a floor above Farah.\nExactly one person lives between Zoya and Farah.\nExactly one person lives between Wasim and Farah.\nZoya lives on a floor above Farah.\nChetan likes black.\nZoya likes green.\nThe person on floor 1 likes yellow.\nManoj likes blue.\nFarah likes red.\nThe person on floor 6 likes white."
+  },
+  "answer": 0,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Wasim (yellow), 2 Manoj (blue), 3 Farah (red), 4 Chetan (black), 5 Zoya (green), 6 Sneha (white).\nSneha: white."
+ },
+ {
   "id": "qe0cbea69cff",
   "subject": "reasoning",
   "topic": "puzzle",
@@ -2854,6 +5794,48 @@
   },
   "answer": 1,
   "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Eshan (pink), 2 Usha (blue), 3 Omkar (black), 4 Yash (green), 5 Manoj (yellow), 6 Neha (red).\nOmkar: black."
+ },
+ {
+  "id": "qe1d7a59746d",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "hard",
+  "question": "How many people live between Priya and Deepa?",
+  "options": [
+   "3",
+   "1",
+   "4",
+   "2"
+  ],
+  "group": {
+   "id": "g4dc63b6c226",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "6 people, Bhavna, Deepa, Hema, Kiran, Priya, Sneha, live on the 6 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: blue, green, pink, red, white, yellow.\nBhavna lives on a floor above Deepa.\nExactly one person lives between Kiran and Hema.\nDeepa lives on an odd-numbered floor.\nDeepa lives immediately above Sneha.\nExactly one person lives between Sneha and Kiran.\nThe person on floor 4 likes green.\nThe person on floor 5 likes pink.\nThe person on floor 6 likes yellow.\nSneha likes blue.\nDeepa likes white.\nThe person on floor 1 likes red."
+  },
+  "answer": 1,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Priya (red), 2 Sneha (blue), 3 Deepa (white), 4 Kiran (green), 5 Bhavna (pink), 6 Hema (yellow).\nPriya is on floor 1, Deepa on floor 3: 1 between."
+ },
+ {
+  "id": "qe3322e90377",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "hard",
+  "question": "Who lives on the top floor?",
+  "options": [
+   "Usha",
+   "Hema",
+   "Rahul",
+   "Wasim"
+  ],
+  "group": {
+   "id": "gebab7344224",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "6 people, Hema, Manoj, Priya, Rahul, Usha, Wasim, live on the 6 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: blue, green, pink, red, white, yellow.\nExactly one person lives between Priya and Hema.\nHema lives immediately above Manoj.\nExactly one person lives between Manoj and Rahul.\nHema lives on an odd-numbered floor.\nManoj lives on a floor above Usha.\nRahul lives on a floor above Hema.\nExactly one person lives between Hema and Usha.\nThe person on floor 5 likes yellow.\nThe person on floor 2 likes red.\nThe person on floor 4 likes white.\nThe person on floor 1 likes green.\nWasim likes pink.\nHema likes blue."
+  },
+  "answer": 3,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Usha (green), 2 Manoj (red), 3 Hema (blue), 4 Rahul (white), 5 Priya (yellow), 6 Wasim (pink).\nTop floor: Wasim."
  },
  {
   "id": "qe3b5069bc61",
@@ -2940,6 +5922,27 @@
   "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Gautam (red), 2 Deepa (black), 3 Hema (pink), 4 Lata (yellow), 5 Zoya (blue), 6 Rahul (white).\nblue is Zoya's colour; Zoya is on floor 5."
  },
  {
+  "id": "qec4b44e4ee5",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "hard",
+  "question": "How many people live between Eshan and Neha?",
+  "options": [
+   "3",
+   "2",
+   "4",
+   "1"
+  ],
+  "group": {
+   "id": "g02d01b619a7",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "6 people, Chetan, Eshan, Gautam, Imran, Kiran, Neha, live on the 6 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: black, blue, green, red, white, yellow.\nGautam lives on a floor above Neha.\nKiran lives on a floor above Imran.\nExactly one person lives between Eshan and Gautam.\nGautam lives on a floor above Imran.\nEshan lives on the top floor.\nKiran lives immediately above Imran.\nExactly one person lives between Imran and Neha.\nImran likes green.\nKiran likes white.\nThe person on floor 4 likes black.\nThe person on floor 6 likes yellow.\nNeha likes red.\nChetan likes blue."
+  },
+  "answer": 1,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Imran (green), 2 Kiran (white), 3 Neha (red), 4 Gautam (black), 5 Chetan (blue), 6 Eshan (yellow).\nEshan is on floor 6, Neha on floor 3: 2 between."
+ },
+ {
   "id": "qec50d6b71dd",
   "subject": "reasoning",
   "topic": "puzzle",
@@ -3003,6 +6006,27 @@
   "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Chetan (pink), 2 Usha (red), 3 Kiran (green), 4 Bhavna (white), 5 Zoya (yellow), 6 Eshan (black).\nFloor 3: Kiran."
  },
  {
+  "id": "qf00dc549876",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "hard",
+  "question": "How many people live between Omkar and Chetan?",
+  "options": [
+   "0",
+   "2",
+   "4",
+   "1"
+  ],
+  "group": {
+   "id": "g2611a3208b9",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "6 people, Chetan, Farah, Imran, Lata, Manoj, Omkar, live on the 6 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: blue, green, pink, red, white, yellow.\nFarah lives immediately above Omkar.\nFarah lives on a floor above Lata.\nManoj lives on a floor above Omkar.\nExactly one person lives between Manoj and Imran.\nExactly one person lives between Manoj and Omkar.\nFarah likes white.\nThe person on floor 5 likes yellow.\nThe person on floor 1 likes red.\nThe person on floor 2 likes blue.\nThe person on floor 6 likes green.\nThe person on floor 4 likes pink."
+  },
+  "answer": 1,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Lata (red), 2 Omkar (blue), 3 Farah (white), 4 Manoj (pink), 5 Chetan (yellow), 6 Imran (green).\nOmkar is on floor 2, Chetan on floor 5: 2 between."
+ },
+ {
   "id": "qf0236853103",
   "subject": "reasoning",
   "topic": "puzzle",
@@ -3022,6 +6046,27 @@
   },
   "answer": 1,
   "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Farah (pink), 2 Manoj (green), 3 Tarun (white), 4 Amit (yellow), 5 Neha (blue), 6 Eshan (red).\nFarah: pink."
+ },
+ {
+  "id": "qf19880f1cb2",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "hard",
+  "question": "On which floor does the person who likes red live?",
+  "options": [
+   "5",
+   "4",
+   "3",
+   "2"
+  ],
+  "group": {
+   "id": "g1824d9ed01d",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "6 people, Chetan, Farah, Manoj, Sneha, Wasim, Zoya, live on the 6 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: black, blue, green, red, white, yellow.\nSneha lives on the top floor.\nChetan lives on a floor above Farah.\nExactly one person lives between Zoya and Farah.\nExactly one person lives between Wasim and Farah.\nZoya lives on a floor above Farah.\nChetan likes black.\nZoya likes green.\nThe person on floor 1 likes yellow.\nManoj likes blue.\nFarah likes red.\nThe person on floor 6 likes white."
+  },
+  "answer": 2,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Wasim (yellow), 2 Manoj (blue), 3 Farah (red), 4 Chetan (black), 5 Zoya (green), 6 Sneha (white).\nred is Farah's colour; Farah is on floor 3."
  },
  {
   "id": "qf1aca35031c",
@@ -3108,6 +6153,48 @@
   "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Gautam (red), 2 Deepa (black), 3 Hema (pink), 4 Lata (yellow), 5 Zoya (blue), 6 Rahul (white).\nFloor 3: Hema."
  },
  {
+  "id": "qf79ca61b5cd",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "hard",
+  "question": "On which floor does the person who likes pink live?",
+  "options": [
+   "5",
+   "4",
+   "3",
+   "2"
+  ],
+  "group": {
+   "id": "g61794711a74",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "6 people, Gautam, Jaya, Kiran, Lata, Neha, Rahul, live on the 6 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: blue, green, pink, red, white, yellow.\nKiran lives on a floor above Lata.\nKiran lives on a floor above Jaya.\nLata lives on a floor above Rahul.\nExactly one person lives between Neha and Gautam.\nGautam lives on a floor above Neha.\nJaya lives on the ground floor (floor 1).\nNeha lives on a floor above Rahul.\nGautam lives on a floor above Kiran.\nNeha likes red.\nLata likes blue.\nThe person on floor 1 likes white.\nKiran likes pink.\nRahul likes yellow.\nThe person on floor 6 likes green."
+  },
+  "answer": 0,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Jaya (white), 2 Rahul (yellow), 3 Lata (blue), 4 Neha (red), 5 Kiran (pink), 6 Gautam (green).\npink is Kiran's colour; Kiran is on floor 5."
+ },
+ {
+  "id": "qf8378537902",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "hard",
+  "question": "Which colour does Rahul like?",
+  "options": [
+   "blue",
+   "yellow",
+   "black",
+   "green"
+  ],
+  "group": {
+   "id": "g02fd0a6e2e3",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "6 people, Eshan, Imran, Omkar, Rahul, Usha, Yash, live on the 6 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: black, blue, green, pink, white, yellow.\nImran lives on a floor above Yash.\nUsha lives on an odd-numbered floor.\nEshan lives on the top floor.\nRahul lives on an even-numbered floor.\nExactly one person lives between Imran and Rahul.\nOmkar lives on a floor above Imran.\nUsha lives on a floor above Yash.\nImran lives on a floor above Usha.\nOmkar likes blue.\nImran likes pink.\nThe person on floor 2 likes black.\nEshan likes white.\nYash likes yellow.\nThe person on floor 3 likes green."
+  },
+  "answer": 2,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Yash (yellow), 2 Rahul (black), 3 Usha (green), 4 Imran (pink), 5 Omkar (blue), 6 Eshan (white).\nRahul: black."
+ },
+ {
   "id": "qf84b6362313",
   "subject": "reasoning",
   "topic": "puzzle",
@@ -3127,6 +6214,69 @@
   },
   "answer": 0,
   "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Omkar (black), 2 Lata (red), 3 Wasim (white), 4 Bhavna (green), 5 Rahul (blue), 6 Manoj (pink).\nFloor 3: Wasim."
+ },
+ {
+  "id": "qf878ef97f80",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "hard",
+  "question": "How many people live between Neha and Bhavna?",
+  "options": [
+   "2",
+   "4",
+   "1",
+   "3"
+  ],
+  "group": {
+   "id": "g8bdd5572152",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "6 people, Amit, Bhavna, Deepa, Neha, Rahul, Tarun, live on the 6 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: blue, green, pink, red, white, yellow.\nNeha lives on a floor above Amit.\nExactly one person lives between Bhavna and Deepa.\nDeepa lives on a floor above Amit.\nRahul lives on a floor above Amit.\nTarun lives immediately above Deepa.\nRahul lives on a floor above Neha.\nRahul lives on an even-numbered floor.\nBhavna lives on an odd-numbered floor.\nBhavna lives on the ground floor (floor 1).\nRahul likes white.\nThe person on floor 3 likes blue.\nThe person on floor 5 likes pink.\nAmit likes red.\nBhavna likes yellow.\nTarun likes green."
+  },
+  "answer": 3,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Bhavna (yellow), 2 Amit (red), 3 Deepa (blue), 4 Tarun (green), 5 Neha (pink), 6 Rahul (white).\nNeha is on floor 5, Bhavna on floor 1: 3 between."
+ },
+ {
+  "id": "qf9df178e0ad",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "hard",
+  "question": "On which floor does the person who likes yellow live?",
+  "options": [
+   "6",
+   "2",
+   "4",
+   "1"
+  ],
+  "group": {
+   "id": "g4dc63b6c226",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "6 people, Bhavna, Deepa, Hema, Kiran, Priya, Sneha, live on the 6 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: blue, green, pink, red, white, yellow.\nBhavna lives on a floor above Deepa.\nExactly one person lives between Kiran and Hema.\nDeepa lives on an odd-numbered floor.\nDeepa lives immediately above Sneha.\nExactly one person lives between Sneha and Kiran.\nThe person on floor 4 likes green.\nThe person on floor 5 likes pink.\nThe person on floor 6 likes yellow.\nSneha likes blue.\nDeepa likes white.\nThe person on floor 1 likes red."
+  },
+  "answer": 0,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Priya (red), 2 Sneha (blue), 3 Deepa (white), 4 Kiran (green), 5 Bhavna (pink), 6 Hema (yellow).\nyellow is Hema's colour; Hema is on floor 6."
+ },
+ {
+  "id": "qfbd8eb91eda",
+  "subject": "reasoning",
+  "topic": "puzzle",
+  "level": "hard",
+  "question": "Who lives on the top floor?",
+  "options": [
+   "Neha",
+   "Eshan",
+   "Imran",
+   "Chetan"
+  ],
+  "group": {
+   "id": "g02d01b619a7",
+   "kind": "text",
+   "title": "Puzzle",
+   "setup": "6 people, Chetan, Eshan, Gautam, Imran, Kiran, Neha, live on the 6 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: black, blue, green, red, white, yellow.\nGautam lives on a floor above Neha.\nKiran lives on a floor above Imran.\nExactly one person lives between Eshan and Gautam.\nGautam lives on a floor above Imran.\nEshan lives on the top floor.\nKiran lives immediately above Imran.\nExactly one person lives between Imran and Neha.\nImran likes green.\nKiran likes white.\nThe person on floor 4 likes black.\nThe person on floor 6 likes yellow.\nNeha likes red.\nChetan likes blue."
+  },
+  "answer": 1,
+  "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Imran (green), 2 Kiran (white), 3 Neha (red), 4 Gautam (black), 5 Chetan (blue), 6 Eshan (yellow).\nTop floor: Eshan."
  },
  {
   "id": "qfd2fe9eaf81",

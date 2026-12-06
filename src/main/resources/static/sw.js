@@ -14,6 +14,7 @@ const SHELL = [
   "js/theme.js", "js/api.js", "js/account.js", "js/auth.js", "js/exam.js", "js/history.js", "js/home.js",
   "js/pending.js", "js/practice.js", "js/profile.js", "js/questions.js", "js/quiz.js", "js/reports.js", "js/share.js",
   "js/google.js", "js/challenge.js", "js/password-reset.js", "js/unsubscribe.js", "js/leaderboard.js", "js/contests.js",
+  "js/figures.js", "js/strategy.js",
   "manifest.webmanifest", "icons/icon.svg", "icons/icon-192.png", "icons/icon-512.png", "icons/apple-touch-icon.png",
   "data/index.json", "data/backgrounds.json", "data/topics.json", "data/question-topics.json",
   "images/feels like we just met yesterday.jpeg",

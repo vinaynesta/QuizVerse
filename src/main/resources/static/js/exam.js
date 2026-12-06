@@ -17,7 +17,9 @@ function renderExam(index) {
   document.getElementById("exam-title").textContent = exam.name;
   const timed = exam.stages.some((st) => st.sections.some((sec) => sec.minutes));
   document.getElementById("exam-info").textContent = timed
-    ? `${exam.description} Each quiz uses the real section's question count, marks and time limit. Wrong answers cost ${penalty(exam.negativeMarking ?? index.negativeMarking)} of a question's marks.`
+    ? `${exam.description} Each quiz uses the real section's question count, marks and time limit. ${(exam.negativeMarking ?? index.negativeMarking) > 0
+      ? `Wrong answers cost ${penalty(exam.negativeMarking ?? index.negativeMarking)} of a question's marks.`
+      : "There is no negative marking."}`
     : exam.description;
 
   list.innerHTML = exam.stages

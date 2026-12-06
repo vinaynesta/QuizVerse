@@ -5,15 +5,16 @@ import {
   contestQuizzes,
 } from "./api.js";
 import { groupSetupHtml } from "./questions.js";
+import { optionHtml, richTextHtml } from "./figures.js";
 
 const $ = (id) => document.getElementById(id);
 const id = Number(new URLSearchParams(window.location.search).get("id")) || null;
 const PROGRESS_KEY = "quizverse.contestAnswers";
 
+/** Escapes text for HTML element content and attribute values (& < > " '). */
 function escapeHtml(text) {
-  const div = document.createElement("div");
-  div.textContent = text;
-  return div.innerHTML;
+  return String(text ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;").replace(/'/g, "&#39;");
 }
 
 const fmt = (n) => Number(n.toFixed(2));
@@ -150,10 +151,10 @@ async function openPaper() {
     const setup = q.group && (n === 0 || !paper.questions[n - 1].group || paper.questions[n - 1].group.id !== q.group.id)
       ? groupSetupHtml(q) : "";
     return `${head}<li class="contest-q" data-n="${n}">
-        ${setup}<p><b>${n + 1}.</b> ${escapeHtml(q.question)}${q.needsReview
+        ${setup}<p><b>${n + 1}.</b> ${richTextHtml(q.question)}${q.needsReview
           ? ' <span class="badge needs-review" title="New content, still being checked">Draft</span>' : ""}</p>
         <div class="options">${q.options.map((o, k) =>
-          `<div class="option${chosen[n] === k ? " selected" : ""}" data-k="${k}" role="button" tabindex="0">${escapeHtml(o)}</div>`).join("")}</div>
+          `<div class="option${chosen[n] === k ? " selected" : ""}" data-k="${k}" role="button" tabindex="0">${optionHtml(o)}</div>`).join("")}</div>
       </li>`;
   }).join("");
   $("paper-questions").querySelectorAll(".contest-q").forEach((li) => {

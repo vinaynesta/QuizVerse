@@ -33,10 +33,11 @@ SUBJECTS = {"english": "English Language", "quant": "Quantitative Aptitude",
             "ai": "Artificial Intelligence", "sql": "SQL & Databases", "nodejs": "Node.js",
             "devops": "Git & DevOps", "system-design": "System Design",
             "javascript": "JavaScript", "typescript": "TypeScript", "os": "Operating Systems",
-            "networks": "Computer Networks"}
+            "networks": "Computer Networks", "oir-verbal": "SSB OIR: Verbal Reasoning",
+            "oir-nonverbal": "SSB OIR: Non-verbal Reasoning"}
 LEVEL_ORDER = ["easy", "medium", "hard", "very-hard", "mixed"]
 NAMES = {
-    "lcm-hcf": "LCM & HCF", "speed-time-distance": "Speed, Time & Distance", "time-work": "Time & Work",
+    "lcm-hcf": "LCM & HCF", "math-operations": "Mathematical Operations", "speed-time-distance": "Speed, Time & Distance", "time-work": "Time & Work",
     "profit-loss": "Profit & Loss", "boats-streams": "Boats & Streams", "pipes-cisterns": "Pipes & Cisterns",
     "permutation-combination": "Permutation & Combination", "synonyms-antonyms": "Synonyms & Antonyms",
     "articles-prepositions": "Articles & Prepositions", "tense-agreement": "Tense & Agreement",
@@ -81,7 +82,9 @@ def load_ga(ga_dir):
     quizzes use only some of them (each section needs a fixed count), so the rest join practice from here."""
     out = []
     for subject in GA_SUBJECTS:
-        for q in load_ga_bank(subject, ga_dir) + load_ga_bank(subject, ga_dir, more=True):
+        extra = (load_ga_bank(subject, ga_dir, sub="rbi-extra") + load_ga_bank(subject, ga_dir, sub="rbi-extra-2")
+                 if subject == "banking" else [])  # RBI Grade A blocks
+        for q in load_ga_bank(subject, ga_dir) + load_ga_bank(subject, ga_dir, more=True) + extra:
             q = edited(subject, q)
             if q.get("hidden"):
                 continue

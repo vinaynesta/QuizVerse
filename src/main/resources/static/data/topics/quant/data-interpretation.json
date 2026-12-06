@@ -1,5 +1,72 @@
 [
  {
+  "id": "q00fbbac6572",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "medium",
+  "question": "By what percent did PNB's disbursement change from 2022 to 2025? (Negative means a fall.)",
+  "options": [
+   "280%",
+   "210%",
+   "420%",
+   "308%"
+  ],
+  "group": {
+   "id": "g02208f61637",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "Canara",
+      270,
+      220,
+      470,
+      290
+     ],
+     [
+      "PNB",
+      150,
+      260,
+      100,
+      570
+     ],
+     [
+      "SBI",
+      410,
+      130,
+      120,
+      100
+     ],
+     [
+      "Union",
+      170,
+      240,
+      410,
+      140
+     ],
+     [
+      "Indian",
+      210,
+      480,
+      360,
+      130
+     ]
+    ]
+   }
+  },
+  "answer": 0,
+  "explanation": "2022: 150; 2025: 570.\nChange = 420.\n% change = 420/150 × 100 = 280%."
+ },
+ {
   "id": "q02955afb274",
   "subject": "quant",
   "topic": "data-interpretation",
@@ -67,6 +134,73 @@
   "explanation": "2023: 110 + 180 + 480 + 170 + 450 = 1390.\nAverage = 1390/5 = 278."
  },
  {
+  "id": "q10ff8988c32",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "medium",
+  "question": "By what percent did Canara's disbursement change from 2022 to 2025? (Negative means a fall.)",
+  "options": [
+   "147.62%",
+   "140.24%",
+   "145.62%",
+   "149.62%"
+  ],
+  "group": {
+   "id": "gd0d871cb509",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "SBI",
+      570,
+      370,
+      450,
+      440
+     ],
+     [
+      "Canara",
+      210,
+      590,
+      370,
+      520
+     ],
+     [
+      "BOB",
+      490,
+      490,
+      490,
+      270
+     ],
+     [
+      "Indian",
+      240,
+      180,
+      480,
+      440
+     ],
+     [
+      "PNB",
+      290,
+      380,
+      170,
+      310
+     ]
+    ]
+   }
+  },
+  "answer": 0,
+  "explanation": "2022: 210; 2025: 520.\nChange = 310.\n% change = 310/210 × 100 = 147.62%."
+ },
+ {
   "id": "q1148124bc39",
   "subject": "quant",
   "topic": "data-interpretation",
@@ -132,6 +266,274 @@
   },
   "answer": 0,
   "explanation": "Totals: Canara 1430, SBI 1360, PNB 870, Union 1990, Indian 1400.\nHighest: Union (1990)."
+ },
+ {
+  "id": "q11e7f8d4725",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "medium",
+  "question": "By what percent did Canara's disbursement change from 2022 to 2025? (Negative means a fall.)",
+  "options": [
+   "-30.36%",
+   "-36.43%",
+   "-33.36%",
+   "-27.32%"
+  ],
+  "group": {
+   "id": "gc59ca10f4fb",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "Union",
+      150,
+      410,
+      390,
+      300
+     ],
+     [
+      "Indian",
+      380,
+      550,
+      280,
+      500
+     ],
+     [
+      "BOB",
+      450,
+      520,
+      410,
+      220
+     ],
+     [
+      "Canara",
+      560,
+      330,
+      390,
+      390
+     ],
+     [
+      "PNB",
+      480,
+      490,
+      310,
+      320
+     ]
+    ]
+   }
+  },
+  "answer": 0,
+  "explanation": "2022: 560; 2025: 390.\nChange = -170.\n% change = -170/560 × 100 = -30.36%."
+ },
+ {
+  "id": "q1248ff644aa",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "medium",
+  "question": "By what percent did Union's disbursement change from 2022 to 2025? (Negative means a fall.)",
+  "options": [
+   "-54.77%",
+   "-62.44%",
+   "-64.44%",
+   "-96.66%"
+  ],
+  "group": {
+   "id": "g3e209dc1e31",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "Canara",
+      390,
+      310,
+      380,
+      180
+     ],
+     [
+      "Union",
+      450,
+      240,
+      150,
+      160
+     ],
+     [
+      "SBI",
+      530,
+      470,
+      330,
+      510
+     ],
+     [
+      "Indian",
+      330,
+      150,
+      380,
+      130
+     ],
+     [
+      "PNB",
+      180,
+      480,
+      560,
+      100
+     ]
+    ]
+   }
+  },
+  "answer": 2,
+  "explanation": "2022: 450; 2025: 160.\nChange = -290.\n% change = -290/450 × 100 = -64.44%."
+ },
+ {
+  "id": "q14041b2921d",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "medium",
+  "question": "What is the ratio of PNB's disbursement to Canara's in 2025?",
+  "options": [
+   "31:39",
+   "4:5",
+   "11:13",
+   "32:39"
+  ],
+  "group": {
+   "id": "gc59ca10f4fb",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "Union",
+      150,
+      410,
+      390,
+      300
+     ],
+     [
+      "Indian",
+      380,
+      550,
+      280,
+      500
+     ],
+     [
+      "BOB",
+      450,
+      520,
+      410,
+      220
+     ],
+     [
+      "Canara",
+      560,
+      330,
+      390,
+      390
+     ],
+     [
+      "PNB",
+      480,
+      490,
+      310,
+      320
+     ]
+    ]
+   }
+  },
+  "answer": 3,
+  "explanation": "2025: PNB = 320, Canara = 390.\n320:390, divide by 10: 32:39."
+ },
+ {
+  "id": "q15006562079",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "medium",
+  "question": "By what percent did Canara's disbursement change from 2022 to 2025? (Negative means a fall.)",
+  "options": [
+   "-43.14%",
+   "-35.3%",
+   "-39.22%",
+   "-41.18%"
+  ],
+  "group": {
+   "id": "gca39bf8792e",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "SBI",
+      310,
+      130,
+      130,
+      450
+     ],
+     [
+      "Canara",
+      510,
+      150,
+      310,
+      310
+     ],
+     [
+      "PNB",
+      250,
+      300,
+      160,
+      400
+     ],
+     [
+      "Indian",
+      270,
+      410,
+      210,
+      440
+     ],
+     [
+      "Union",
+      390,
+      230,
+      580,
+      390
+     ]
+    ]
+   }
+  },
+  "answer": 2,
+  "explanation": "2022: 510; 2025: 310.\nChange = -200.\n% change = -200/510 × 100 = -39.22%."
  },
  {
   "id": "q16111fd040e",
@@ -333,6 +735,73 @@
   },
   "answer": 3,
   "explanation": "Union: 570 + 110 + 470 + 580 = 1730."
+ },
+ {
+  "id": "q1993a5a9c0e",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "medium",
+  "question": "What is the total amount disbursed by Canara over all the years shown (₹ crore)?",
+  "options": [
+   "1110",
+   "1120",
+   "1115",
+   "1107"
+  ],
+  "group": {
+   "id": "gfb0941c7297",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "Canara",
+      210,
+      470,
+      150,
+      280
+     ],
+     [
+      "BOB",
+      360,
+      320,
+      230,
+      300
+     ],
+     [
+      "Union",
+      500,
+      120,
+      500,
+      150
+     ],
+     [
+      "SBI",
+      170,
+      480,
+      510,
+      570
+     ],
+     [
+      "Indian",
+      340,
+      240,
+      140,
+      160
+     ]
+    ]
+   }
+  },
+  "answer": 0,
+  "explanation": "Canara: 210 + 470 + 150 + 280 = 1110."
  },
  {
   "id": "q1a612f27ab3",
@@ -670,6 +1139,73 @@
   "explanation": "2022: 390; 2025: 440.\nChange = 50.\n% change = 50/390 × 100 = 12.82%."
  },
  {
+  "id": "q21506505f69",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "medium",
+  "question": "By what percent did Canara's disbursement change from 2022 to 2025? (Negative means a fall.)",
+  "options": [
+   "-35.21%",
+   "-18.11%",
+   "-36.21%",
+   "-33.21%"
+  ],
+  "group": {
+   "id": "g06d15b4c381",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "BOB",
+      500,
+      360,
+      470,
+      270
+     ],
+     [
+      "Canara",
+      580,
+      480,
+      510,
+      370
+     ],
+     [
+      "PNB",
+      180,
+      590,
+      180,
+      280
+     ],
+     [
+      "SBI",
+      560,
+      230,
+      370,
+      570
+     ],
+     [
+      "Union",
+      520,
+      260,
+      480,
+      460
+     ]
+    ]
+   }
+  },
+  "answer": 2,
+  "explanation": "2022: 580; 2025: 370.\nChange = -210.\n% change = -210/580 × 100 = -36.21%."
+ },
+ {
   "id": "q2202b7c1bfe",
   "subject": "quant",
   "topic": "data-interpretation",
@@ -938,6 +1474,73 @@
   "explanation": "Indian: 570 + 100 + 120 + 490 = 1280."
  },
  {
+  "id": "q26961d062d7",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "medium",
+  "question": "Which bank disbursed the most in total over all the years shown?",
+  "options": [
+   "Canara",
+   "SBI",
+   "Union",
+   "Indian"
+  ],
+  "group": {
+   "id": "g3826abd7f54",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "SBI",
+      360,
+      170,
+      410,
+      300
+     ],
+     [
+      "BOB",
+      260,
+      450,
+      190,
+      130
+     ],
+     [
+      "Canara",
+      140,
+      310,
+      250,
+      590
+     ],
+     [
+      "Indian",
+      350,
+      200,
+      150,
+      270
+     ],
+     [
+      "Union",
+      430,
+      340,
+      380,
+      200
+     ]
+    ]
+   }
+  },
+  "answer": 2,
+  "explanation": "Totals: SBI 1240, BOB 1030, Canara 1290, Indian 970, Union 1350.\nHighest: Union (1350)."
+ },
+ {
   "id": "q2857632b6bd",
   "subject": "quant",
   "topic": "data-interpretation",
@@ -1003,6 +1606,73 @@
   },
   "answer": 3,
   "explanation": "2022: Union = 440, BOB = 360.\n440:360, divide by 40: 11:9."
+ },
+ {
+  "id": "q2bc9b6989b1",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "medium",
+  "question": "By what percent did Indian's disbursement change from 2022 to 2025? (Negative means a fall.)",
+  "options": [
+   "-50%",
+   "-25%",
+   "-51%",
+   "-38%"
+  ],
+  "group": {
+   "id": "gab8a18769b1",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "BOB",
+      440,
+      450,
+      360,
+      570
+     ],
+     [
+      "SBI",
+      450,
+      460,
+      360,
+      570
+     ],
+     [
+      "Indian",
+      500,
+      100,
+      390,
+      250
+     ],
+     [
+      "Union",
+      490,
+      550,
+      420,
+      420
+     ],
+     [
+      "Canara",
+      480,
+      560,
+      590,
+      470
+     ]
+    ]
+   }
+  },
+  "answer": 0,
+  "explanation": "2022: 500; 2025: 250.\nChange = -250.\n% change = -250/500 × 100 = -50%."
  },
  {
   "id": "q2f549605710",
@@ -1139,6 +1809,140 @@
   "explanation": "2022: 360 + 180 + 120 + 340 + 460 = 1460.\nAverage = 1460/5 = 292."
  },
  {
+  "id": "q308768c90b3",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "medium",
+  "question": "What is the ratio of SBI's disbursement to Canara's in 2022?",
+  "options": [
+   "55:58",
+   "28:29",
+   "56:59",
+   "57:58"
+  ],
+  "group": {
+   "id": "g06d15b4c381",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "BOB",
+      500,
+      360,
+      470,
+      270
+     ],
+     [
+      "Canara",
+      580,
+      480,
+      510,
+      370
+     ],
+     [
+      "PNB",
+      180,
+      590,
+      180,
+      280
+     ],
+     [
+      "SBI",
+      560,
+      230,
+      370,
+      570
+     ],
+     [
+      "Union",
+      520,
+      260,
+      480,
+      460
+     ]
+    ]
+   }
+  },
+  "answer": 1,
+  "explanation": "2022: SBI = 560, Canara = 580.\n560:580, divide by 20: 28:29."
+ },
+ {
+  "id": "q330e0198be6",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "medium",
+  "question": "What is the total amount disbursed by PNB over all the years shown (₹ crore)?",
+  "options": [
+   "1080",
+   "1260",
+   "1200",
+   "1205"
+  ],
+  "group": {
+   "id": "g1d4d64fb926",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "BOB",
+      350,
+      220,
+      250,
+      510
+     ],
+     [
+      "Union",
+      110,
+      450,
+      550,
+      160
+     ],
+     [
+      "SBI",
+      530,
+      140,
+      520,
+      200
+     ],
+     [
+      "Indian",
+      590,
+      550,
+      550,
+      130
+     ],
+     [
+      "PNB",
+      160,
+      540,
+      220,
+      280
+     ]
+    ]
+   }
+  },
+  "answer": 2,
+  "explanation": "PNB: 160 + 540 + 220 + 280 = 1200."
+ },
+ {
   "id": "q356b76e4416",
   "subject": "quant",
   "topic": "data-interpretation",
@@ -1206,6 +2010,73 @@
   "explanation": "2025: 290 + 390 + 490 + 350 + 460 = 1980.\nAverage = 1980/5 = 396."
  },
  {
+  "id": "q363f7cfdac0",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "medium",
+  "question": "What is the ratio of Canara's disbursement to Union's in 2024?",
+  "options": [
+   "15:38",
+   "38:15",
+   "19:8",
+   "37:15"
+  ],
+  "group": {
+   "id": "g3e209dc1e31",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "Canara",
+      390,
+      310,
+      380,
+      180
+     ],
+     [
+      "Union",
+      450,
+      240,
+      150,
+      160
+     ],
+     [
+      "SBI",
+      530,
+      470,
+      330,
+      510
+     ],
+     [
+      "Indian",
+      330,
+      150,
+      380,
+      130
+     ],
+     [
+      "PNB",
+      180,
+      480,
+      560,
+      100
+     ]
+    ]
+   }
+  },
+  "answer": 1,
+  "explanation": "2024: Canara = 380, Union = 150.\n380:150, divide by 10: 38:15."
+ },
+ {
   "id": "q398f7e25267",
   "subject": "quant",
   "topic": "data-interpretation",
@@ -1271,6 +2142,475 @@
   },
   "answer": 2,
   "explanation": "2022: 120; 2025: 170.\nChange = 50.\n% change = 50/120 × 100 = 41.67%."
+ },
+ {
+  "id": "q3a849162521",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "medium",
+  "question": "What is the total amount disbursed by BOB over all the years shown (₹ crore)?",
+  "options": [
+   "1054",
+   "1332",
+   "1110",
+   "1113"
+  ],
+  "group": {
+   "id": "gf3772d50220",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "Indian",
+      180,
+      240,
+      530,
+      230
+     ],
+     [
+      "PNB",
+      340,
+      430,
+      530,
+      260
+     ],
+     [
+      "Union",
+      340,
+      550,
+      170,
+      370
+     ],
+     [
+      "Canara",
+      300,
+      120,
+      140,
+      400
+     ],
+     [
+      "BOB",
+      180,
+      220,
+      470,
+      240
+     ]
+    ]
+   }
+  },
+  "answer": 2,
+  "explanation": "BOB: 180 + 220 + 470 + 240 = 1110."
+ },
+ {
+  "id": "q3d1e5f37bd8",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "medium",
+  "question": "What is the ratio of BOB's disbursement to Canara's in 2022?",
+  "options": [
+   "26:43",
+   "27:43",
+   "27:44",
+   "28:43"
+  ],
+  "group": {
+   "id": "gd42b6f57307",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "Indian",
+      190,
+      580,
+      170,
+      530
+     ],
+     [
+      "SBI",
+      480,
+      300,
+      210,
+      470
+     ],
+     [
+      "Canara",
+      430,
+      290,
+      140,
+      520
+     ],
+     [
+      "BOB",
+      270,
+      490,
+      540,
+      500
+     ],
+     [
+      "Union",
+      270,
+      210,
+      440,
+      420
+     ]
+    ]
+   }
+  },
+  "answer": 1,
+  "explanation": "2022: BOB = 270, Canara = 430.\n270:430, divide by 10: 27:43."
+ },
+ {
+  "id": "q3e1842b6a3c",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "medium",
+  "question": "Which bank disbursed the most in total over all the years shown?",
+  "options": [
+   "Indian",
+   "Canara",
+   "BOB",
+   "SBI"
+  ],
+  "group": {
+   "id": "gdc7dc592af0",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "Indian",
+      500,
+      510,
+      290,
+      580
+     ],
+     [
+      "BOB",
+      150,
+      260,
+      550,
+      490
+     ],
+     [
+      "Canara",
+      460,
+      120,
+      300,
+      210
+     ],
+     [
+      "Union",
+      360,
+      310,
+      430,
+      300
+     ],
+     [
+      "SBI",
+      260,
+      280,
+      490,
+      520
+     ]
+    ]
+   }
+  },
+  "answer": 0,
+  "explanation": "Totals: Indian 1880, BOB 1450, Canara 1090, Union 1400, SBI 1550.\nHighest: Indian (1880)."
+ },
+ {
+  "id": "q3f6d8100fab",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "medium",
+  "question": "What is the total amount disbursed by PNB over all the years shown (₹ crore)?",
+  "options": [
+   "800",
+   "1605",
+   "1600",
+   "1590"
+  ],
+  "group": {
+   "id": "gc59ca10f4fb",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "Union",
+      150,
+      410,
+      390,
+      300
+     ],
+     [
+      "Indian",
+      380,
+      550,
+      280,
+      500
+     ],
+     [
+      "BOB",
+      450,
+      520,
+      410,
+      220
+     ],
+     [
+      "Canara",
+      560,
+      330,
+      390,
+      390
+     ],
+     [
+      "PNB",
+      480,
+      490,
+      310,
+      320
+     ]
+    ]
+   }
+  },
+  "answer": 2,
+  "explanation": "PNB: 480 + 490 + 310 + 320 = 1600."
+ },
+ {
+  "id": "q3fef27a9ce2",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "medium",
+  "question": "By what percent did SBI's disbursement change from 2022 to 2025? (Negative means a fall.)",
+  "options": [
+   "115%",
+   "120%",
+   "100%",
+   "99%"
+  ],
+  "group": {
+   "id": "gdc7dc592af0",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "Indian",
+      500,
+      510,
+      290,
+      580
+     ],
+     [
+      "BOB",
+      150,
+      260,
+      550,
+      490
+     ],
+     [
+      "Canara",
+      460,
+      120,
+      300,
+      210
+     ],
+     [
+      "Union",
+      360,
+      310,
+      430,
+      300
+     ],
+     [
+      "SBI",
+      260,
+      280,
+      490,
+      520
+     ]
+    ]
+   }
+  },
+  "answer": 2,
+  "explanation": "2022: 260; 2025: 520.\nChange = 260.\n% change = 260/260 × 100 = 100%."
+ },
+ {
+  "id": "q44101179e4d",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "medium",
+  "question": "By what percent did SBI's disbursement change from 2022 to 2025? (Negative means a fall.)",
+  "options": [
+   "65.52%",
+   "86.21%",
+   "68.97%",
+   "63.97%"
+  ],
+  "group": {
+   "id": "gba1d81f59d5",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "SBI",
+      290,
+      430,
+      540,
+      490
+     ],
+     [
+      "Union",
+      120,
+      440,
+      340,
+      440
+     ],
+     [
+      "Indian",
+      580,
+      490,
+      190,
+      150
+     ],
+     [
+      "BOB",
+      280,
+      520,
+      330,
+      340
+     ],
+     [
+      "PNB",
+      260,
+      190,
+      250,
+      340
+     ]
+    ]
+   }
+  },
+  "answer": 2,
+  "explanation": "2022: 290; 2025: 490.\nChange = 200.\n% change = 200/290 × 100 = 68.97%."
+ },
+ {
+  "id": "q44a151d34f6",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "medium",
+  "question": "What is the average disbursement of the five banks in 2023 (₹ crore)?",
+  "options": [
+   "442",
+   "402",
+   "403",
+   "362"
+  ],
+  "group": {
+   "id": "gd0d871cb509",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "SBI",
+      570,
+      370,
+      450,
+      440
+     ],
+     [
+      "Canara",
+      210,
+      590,
+      370,
+      520
+     ],
+     [
+      "BOB",
+      490,
+      490,
+      490,
+      270
+     ],
+     [
+      "Indian",
+      240,
+      180,
+      480,
+      440
+     ],
+     [
+      "PNB",
+      290,
+      380,
+      170,
+      310
+     ]
+    ]
+   }
+  },
+  "answer": 1,
+  "explanation": "2023: 370 + 590 + 490 + 180 + 380 = 2010.\nAverage = 2010/5 = 402."
  },
  {
   "id": "q47a8fd1e4e1",
@@ -1608,6 +2948,140 @@
   "explanation": "Totals: Union 1400, PNB 1380, Canara 1350, BOB 1670, SBI 1360.\nHighest: BOB (1670)."
  },
  {
+  "id": "q4c2070847f8",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "medium",
+  "question": "Which bank disbursed the most in total over all the years shown?",
+  "options": [
+   "Indian",
+   "Canara",
+   "PNB",
+   "Union"
+  ],
+  "group": {
+   "id": "gf3772d50220",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "Indian",
+      180,
+      240,
+      530,
+      230
+     ],
+     [
+      "PNB",
+      340,
+      430,
+      530,
+      260
+     ],
+     [
+      "Union",
+      340,
+      550,
+      170,
+      370
+     ],
+     [
+      "Canara",
+      300,
+      120,
+      140,
+      400
+     ],
+     [
+      "BOB",
+      180,
+      220,
+      470,
+      240
+     ]
+    ]
+   }
+  },
+  "answer": 2,
+  "explanation": "Totals: Indian 1180, PNB 1560, Union 1430, Canara 960, BOB 1110.\nHighest: PNB (1560)."
+ },
+ {
+  "id": "q4db331ba9b5",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "medium",
+  "question": "What is the average disbursement of the five banks in 2024 (₹ crore)?",
+  "options": [
+   "413",
+   "418",
+   "209",
+   "419"
+  ],
+  "group": {
+   "id": "g1d4d64fb926",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "BOB",
+      350,
+      220,
+      250,
+      510
+     ],
+     [
+      "Union",
+      110,
+      450,
+      550,
+      160
+     ],
+     [
+      "SBI",
+      530,
+      140,
+      520,
+      200
+     ],
+     [
+      "Indian",
+      590,
+      550,
+      550,
+      130
+     ],
+     [
+      "PNB",
+      160,
+      540,
+      220,
+      280
+     ]
+    ]
+   }
+  },
+  "answer": 1,
+  "explanation": "2024: 250 + 550 + 520 + 550 + 220 = 2090.\nAverage = 2090/5 = 418."
+ },
+ {
   "id": "q5001b65e905",
   "subject": "quant",
   "topic": "data-interpretation",
@@ -1675,6 +3149,274 @@
   "explanation": "2023: Union = 110, Indian = 170.\n110:170, divide by 10: 11:17."
  },
  {
+  "id": "q5011749c012",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "medium",
+  "question": "What is the ratio of BOB's disbursement to SBI's in 2025?",
+  "options": [
+   "33:49",
+   "34:49",
+   "17:25",
+   "5:7"
+  ],
+  "group": {
+   "id": "gba1d81f59d5",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "SBI",
+      290,
+      430,
+      540,
+      490
+     ],
+     [
+      "Union",
+      120,
+      440,
+      340,
+      440
+     ],
+     [
+      "Indian",
+      580,
+      490,
+      190,
+      150
+     ],
+     [
+      "BOB",
+      280,
+      520,
+      330,
+      340
+     ],
+     [
+      "PNB",
+      260,
+      190,
+      250,
+      340
+     ]
+    ]
+   }
+  },
+  "answer": 1,
+  "explanation": "2025: BOB = 340, SBI = 490.\n340:490, divide by 10: 34:49."
+ },
+ {
+  "id": "q515077b2626",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "medium",
+  "question": "What is the ratio of Canara's disbursement to PNB's in 2023?",
+  "options": [
+   "21:26",
+   "22:27",
+   "23:26",
+   "11:13"
+  ],
+  "group": {
+   "id": "g02208f61637",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "Canara",
+      270,
+      220,
+      470,
+      290
+     ],
+     [
+      "PNB",
+      150,
+      260,
+      100,
+      570
+     ],
+     [
+      "SBI",
+      410,
+      130,
+      120,
+      100
+     ],
+     [
+      "Union",
+      170,
+      240,
+      410,
+      140
+     ],
+     [
+      "Indian",
+      210,
+      480,
+      360,
+      130
+     ]
+    ]
+   }
+  },
+  "answer": 3,
+  "explanation": "2023: Canara = 220, PNB = 260.\n220:260, divide by 20: 11:13."
+ },
+ {
+  "id": "q56eeefdb9b6",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "medium",
+  "question": "Which bank disbursed the most in total over all the years shown?",
+  "options": [
+   "BOB",
+   "Union",
+   "Canara",
+   "Indian"
+  ],
+  "group": {
+   "id": "gab8a18769b1",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "BOB",
+      440,
+      450,
+      360,
+      570
+     ],
+     [
+      "SBI",
+      450,
+      460,
+      360,
+      570
+     ],
+     [
+      "Indian",
+      500,
+      100,
+      390,
+      250
+     ],
+     [
+      "Union",
+      490,
+      550,
+      420,
+      420
+     ],
+     [
+      "Canara",
+      480,
+      560,
+      590,
+      470
+     ]
+    ]
+   }
+  },
+  "answer": 2,
+  "explanation": "Totals: BOB 1820, SBI 1840, Indian 1240, Union 1880, Canara 2100.\nHighest: Canara (2100)."
+ },
+ {
+  "id": "q572e525c272",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "medium",
+  "question": "By what percent did Canara's disbursement change from 2022 to 2025? (Negative means a fall.)",
+  "options": [
+   "147.86%",
+   "150%",
+   "142.86%",
+   "143.86%"
+  ],
+  "group": {
+   "id": "g15714e4a9df",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "Union",
+      420,
+      260,
+      240,
+      170
+     ],
+     [
+      "SBI",
+      190,
+      420,
+      420,
+      550
+     ],
+     [
+      "PNB",
+      490,
+      580,
+      560,
+      100
+     ],
+     [
+      "Canara",
+      140,
+      450,
+      550,
+      340
+     ],
+     [
+      "Indian",
+      120,
+      420,
+      460,
+      370
+     ]
+    ]
+   }
+  },
+  "answer": 2,
+  "explanation": "2022: 140; 2025: 340.\nChange = 200.\n% change = 200/140 × 100 = 142.86%."
+ },
+ {
   "id": "q5e28703cd02",
   "subject": "quant",
   "topic": "data-interpretation",
@@ -1740,6 +3482,73 @@
   },
   "answer": 3,
   "explanation": "BOB: 380 + 580 + 270 + 140 = 1370."
+ },
+ {
+  "id": "q6015c322409",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "medium",
+  "question": "What is the total amount disbursed by BOB over all the years shown (₹ crore)?",
+  "options": [
+   "1450",
+   "1740",
+   "1305",
+   "1452"
+  ],
+  "group": {
+   "id": "gdc7dc592af0",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "Indian",
+      500,
+      510,
+      290,
+      580
+     ],
+     [
+      "BOB",
+      150,
+      260,
+      550,
+      490
+     ],
+     [
+      "Canara",
+      460,
+      120,
+      300,
+      210
+     ],
+     [
+      "Union",
+      360,
+      310,
+      430,
+      300
+     ],
+     [
+      "SBI",
+      260,
+      280,
+      490,
+      520
+     ]
+    ]
+   }
+  },
+  "answer": 0,
+  "explanation": "BOB: 150 + 260 + 550 + 490 = 1450."
  },
  {
   "id": "q603b93c5407",
@@ -1874,6 +3683,207 @@
   },
   "answer": 2,
   "explanation": "2022: 490; 2025: 140.\nChange = -350.\n% change = -350/490 × 100 = -71.43%."
+ },
+ {
+  "id": "q6154ff5dfca",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "medium",
+  "question": "What is the total amount disbursed by SBI over all the years shown (₹ crore)?",
+  "options": [
+   "1730",
+   "1384",
+   "2162",
+   "1990"
+  ],
+  "group": {
+   "id": "g06d15b4c381",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "BOB",
+      500,
+      360,
+      470,
+      270
+     ],
+     [
+      "Canara",
+      580,
+      480,
+      510,
+      370
+     ],
+     [
+      "PNB",
+      180,
+      590,
+      180,
+      280
+     ],
+     [
+      "SBI",
+      560,
+      230,
+      370,
+      570
+     ],
+     [
+      "Union",
+      520,
+      260,
+      480,
+      460
+     ]
+    ]
+   }
+  },
+  "answer": 0,
+  "explanation": "SBI: 560 + 230 + 370 + 570 = 1730."
+ },
+ {
+  "id": "q6589d3f919c",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "medium",
+  "question": "What is the average disbursement of the five banks in 2023 (₹ crore)?",
+  "options": [
+   "319",
+   "266",
+   "265",
+   "261"
+  ],
+  "group": {
+   "id": "g02208f61637",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "Canara",
+      270,
+      220,
+      470,
+      290
+     ],
+     [
+      "PNB",
+      150,
+      260,
+      100,
+      570
+     ],
+     [
+      "SBI",
+      410,
+      130,
+      120,
+      100
+     ],
+     [
+      "Union",
+      170,
+      240,
+      410,
+      140
+     ],
+     [
+      "Indian",
+      210,
+      480,
+      360,
+      130
+     ]
+    ]
+   }
+  },
+  "answer": 1,
+  "explanation": "2023: 220 + 260 + 130 + 240 + 480 = 1330.\nAverage = 1330/5 = 266."
+ },
+ {
+  "id": "q6854d34c905",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "medium",
+  "question": "What is the average disbursement of the five banks in 2022 (₹ crore)?",
+  "options": [
+   "214",
+   "268",
+   "241",
+   "263"
+  ],
+  "group": {
+   "id": "gf3772d50220",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "Indian",
+      180,
+      240,
+      530,
+      230
+     ],
+     [
+      "PNB",
+      340,
+      430,
+      530,
+      260
+     ],
+     [
+      "Union",
+      340,
+      550,
+      170,
+      370
+     ],
+     [
+      "Canara",
+      300,
+      120,
+      140,
+      400
+     ],
+     [
+      "BOB",
+      180,
+      220,
+      470,
+      240
+     ]
+    ]
+   }
+  },
+  "answer": 1,
+  "explanation": "2022: 180 + 340 + 340 + 300 + 180 = 1340.\nAverage = 1340/5 = 268."
  },
  {
   "id": "q6c136489e6d",
@@ -2144,6 +4154,140 @@
   "explanation": "2023: 370 + 510 + 240 + 180 + 100 = 1400.\nAverage = 1400/5 = 280."
  },
  {
+  "id": "q6ea2b3d9176",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "medium",
+  "question": "Which bank disbursed the most in total over all the years shown?",
+  "options": [
+   "SBI",
+   "Union",
+   "PNB",
+   "Canara"
+  ],
+  "group": {
+   "id": "g3e209dc1e31",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "Canara",
+      390,
+      310,
+      380,
+      180
+     ],
+     [
+      "Union",
+      450,
+      240,
+      150,
+      160
+     ],
+     [
+      "SBI",
+      530,
+      470,
+      330,
+      510
+     ],
+     [
+      "Indian",
+      330,
+      150,
+      380,
+      130
+     ],
+     [
+      "PNB",
+      180,
+      480,
+      560,
+      100
+     ]
+    ]
+   }
+  },
+  "answer": 0,
+  "explanation": "Totals: Canara 1260, Union 1000, SBI 1840, Indian 990, PNB 1320.\nHighest: SBI (1840)."
+ },
+ {
+  "id": "q6f5433cc625",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "medium",
+  "question": "What is the total amount disbursed by SBI over all the years shown (₹ crore)?",
+  "options": [
+   "1242",
+   "1116",
+   "1240",
+   "992"
+  ],
+  "group": {
+   "id": "g3826abd7f54",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "SBI",
+      360,
+      170,
+      410,
+      300
+     ],
+     [
+      "BOB",
+      260,
+      450,
+      190,
+      130
+     ],
+     [
+      "Canara",
+      140,
+      310,
+      250,
+      590
+     ],
+     [
+      "Indian",
+      350,
+      200,
+      150,
+      270
+     ],
+     [
+      "Union",
+      430,
+      340,
+      380,
+      200
+     ]
+    ]
+   }
+  },
+  "answer": 2,
+  "explanation": "SBI: 360 + 170 + 410 + 300 = 1240."
+ },
+ {
   "id": "q707badcda63",
   "subject": "quant",
   "topic": "data-interpretation",
@@ -2211,6 +4355,207 @@
   "explanation": "2023: Indian = 130, SBI = 240.\n130:240, divide by 10: 13:24."
  },
  {
+  "id": "q70b36fbff21",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "medium",
+  "question": "What is the average disbursement of the five banks in 2025 (₹ crore)?",
+  "options": [
+   "347",
+   "346",
+   "260",
+   "336"
+  ],
+  "group": {
+   "id": "gc59ca10f4fb",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "Union",
+      150,
+      410,
+      390,
+      300
+     ],
+     [
+      "Indian",
+      380,
+      550,
+      280,
+      500
+     ],
+     [
+      "BOB",
+      450,
+      520,
+      410,
+      220
+     ],
+     [
+      "Canara",
+      560,
+      330,
+      390,
+      390
+     ],
+     [
+      "PNB",
+      480,
+      490,
+      310,
+      320
+     ]
+    ]
+   }
+  },
+  "answer": 1,
+  "explanation": "2025: 300 + 500 + 220 + 390 + 320 = 1730.\nAverage = 1730/5 = 346."
+ },
+ {
+  "id": "q716a4fa5a9a",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "medium",
+  "question": "What is the total amount disbursed by BOB over all the years shown (₹ crore)?",
+  "options": [
+   "1800",
+   "1810",
+   "1790",
+   "1799"
+  ],
+  "group": {
+   "id": "gd42b6f57307",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "Indian",
+      190,
+      580,
+      170,
+      530
+     ],
+     [
+      "SBI",
+      480,
+      300,
+      210,
+      470
+     ],
+     [
+      "Canara",
+      430,
+      290,
+      140,
+      520
+     ],
+     [
+      "BOB",
+      270,
+      490,
+      540,
+      500
+     ],
+     [
+      "Union",
+      270,
+      210,
+      440,
+      420
+     ]
+    ]
+   }
+  },
+  "answer": 0,
+  "explanation": "BOB: 270 + 490 + 540 + 500 = 1800."
+ },
+ {
+  "id": "q71ca450633d",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "medium",
+  "question": "What is the ratio of Canara's disbursement to Indian's in 2025?",
+  "options": [
+   "4:7",
+   "7:4",
+   "28:17",
+   "27:16"
+  ],
+  "group": {
+   "id": "gfb0941c7297",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "Canara",
+      210,
+      470,
+      150,
+      280
+     ],
+     [
+      "BOB",
+      360,
+      320,
+      230,
+      300
+     ],
+     [
+      "Union",
+      500,
+      120,
+      500,
+      150
+     ],
+     [
+      "SBI",
+      170,
+      480,
+      510,
+      570
+     ],
+     [
+      "Indian",
+      340,
+      240,
+      140,
+      160
+     ]
+    ]
+   }
+  },
+  "answer": 1,
+  "explanation": "2025: Canara = 280, Indian = 160.\n280:160, divide by 40: 7:4."
+ },
+ {
   "id": "q75bc4871d24",
   "subject": "quant",
   "topic": "data-interpretation",
@@ -2276,6 +4621,140 @@
   },
   "answer": 3,
   "explanation": "2025: 370 + 590 + 310 + 440 + 540 = 2250.\nAverage = 2250/5 = 450."
+ },
+ {
+  "id": "q76253327e03",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "medium",
+  "question": "What is the ratio of SBI's disbursement to Indian's in 2023?",
+  "options": [
+   "5:23",
+   "46:11",
+   "9:2",
+   "23:5"
+  ],
+  "group": {
+   "id": "gab8a18769b1",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "BOB",
+      440,
+      450,
+      360,
+      570
+     ],
+     [
+      "SBI",
+      450,
+      460,
+      360,
+      570
+     ],
+     [
+      "Indian",
+      500,
+      100,
+      390,
+      250
+     ],
+     [
+      "Union",
+      490,
+      550,
+      420,
+      420
+     ],
+     [
+      "Canara",
+      480,
+      560,
+      590,
+      470
+     ]
+    ]
+   }
+  },
+  "answer": 3,
+  "explanation": "2023: SBI = 460, Indian = 100.\n460:100, divide by 20: 23:5."
+ },
+ {
+  "id": "q7820a029c75",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "medium",
+  "question": "What is the average disbursement of the five banks in 2022 (₹ crore)?",
+  "options": [
+   "294",
+   "329",
+   "432",
+   "346"
+  ],
+  "group": {
+   "id": "gdc7dc592af0",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "Indian",
+      500,
+      510,
+      290,
+      580
+     ],
+     [
+      "BOB",
+      150,
+      260,
+      550,
+      490
+     ],
+     [
+      "Canara",
+      460,
+      120,
+      300,
+      210
+     ],
+     [
+      "Union",
+      360,
+      310,
+      430,
+      300
+     ],
+     [
+      "SBI",
+      260,
+      280,
+      490,
+      520
+     ]
+    ]
+   }
+  },
+  "answer": 3,
+  "explanation": "2022: 500 + 150 + 460 + 360 + 260 = 1730.\nAverage = 1730/5 = 346."
  },
  {
   "id": "q7866509e043",
@@ -2412,6 +4891,73 @@
   "explanation": "2022: 170; 2025: 220.\nChange = 50.\n% change = 50/170 × 100 = 29.41%."
  },
  {
+  "id": "q79d7b2e6f96",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "medium",
+  "question": "Which bank disbursed the most in total over all the years shown?",
+  "options": [
+   "Union",
+   "Indian",
+   "Canara",
+   "PNB"
+  ],
+  "group": {
+   "id": "gca39bf8792e",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "SBI",
+      310,
+      130,
+      130,
+      450
+     ],
+     [
+      "Canara",
+      510,
+      150,
+      310,
+      310
+     ],
+     [
+      "PNB",
+      250,
+      300,
+      160,
+      400
+     ],
+     [
+      "Indian",
+      270,
+      410,
+      210,
+      440
+     ],
+     [
+      "Union",
+      390,
+      230,
+      580,
+      390
+     ]
+    ]
+   }
+  },
+  "answer": 0,
+  "explanation": "Totals: SBI 1020, Canara 1280, PNB 1110, Indian 1330, Union 1590.\nHighest: Union (1590)."
+ },
+ {
   "id": "q7c6a53ade9f",
   "subject": "quant",
   "topic": "data-interpretation",
@@ -2479,6 +5025,140 @@
   "explanation": "Totals: BOB 1150, PNB 1110, SBI 1120, Union 1540, Indian 1550.\nHighest: Indian (1550)."
  },
  {
+  "id": "q8057d75e6fb",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "medium",
+  "question": "By what percent did Canara's disbursement change from 2022 to 2025? (Negative means a fall.)",
+  "options": [
+   "18.93%",
+   "23.93%",
+   "20.93%",
+   "15.7%"
+  ],
+  "group": {
+   "id": "gd42b6f57307",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "Indian",
+      190,
+      580,
+      170,
+      530
+     ],
+     [
+      "SBI",
+      480,
+      300,
+      210,
+      470
+     ],
+     [
+      "Canara",
+      430,
+      290,
+      140,
+      520
+     ],
+     [
+      "BOB",
+      270,
+      490,
+      540,
+      500
+     ],
+     [
+      "Union",
+      270,
+      210,
+      440,
+      420
+     ]
+    ]
+   }
+  },
+  "answer": 2,
+  "explanation": "2022: 430; 2025: 520.\nChange = 90.\n% change = 90/430 × 100 = 20.93%."
+ },
+ {
+  "id": "q8232d640e59",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "medium",
+  "question": "What is the total amount disbursed by BOB over all the years shown (₹ crore)?",
+  "options": [
+   "1470",
+   "1471",
+   "1467",
+   "1480"
+  ],
+  "group": {
+   "id": "gba1d81f59d5",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "SBI",
+      290,
+      430,
+      540,
+      490
+     ],
+     [
+      "Union",
+      120,
+      440,
+      340,
+      440
+     ],
+     [
+      "Indian",
+      580,
+      490,
+      190,
+      150
+     ],
+     [
+      "BOB",
+      280,
+      520,
+      330,
+      340
+     ],
+     [
+      "PNB",
+      260,
+      190,
+      250,
+      340
+     ]
+    ]
+   }
+  },
+  "answer": 0,
+  "explanation": "BOB: 280 + 520 + 330 + 340 = 1470."
+ },
+ {
   "id": "q824cab5ec96",
   "subject": "quant",
   "topic": "data-interpretation",
@@ -2544,6 +5224,140 @@
   },
   "answer": 1,
   "explanation": "2022: 380 + 360 + 440 + 580 + 490 = 2250.\nAverage = 2250/5 = 450."
+ },
+ {
+  "id": "q8390f1a48dc",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "medium",
+  "question": "By what percent did Union's disbursement change from 2022 to 2025? (Negative means a fall.)",
+  "options": [
+   "8.82%",
+   "6.82%",
+   "13.82%",
+   "7.06%"
+  ],
+  "group": {
+   "id": "gf3772d50220",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "Indian",
+      180,
+      240,
+      530,
+      230
+     ],
+     [
+      "PNB",
+      340,
+      430,
+      530,
+      260
+     ],
+     [
+      "Union",
+      340,
+      550,
+      170,
+      370
+     ],
+     [
+      "Canara",
+      300,
+      120,
+      140,
+      400
+     ],
+     [
+      "BOB",
+      180,
+      220,
+      470,
+      240
+     ]
+    ]
+   }
+  },
+  "answer": 0,
+  "explanation": "2022: 340; 2025: 370.\nChange = 30.\n% change = 30/340 × 100 = 8.82%."
+ },
+ {
+  "id": "q85162fa61da",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "medium",
+  "question": "What is the average disbursement of the five banks in 2025 (₹ crore)?",
+  "options": [
+   "347",
+   "282",
+   "440",
+   "352"
+  ],
+  "group": {
+   "id": "gba1d81f59d5",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "SBI",
+      290,
+      430,
+      540,
+      490
+     ],
+     [
+      "Union",
+      120,
+      440,
+      340,
+      440
+     ],
+     [
+      "Indian",
+      580,
+      490,
+      190,
+      150
+     ],
+     [
+      "BOB",
+      280,
+      520,
+      330,
+      340
+     ],
+     [
+      "PNB",
+      260,
+      190,
+      250,
+      340
+     ]
+    ]
+   }
+  },
+  "answer": 3,
+  "explanation": "2025: 490 + 440 + 150 + 340 + 340 = 1760.\nAverage = 1760/5 = 352."
  },
  {
   "id": "q858ab8b8a18",
@@ -2678,6 +5492,140 @@
   },
   "answer": 2,
   "explanation": "2022: 160; 2025: 370.\nChange = 210.\n% change = 210/160 × 100 = 131.25%."
+ },
+ {
+  "id": "q8bd6aa5e1f1",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "medium",
+  "question": "By what percent did Indian's disbursement change from 2022 to 2025? (Negative means a fall.)",
+  "options": [
+   "-47.94%",
+   "-42.35%",
+   "-52.94%",
+   "-39.7%"
+  ],
+  "group": {
+   "id": "gfb0941c7297",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "Canara",
+      210,
+      470,
+      150,
+      280
+     ],
+     [
+      "BOB",
+      360,
+      320,
+      230,
+      300
+     ],
+     [
+      "Union",
+      500,
+      120,
+      500,
+      150
+     ],
+     [
+      "SBI",
+      170,
+      480,
+      510,
+      570
+     ],
+     [
+      "Indian",
+      340,
+      240,
+      140,
+      160
+     ]
+    ]
+   }
+  },
+  "answer": 2,
+  "explanation": "2022: 340; 2025: 160.\nChange = -180.\n% change = -180/340 × 100 = -52.94%."
+ },
+ {
+  "id": "q8dace1f2e73",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "medium",
+  "question": "What is the average disbursement of the five banks in 2022 (₹ crore)?",
+  "options": [
+   "377",
+   "361",
+   "410",
+   "328"
+  ],
+  "group": {
+   "id": "gd42b6f57307",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "Indian",
+      190,
+      580,
+      170,
+      530
+     ],
+     [
+      "SBI",
+      480,
+      300,
+      210,
+      470
+     ],
+     [
+      "Canara",
+      430,
+      290,
+      140,
+      520
+     ],
+     [
+      "BOB",
+      270,
+      490,
+      540,
+      500
+     ],
+     [
+      "Union",
+      270,
+      210,
+      440,
+      420
+     ]
+    ]
+   }
+  },
+  "answer": 3,
+  "explanation": "2022: 190 + 480 + 430 + 270 + 270 = 1640.\nAverage = 1640/5 = 328."
  },
  {
   "id": "q8e16865a65b",
@@ -2948,6 +5896,73 @@
   "explanation": "2024: 200 + 550 + 420 + 430 + 350 = 1950.\nAverage = 1950/5 = 390."
  },
  {
+  "id": "q96617ba4de0",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "medium",
+  "question": "Which bank disbursed the most in total over all the years shown?",
+  "options": [
+   "SBI",
+   "PNB",
+   "Canara",
+   "Indian"
+  ],
+  "group": {
+   "id": "g02208f61637",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "Canara",
+      270,
+      220,
+      470,
+      290
+     ],
+     [
+      "PNB",
+      150,
+      260,
+      100,
+      570
+     ],
+     [
+      "SBI",
+      410,
+      130,
+      120,
+      100
+     ],
+     [
+      "Union",
+      170,
+      240,
+      410,
+      140
+     ],
+     [
+      "Indian",
+      210,
+      480,
+      360,
+      130
+     ]
+    ]
+   }
+  },
+  "answer": 2,
+  "explanation": "Totals: Canara 1250, PNB 1080, SBI 760, Union 960, Indian 1180.\nHighest: Canara (1250)."
+ },
+ {
   "id": "q96b90d746fe",
   "subject": "quant",
   "topic": "data-interpretation",
@@ -3015,6 +6030,207 @@
   "explanation": "Totals: PNB 1950, SBI 1110, Indian 1780, BOB 1050, Canara 1450.\nHighest: PNB (1950)."
  },
  {
+  "id": "q97fe669addd",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "medium",
+  "question": "What is the total amount disbursed by SBI over all the years shown (₹ crore)?",
+  "options": [
+   "1932",
+   "1839",
+   "1840",
+   "1845"
+  ],
+  "group": {
+   "id": "gab8a18769b1",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "BOB",
+      440,
+      450,
+      360,
+      570
+     ],
+     [
+      "SBI",
+      450,
+      460,
+      360,
+      570
+     ],
+     [
+      "Indian",
+      500,
+      100,
+      390,
+      250
+     ],
+     [
+      "Union",
+      490,
+      550,
+      420,
+      420
+     ],
+     [
+      "Canara",
+      480,
+      560,
+      590,
+      470
+     ]
+    ]
+   }
+  },
+  "answer": 2,
+  "explanation": "SBI: 450 + 460 + 360 + 570 = 1840."
+ },
+ {
+  "id": "q9900536729b",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "medium",
+  "question": "What is the ratio of PNB's disbursement to Union's in 2024?",
+  "options": [
+   "21:55",
+   "11:28",
+   "23:55",
+   "2:5"
+  ],
+  "group": {
+   "id": "g1d4d64fb926",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "BOB",
+      350,
+      220,
+      250,
+      510
+     ],
+     [
+      "Union",
+      110,
+      450,
+      550,
+      160
+     ],
+     [
+      "SBI",
+      530,
+      140,
+      520,
+      200
+     ],
+     [
+      "Indian",
+      590,
+      550,
+      550,
+      130
+     ],
+     [
+      "PNB",
+      160,
+      540,
+      220,
+      280
+     ]
+    ]
+   }
+  },
+  "answer": 3,
+  "explanation": "2024: PNB = 220, Union = 550.\n220:550, divide by 110: 2:5."
+ },
+ {
+  "id": "q9d5f794ed72",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "medium",
+  "question": "What is the ratio of Union's disbursement to Canara's in 2023?",
+  "options": [
+   "5:9",
+   "26:45",
+   "13:23",
+   "3:5"
+  ],
+  "group": {
+   "id": "g15714e4a9df",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "Union",
+      420,
+      260,
+      240,
+      170
+     ],
+     [
+      "SBI",
+      190,
+      420,
+      420,
+      550
+     ],
+     [
+      "PNB",
+      490,
+      580,
+      560,
+      100
+     ],
+     [
+      "Canara",
+      140,
+      450,
+      550,
+      340
+     ],
+     [
+      "Indian",
+      120,
+      420,
+      460,
+      370
+     ]
+    ]
+   }
+  },
+  "answer": 1,
+  "explanation": "2023: Union = 260, Canara = 450.\n260:450, divide by 10: 26:45."
+ },
+ {
   "id": "qa000ded072a",
   "subject": "quant",
   "topic": "data-interpretation",
@@ -3080,6 +6296,73 @@
   },
   "answer": 3,
   "explanation": "2025: 170 + 400 + 250 + 370 + 260 = 1450.\nAverage = 1450/5 = 290."
+ },
+ {
+  "id": "qa136baded76",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "medium",
+  "question": "By what percent did Indian's disbursement change from 2022 to 2025? (Negative means a fall.)",
+  "options": [
+   "-22.86%",
+   "-27.86%",
+   "-25.86%",
+   "-18.29%"
+  ],
+  "group": {
+   "id": "g3826abd7f54",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "SBI",
+      360,
+      170,
+      410,
+      300
+     ],
+     [
+      "BOB",
+      260,
+      450,
+      190,
+      130
+     ],
+     [
+      "Canara",
+      140,
+      310,
+      250,
+      590
+     ],
+     [
+      "Indian",
+      350,
+      200,
+      150,
+      270
+     ],
+     [
+      "Union",
+      430,
+      340,
+      380,
+      200
+     ]
+    ]
+   }
+  },
+  "answer": 0,
+  "explanation": "2022: 350; 2025: 270.\nChange = -80.\n% change = -80/350 × 100 = -22.86%."
  },
  {
   "id": "qa3d883fcd19",
@@ -3417,6 +6700,73 @@
   "explanation": "2022: 360; 2025: 140.\nChange = -220.\n% change = -220/360 × 100 = -61.11%."
  },
  {
+  "id": "qaa7e951c408",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "medium",
+  "question": "Which bank disbursed the most in total over all the years shown?",
+  "options": [
+   "Indian",
+   "Canara",
+   "SBI",
+   "BOB"
+  ],
+  "group": {
+   "id": "gd0d871cb509",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "SBI",
+      570,
+      370,
+      450,
+      440
+     ],
+     [
+      "Canara",
+      210,
+      590,
+      370,
+      520
+     ],
+     [
+      "BOB",
+      490,
+      490,
+      490,
+      270
+     ],
+     [
+      "Indian",
+      240,
+      180,
+      480,
+      440
+     ],
+     [
+      "PNB",
+      290,
+      380,
+      170,
+      310
+     ]
+    ]
+   }
+  },
+  "answer": 2,
+  "explanation": "Totals: SBI 1830, Canara 1690, BOB 1740, Indian 1340, PNB 1150.\nHighest: SBI (1830)."
+ },
+ {
   "id": "qaaf184c8401",
   "subject": "quant",
   "topic": "data-interpretation",
@@ -3484,6 +6834,73 @@
   "explanation": "Canara: 400 + 150 + 320 + 580 = 1450."
  },
  {
+  "id": "qab4129a0926",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "medium",
+  "question": "What is the average disbursement of the five banks in 2023 (₹ crore)?",
+  "options": [
+   "469",
+   "429",
+   "639",
+   "426"
+  ],
+  "group": {
+   "id": "g15714e4a9df",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "Union",
+      420,
+      260,
+      240,
+      170
+     ],
+     [
+      "SBI",
+      190,
+      420,
+      420,
+      550
+     ],
+     [
+      "PNB",
+      490,
+      580,
+      560,
+      100
+     ],
+     [
+      "Canara",
+      140,
+      450,
+      550,
+      340
+     ],
+     [
+      "Indian",
+      120,
+      420,
+      460,
+      370
+     ]
+    ]
+   }
+  },
+  "answer": 3,
+  "explanation": "2023: 260 + 420 + 580 + 450 + 420 = 2130.\nAverage = 2130/5 = 426."
+ },
+ {
   "id": "qab73db8cdf9",
   "subject": "quant",
   "topic": "data-interpretation",
@@ -3549,6 +6966,73 @@
   },
   "answer": 0,
   "explanation": "2022: 340; 2025: 360.\nChange = 20.\n% change = 20/340 × 100 = 5.88%."
+ },
+ {
+  "id": "qabc40ca8a87",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "medium",
+  "question": "What is the ratio of SBI's disbursement to Indian's in 2022?",
+  "options": [
+   "35:36",
+   "1:1",
+   "37:35",
+   "36:35"
+  ],
+  "group": {
+   "id": "g3826abd7f54",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "SBI",
+      360,
+      170,
+      410,
+      300
+     ],
+     [
+      "BOB",
+      260,
+      450,
+      190,
+      130
+     ],
+     [
+      "Canara",
+      140,
+      310,
+      250,
+      590
+     ],
+     [
+      "Indian",
+      350,
+      200,
+      150,
+      270
+     ],
+     [
+      "Union",
+      430,
+      340,
+      380,
+      200
+     ]
+    ]
+   }
+  },
+  "answer": 3,
+  "explanation": "2022: SBI = 360, Indian = 350.\n360:350, divide by 10: 36:35."
  },
  {
   "id": "qadc942341b0",
@@ -3685,6 +7169,73 @@
   "explanation": "2025: BOB = 440, Union = 370.\n440:370, divide by 10: 44:37."
  },
  {
+  "id": "qb47e280f4bf",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "medium",
+  "question": "What is the ratio of BOB's disbursement to Union's in 2022?",
+  "options": [
+   "1:2",
+   "18:35",
+   "19:34",
+   "9:17"
+  ],
+  "group": {
+   "id": "gf3772d50220",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "Indian",
+      180,
+      240,
+      530,
+      230
+     ],
+     [
+      "PNB",
+      340,
+      430,
+      530,
+      260
+     ],
+     [
+      "Union",
+      340,
+      550,
+      170,
+      370
+     ],
+     [
+      "Canara",
+      300,
+      120,
+      140,
+      400
+     ],
+     [
+      "BOB",
+      180,
+      220,
+      470,
+      240
+     ]
+    ]
+   }
+  },
+  "answer": 3,
+  "explanation": "2022: BOB = 180, Union = 340.\n180:340, divide by 20: 9:17."
+ },
+ {
   "id": "qb55902e0b53",
   "subject": "quant",
   "topic": "data-interpretation",
@@ -3752,6 +7303,73 @@
   "explanation": "Totals: PNB 1250, BOB 960, Indian 1500, SBI 1180, Canara 1010.\nHighest: Indian (1500)."
  },
  {
+  "id": "qb68f5a133b3",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "medium",
+  "question": "Which bank disbursed the most in total over all the years shown?",
+  "options": [
+   "SBI",
+   "BOB",
+   "Indian",
+   "Union"
+  ],
+  "group": {
+   "id": "gba1d81f59d5",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "SBI",
+      290,
+      430,
+      540,
+      490
+     ],
+     [
+      "Union",
+      120,
+      440,
+      340,
+      440
+     ],
+     [
+      "Indian",
+      580,
+      490,
+      190,
+      150
+     ],
+     [
+      "BOB",
+      280,
+      520,
+      330,
+      340
+     ],
+     [
+      "PNB",
+      260,
+      190,
+      250,
+      340
+     ]
+    ]
+   }
+  },
+  "answer": 0,
+  "explanation": "Totals: SBI 1750, Union 1340, Indian 1410, BOB 1470, PNB 1040.\nHighest: SBI (1750)."
+ },
+ {
   "id": "qb6f417ccaff",
   "subject": "quant",
   "topic": "data-interpretation",
@@ -3817,6 +7435,207 @@
   },
   "answer": 3,
   "explanation": "2022: 380; 2025: 400.\nChange = 20.\n% change = 20/380 × 100 = 5.26%."
+ },
+ {
+  "id": "qb70f114dc2d",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "medium",
+  "question": "What is the total amount disbursed by Indian over all the years shown (₹ crore)?",
+  "options": [
+   "1330",
+   "1662",
+   "1264",
+   "1328"
+  ],
+  "group": {
+   "id": "gca39bf8792e",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "SBI",
+      310,
+      130,
+      130,
+      450
+     ],
+     [
+      "Canara",
+      510,
+      150,
+      310,
+      310
+     ],
+     [
+      "PNB",
+      250,
+      300,
+      160,
+      400
+     ],
+     [
+      "Indian",
+      270,
+      410,
+      210,
+      440
+     ],
+     [
+      "Union",
+      390,
+      230,
+      580,
+      390
+     ]
+    ]
+   }
+  },
+  "answer": 0,
+  "explanation": "Indian: 270 + 410 + 210 + 440 = 1330."
+ },
+ {
+  "id": "qba581d1b10a",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "medium",
+  "question": "What is the average disbursement of the five banks in 2024 (₹ crore)?",
+  "options": [
+   "288",
+   "378",
+   "432",
+   "360"
+  ],
+  "group": {
+   "id": "g3e209dc1e31",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "Canara",
+      390,
+      310,
+      380,
+      180
+     ],
+     [
+      "Union",
+      450,
+      240,
+      150,
+      160
+     ],
+     [
+      "SBI",
+      530,
+      470,
+      330,
+      510
+     ],
+     [
+      "Indian",
+      330,
+      150,
+      380,
+      130
+     ],
+     [
+      "PNB",
+      180,
+      480,
+      560,
+      100
+     ]
+    ]
+   }
+  },
+  "answer": 3,
+  "explanation": "2024: 380 + 150 + 330 + 380 + 560 = 1800.\nAverage = 1800/5 = 360."
+ },
+ {
+  "id": "qba905af8ef2",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "medium",
+  "question": "What is the ratio of BOB's disbursement to SBI's in 2022?",
+  "options": [
+   "7:13",
+   "15:26",
+   "5:9",
+   "8:13"
+  ],
+  "group": {
+   "id": "gdc7dc592af0",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "Indian",
+      500,
+      510,
+      290,
+      580
+     ],
+     [
+      "BOB",
+      150,
+      260,
+      550,
+      490
+     ],
+     [
+      "Canara",
+      460,
+      120,
+      300,
+      210
+     ],
+     [
+      "Union",
+      360,
+      310,
+      430,
+      300
+     ],
+     [
+      "SBI",
+      260,
+      280,
+      490,
+      520
+     ]
+    ]
+   }
+  },
+  "answer": 1,
+  "explanation": "2022: BOB = 150, SBI = 260.\n150:260, divide by 10: 15:26."
  },
  {
   "id": "qbbbd6a1ba73",
@@ -4221,6 +8040,73 @@
   "explanation": "2023: 130 + 490 + 390 + 240 + 100 = 1350.\nAverage = 1350/5 = 270."
  },
  {
+  "id": "qc62fecc5d58",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "medium",
+  "question": "Which bank disbursed the most in total over all the years shown?",
+  "options": [
+   "BOB",
+   "Canara",
+   "Indian",
+   "SBI"
+  ],
+  "group": {
+   "id": "gd42b6f57307",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "Indian",
+      190,
+      580,
+      170,
+      530
+     ],
+     [
+      "SBI",
+      480,
+      300,
+      210,
+      470
+     ],
+     [
+      "Canara",
+      430,
+      290,
+      140,
+      520
+     ],
+     [
+      "BOB",
+      270,
+      490,
+      540,
+      500
+     ],
+     [
+      "Union",
+      270,
+      210,
+      440,
+      420
+     ]
+    ]
+   }
+  },
+  "answer": 0,
+  "explanation": "Totals: Indian 1470, SBI 1460, Canara 1380, BOB 1800, Union 1340.\nHighest: BOB (1800)."
+ },
+ {
   "id": "qc91ef6e8943",
   "subject": "quant",
   "topic": "data-interpretation",
@@ -4286,6 +8172,274 @@
   },
   "answer": 1,
   "explanation": "2022: 510; 2025: 430.\nChange = -80.\n% change = -80/510 × 100 = -15.69%."
+ },
+ {
+  "id": "qcbf02744d02",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "medium",
+  "question": "What is the ratio of Indian's disbursement to Canara's in 2023?",
+  "options": [
+   "15:41",
+   "41:15",
+   "41:16",
+   "8:3"
+  ],
+  "group": {
+   "id": "gca39bf8792e",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "SBI",
+      310,
+      130,
+      130,
+      450
+     ],
+     [
+      "Canara",
+      510,
+      150,
+      310,
+      310
+     ],
+     [
+      "PNB",
+      250,
+      300,
+      160,
+      400
+     ],
+     [
+      "Indian",
+      270,
+      410,
+      210,
+      440
+     ],
+     [
+      "Union",
+      390,
+      230,
+      580,
+      390
+     ]
+    ]
+   }
+  },
+  "answer": 1,
+  "explanation": "2023: Indian = 410, Canara = 150.\n410:150, divide by 10: 41:15."
+ },
+ {
+  "id": "qccdcff61bee",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "medium",
+  "question": "What is the ratio of BOB's disbursement to Canara's in 2023?",
+  "options": [
+   "48:59",
+   "49:60",
+   "50:59",
+   "49:59"
+  ],
+  "group": {
+   "id": "gd0d871cb509",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "SBI",
+      570,
+      370,
+      450,
+      440
+     ],
+     [
+      "Canara",
+      210,
+      590,
+      370,
+      520
+     ],
+     [
+      "BOB",
+      490,
+      490,
+      490,
+      270
+     ],
+     [
+      "Indian",
+      240,
+      180,
+      480,
+      440
+     ],
+     [
+      "PNB",
+      290,
+      380,
+      170,
+      310
+     ]
+    ]
+   }
+  },
+  "answer": 3,
+  "explanation": "2023: BOB = 490, Canara = 590.\n490:590, divide by 10: 49:59."
+ },
+ {
+  "id": "qcda9f1c39ee",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "medium",
+  "question": "What is the total amount disbursed by Union over all the years shown (₹ crore)?",
+  "options": [
+   "1090",
+   "1308",
+   "1091",
+   "872"
+  ],
+  "group": {
+   "id": "g15714e4a9df",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "Union",
+      420,
+      260,
+      240,
+      170
+     ],
+     [
+      "SBI",
+      190,
+      420,
+      420,
+      550
+     ],
+     [
+      "PNB",
+      490,
+      580,
+      560,
+      100
+     ],
+     [
+      "Canara",
+      140,
+      450,
+      550,
+      340
+     ],
+     [
+      "Indian",
+      120,
+      420,
+      460,
+      370
+     ]
+    ]
+   }
+  },
+  "answer": 0,
+  "explanation": "Union: 420 + 260 + 240 + 170 = 1090."
+ },
+ {
+  "id": "qd0070c29d93",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "medium",
+  "question": "What is the average disbursement of the five banks in 2022 (₹ crore)?",
+  "options": [
+   "445",
+   "702",
+   "467",
+   "468"
+  ],
+  "group": {
+   "id": "g06d15b4c381",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "BOB",
+      500,
+      360,
+      470,
+      270
+     ],
+     [
+      "Canara",
+      580,
+      480,
+      510,
+      370
+     ],
+     [
+      "PNB",
+      180,
+      590,
+      180,
+      280
+     ],
+     [
+      "SBI",
+      560,
+      230,
+      370,
+      570
+     ],
+     [
+      "Union",
+      520,
+      260,
+      480,
+      460
+     ]
+    ]
+   }
+  },
+  "answer": 3,
+  "explanation": "2022: 500 + 580 + 180 + 560 + 520 = 2340.\nAverage = 2340/5 = 468."
  },
  {
   "id": "qd03c87fc7f1",
@@ -4487,6 +8641,73 @@
   },
   "answer": 2,
   "explanation": "2025: Indian = 490, PNB = 460.\n490:460, divide by 10: 49:46."
+ },
+ {
+  "id": "qd4fb6e8474f",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "medium",
+  "question": "What is the total amount disbursed by BOB over all the years shown (₹ crore)?",
+  "options": [
+   "1739",
+   "1737",
+   "1740",
+   "1730"
+  ],
+  "group": {
+   "id": "gd0d871cb509",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "SBI",
+      570,
+      370,
+      450,
+      440
+     ],
+     [
+      "Canara",
+      210,
+      590,
+      370,
+      520
+     ],
+     [
+      "BOB",
+      490,
+      490,
+      490,
+      270
+     ],
+     [
+      "Indian",
+      240,
+      180,
+      480,
+      440
+     ],
+     [
+      "PNB",
+      290,
+      380,
+      170,
+      310
+     ]
+    ]
+   }
+  },
+  "answer": 2,
+  "explanation": "BOB: 490 + 490 + 490 + 270 = 1740."
  },
  {
   "id": "qd748e6382e2",
@@ -4824,6 +9045,475 @@
   "explanation": "Totals: Indian 1320, BOB 1570, Canara 1220, PNB 1250, SBI 940.\nHighest: BOB (1570)."
  },
  {
+  "id": "qdf90266ca96",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "medium",
+  "question": "What is the average disbursement of the five banks in 2022 (₹ crore)?",
+  "options": [
+   "303",
+   "308",
+   "370",
+   "293"
+  ],
+  "group": {
+   "id": "g3826abd7f54",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "SBI",
+      360,
+      170,
+      410,
+      300
+     ],
+     [
+      "BOB",
+      260,
+      450,
+      190,
+      130
+     ],
+     [
+      "Canara",
+      140,
+      310,
+      250,
+      590
+     ],
+     [
+      "Indian",
+      350,
+      200,
+      150,
+      270
+     ],
+     [
+      "Union",
+      430,
+      340,
+      380,
+      200
+     ]
+    ]
+   }
+  },
+  "answer": 1,
+  "explanation": "2022: 360 + 260 + 140 + 350 + 430 = 1540.\nAverage = 1540/5 = 308."
+ },
+ {
+  "id": "qdfb89422a95",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "medium",
+  "question": "What is the total amount disbursed by Canara over all the years shown (₹ crore)?",
+  "options": [
+   "1260",
+   "1008",
+   "1263",
+   "1259"
+  ],
+  "group": {
+   "id": "g3e209dc1e31",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "Canara",
+      390,
+      310,
+      380,
+      180
+     ],
+     [
+      "Union",
+      450,
+      240,
+      150,
+      160
+     ],
+     [
+      "SBI",
+      530,
+      470,
+      330,
+      510
+     ],
+     [
+      "Indian",
+      330,
+      150,
+      380,
+      130
+     ],
+     [
+      "PNB",
+      180,
+      480,
+      560,
+      100
+     ]
+    ]
+   }
+  },
+  "answer": 0,
+  "explanation": "Canara: 390 + 310 + 380 + 180 = 1260."
+ },
+ {
+  "id": "qe376dfb94c6",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "medium",
+  "question": "By what percent did Union's disbursement change from 2022 to 2025? (Negative means a fall.)",
+  "options": [
+   "45.45%",
+   "56.81%",
+   "46.45%",
+   "22.73%"
+  ],
+  "group": {
+   "id": "g1d4d64fb926",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "BOB",
+      350,
+      220,
+      250,
+      510
+     ],
+     [
+      "Union",
+      110,
+      450,
+      550,
+      160
+     ],
+     [
+      "SBI",
+      530,
+      140,
+      520,
+      200
+     ],
+     [
+      "Indian",
+      590,
+      550,
+      550,
+      130
+     ],
+     [
+      "PNB",
+      160,
+      540,
+      220,
+      280
+     ]
+    ]
+   }
+  },
+  "answer": 0,
+  "explanation": "2022: 110; 2025: 160.\nChange = 50.\n% change = 50/110 × 100 = 45.45%."
+ },
+ {
+  "id": "qe4c67df0a64",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "medium",
+  "question": "What is the average disbursement of the five banks in 2023 (₹ crore)?",
+  "options": [
+   "242",
+   "241",
+   "305",
+   "244"
+  ],
+  "group": {
+   "id": "gca39bf8792e",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "SBI",
+      310,
+      130,
+      130,
+      450
+     ],
+     [
+      "Canara",
+      510,
+      150,
+      310,
+      310
+     ],
+     [
+      "PNB",
+      250,
+      300,
+      160,
+      400
+     ],
+     [
+      "Indian",
+      270,
+      410,
+      210,
+      440
+     ],
+     [
+      "Union",
+      390,
+      230,
+      580,
+      390
+     ]
+    ]
+   }
+  },
+  "answer": 3,
+  "explanation": "2023: 130 + 150 + 300 + 410 + 230 = 1220.\nAverage = 1220/5 = 244."
+ },
+ {
+  "id": "qee4f30009c8",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "medium",
+  "question": "Which bank disbursed the most in total over all the years shown?",
+  "options": [
+   "PNB",
+   "Union",
+   "Indian",
+   "Canara"
+  ],
+  "group": {
+   "id": "gc59ca10f4fb",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "Union",
+      150,
+      410,
+      390,
+      300
+     ],
+     [
+      "Indian",
+      380,
+      550,
+      280,
+      500
+     ],
+     [
+      "BOB",
+      450,
+      520,
+      410,
+      220
+     ],
+     [
+      "Canara",
+      560,
+      330,
+      390,
+      390
+     ],
+     [
+      "PNB",
+      480,
+      490,
+      310,
+      320
+     ]
+    ]
+   }
+  },
+  "answer": 2,
+  "explanation": "Totals: Union 1250, Indian 1710, BOB 1600, Canara 1670, PNB 1600.\nHighest: Indian (1710)."
+ },
+ {
+  "id": "qef5a56e4849",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "medium",
+  "question": "Which bank disbursed the most in total over all the years shown?",
+  "options": [
+   "PNB",
+   "Union",
+   "Indian",
+   "SBI"
+  ],
+  "group": {
+   "id": "g1d4d64fb926",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "BOB",
+      350,
+      220,
+      250,
+      510
+     ],
+     [
+      "Union",
+      110,
+      450,
+      550,
+      160
+     ],
+     [
+      "SBI",
+      530,
+      140,
+      520,
+      200
+     ],
+     [
+      "Indian",
+      590,
+      550,
+      550,
+      130
+     ],
+     [
+      "PNB",
+      160,
+      540,
+      220,
+      280
+     ]
+    ]
+   }
+  },
+  "answer": 2,
+  "explanation": "Totals: BOB 1330, Union 1270, SBI 1390, Indian 1820, PNB 1200.\nHighest: Indian (1820)."
+ },
+ {
+  "id": "qf39f44f4315",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "medium",
+  "question": "What is the average disbursement of the five banks in 2023 (₹ crore)?",
+  "options": [
+   "530",
+   "424",
+   "509",
+   "212"
+  ],
+  "group": {
+   "id": "gab8a18769b1",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "BOB",
+      440,
+      450,
+      360,
+      570
+     ],
+     [
+      "SBI",
+      450,
+      460,
+      360,
+      570
+     ],
+     [
+      "Indian",
+      500,
+      100,
+      390,
+      250
+     ],
+     [
+      "Union",
+      490,
+      550,
+      420,
+      420
+     ],
+     [
+      "Canara",
+      480,
+      560,
+      590,
+      470
+     ]
+    ]
+   }
+  },
+  "answer": 1,
+  "explanation": "2023: 450 + 460 + 100 + 550 + 560 = 2120.\nAverage = 2120/5 = 424."
+ },
+ {
   "id": "qf44232a177a",
   "subject": "quant",
   "topic": "data-interpretation",
@@ -4889,6 +9579,140 @@
   },
   "answer": 1,
   "explanation": "SBI: 520 + 580 + 360 + 330 = 1790."
+ },
+ {
+  "id": "qf56f24b69e8",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "medium",
+  "question": "Which bank disbursed the most in total over all the years shown?",
+  "options": [
+   "PNB",
+   "SBI",
+   "Union",
+   "Indian"
+  ],
+  "group": {
+   "id": "g15714e4a9df",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "Union",
+      420,
+      260,
+      240,
+      170
+     ],
+     [
+      "SBI",
+      190,
+      420,
+      420,
+      550
+     ],
+     [
+      "PNB",
+      490,
+      580,
+      560,
+      100
+     ],
+     [
+      "Canara",
+      140,
+      450,
+      550,
+      340
+     ],
+     [
+      "Indian",
+      120,
+      420,
+      460,
+      370
+     ]
+    ]
+   }
+  },
+  "answer": 0,
+  "explanation": "Totals: Union 1090, SBI 1580, PNB 1730, Canara 1480, Indian 1370.\nHighest: PNB (1730)."
+ },
+ {
+  "id": "qf6a48a0a4af",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "medium",
+  "question": "Which bank disbursed the most in total over all the years shown?",
+  "options": [
+   "Canara",
+   "Union",
+   "PNB",
+   "SBI"
+  ],
+  "group": {
+   "id": "g06d15b4c381",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "BOB",
+      500,
+      360,
+      470,
+      270
+     ],
+     [
+      "Canara",
+      580,
+      480,
+      510,
+      370
+     ],
+     [
+      "PNB",
+      180,
+      590,
+      180,
+      280
+     ],
+     [
+      "SBI",
+      560,
+      230,
+      370,
+      570
+     ],
+     [
+      "Union",
+      520,
+      260,
+      480,
+      460
+     ]
+    ]
+   }
+  },
+  "answer": 0,
+  "explanation": "Totals: BOB 1600, Canara 1940, PNB 1230, SBI 1730, Union 1720.\nHighest: Canara (1940)."
  },
  {
   "id": "qf7edfa61b55",
@@ -4958,6 +9782,73 @@
   "explanation": "2022: BOB = 380, SBI = 510.\n380:510, divide by 10: 38:51."
  },
  {
+  "id": "qfa2cdf7b8f7",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "medium",
+  "question": "What is the total amount disbursed by Canara over all the years shown (₹ crore)?",
+  "options": [
+   "938",
+   "1249",
+   "1250",
+   "1000"
+  ],
+  "group": {
+   "id": "g02208f61637",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "Canara",
+      270,
+      220,
+      470,
+      290
+     ],
+     [
+      "PNB",
+      150,
+      260,
+      100,
+      570
+     ],
+     [
+      "SBI",
+      410,
+      130,
+      120,
+      100
+     ],
+     [
+      "Union",
+      170,
+      240,
+      410,
+      140
+     ],
+     [
+      "Indian",
+      210,
+      480,
+      360,
+      130
+     ]
+    ]
+   }
+  },
+  "answer": 2,
+  "explanation": "Canara: 270 + 220 + 470 + 290 = 1250."
+ },
+ {
   "id": "qfc4e5cb3f58",
   "subject": "quant",
   "topic": "data-interpretation",
@@ -5023,6 +9914,140 @@
   },
   "answer": 1,
   "explanation": "2022: SBI = 440, Canara = 490.\n440:490, divide by 10: 44:49."
+ },
+ {
+  "id": "qfe1c403b879",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "medium",
+  "question": "What is the average disbursement of the five banks in 2025 (₹ crore)?",
+  "options": [
+   "321",
+   "302",
+   "248",
+   "292"
+  ],
+  "group": {
+   "id": "gfb0941c7297",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "Canara",
+      210,
+      470,
+      150,
+      280
+     ],
+     [
+      "BOB",
+      360,
+      320,
+      230,
+      300
+     ],
+     [
+      "Union",
+      500,
+      120,
+      500,
+      150
+     ],
+     [
+      "SBI",
+      170,
+      480,
+      510,
+      570
+     ],
+     [
+      "Indian",
+      340,
+      240,
+      140,
+      160
+     ]
+    ]
+   }
+  },
+  "answer": 3,
+  "explanation": "2025: 280 + 300 + 150 + 570 + 160 = 1460.\nAverage = 1460/5 = 292."
+ },
+ {
+  "id": "qfe4325fb9e1",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "medium",
+  "question": "Which bank disbursed the most in total over all the years shown?",
+  "options": [
+   "SBI",
+   "Canara",
+   "Indian",
+   "Union"
+  ],
+  "group": {
+   "id": "gfb0941c7297",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "Canara",
+      210,
+      470,
+      150,
+      280
+     ],
+     [
+      "BOB",
+      360,
+      320,
+      230,
+      300
+     ],
+     [
+      "Union",
+      500,
+      120,
+      500,
+      150
+     ],
+     [
+      "SBI",
+      170,
+      480,
+      510,
+      570
+     ],
+     [
+      "Indian",
+      340,
+      240,
+      140,
+      160
+     ]
+    ]
+   }
+  },
+  "answer": 0,
+  "explanation": "Totals: Canara 1110, BOB 1210, Union 1270, SBI 1730, Indian 880.\nHighest: SBI (1730)."
  },
  {
   "id": "q04a0ef9ffc7",
@@ -5171,6 +10196,79 @@
   "explanation": "Union: 240 + 170 + 345 + 545 + 155 = 1455."
  },
  {
+  "id": "q0fa7841a90b",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "hard",
+  "question": "What is the ratio of SBI's disbursement to Canara's in 2023?",
+  "options": [
+   "11:16",
+   "17:24",
+   "34:49",
+   "35:48"
+  ],
+  "group": {
+   "id": "g5db1629104f",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2021",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "Indian",
+      240,
+      550,
+      510,
+      330,
+      280
+     ],
+     [
+      "Canara",
+      130,
+      115,
+      240,
+      190,
+      555
+     ],
+     [
+      "SBI",
+      310,
+      505,
+      170,
+      485,
+      545
+     ],
+     [
+      "Union",
+      195,
+      515,
+      165,
+      110,
+      335
+     ],
+     [
+      "PNB",
+      535,
+      160,
+      390,
+      575,
+      435
+     ]
+    ]
+   }
+  },
+  "answer": 1,
+  "explanation": "2023: SBI = 170, Canara = 240.\n170:240, divide by 10: 17:24."
+ },
+ {
   "id": "q11763dc8346",
   "subject": "quant",
   "topic": "data-interpretation",
@@ -5317,6 +10415,152 @@
   "explanation": "2025: 545 + 480 + 280 + 155 + 160 = 1620.\nAverage = 1620/5 = 324."
  },
  {
+  "id": "q146edb59a48",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "hard",
+  "question": "What is the average disbursement of the five banks in 2023 (₹ crore)?",
+  "options": [
+   "294",
+   "369",
+   "300",
+   "295"
+  ],
+  "group": {
+   "id": "g5db1629104f",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2021",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "Indian",
+      240,
+      550,
+      510,
+      330,
+      280
+     ],
+     [
+      "Canara",
+      130,
+      115,
+      240,
+      190,
+      555
+     ],
+     [
+      "SBI",
+      310,
+      505,
+      170,
+      485,
+      545
+     ],
+     [
+      "Union",
+      195,
+      515,
+      165,
+      110,
+      335
+     ],
+     [
+      "PNB",
+      535,
+      160,
+      390,
+      575,
+      435
+     ]
+    ]
+   }
+  },
+  "answer": 3,
+  "explanation": "2023: 510 + 240 + 170 + 165 + 390 = 1475.\nAverage = 1475/5 = 295."
+ },
+ {
+  "id": "q1b575f0c6c2",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "hard",
+  "question": "By what percent did Canara's disbursement change from 2021 to 2025? (Negative means a fall.)",
+  "options": [
+   "-1.69%",
+   "-1.45%",
+   "-1.61%",
+   "3.39%"
+  ],
+  "group": {
+   "id": "g97d9719f1fb",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2021",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "BOB",
+      380,
+      470,
+      280,
+      120,
+      105
+     ],
+     [
+      "Indian",
+      315,
+      495,
+      510,
+      290,
+      210
+     ],
+     [
+      "Union",
+      115,
+      550,
+      385,
+      285,
+      285
+     ],
+     [
+      "SBI",
+      260,
+      475,
+      385,
+      375,
+      300
+     ],
+     [
+      "Canara",
+      310,
+      395,
+      110,
+      215,
+      305
+     ]
+    ]
+   }
+  },
+  "answer": 2,
+  "explanation": "2021: 310; 2025: 305.\nChange = -5.\n% change = -5/310 × 100 = -1.61%."
+ },
+ {
   "id": "q1b698b75899",
   "subject": "quant",
   "topic": "data-interpretation",
@@ -5388,6 +10632,79 @@
   },
   "answer": 2,
   "explanation": "Totals: PNB 1710, BOB 1985, SBI 1885, Union 2060, Indian 2155.\nHighest: Indian (2155)."
+ },
+ {
+  "id": "q1d26b6b8e98",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "hard",
+  "question": "By what percent did SBI's disbursement change from 2021 to 2025? (Negative means a fall.)",
+  "options": [
+   "-51.06%",
+   "-43.4%",
+   "-61.06%",
+   "-41.06%"
+  ],
+  "group": {
+   "id": "g7964374f400",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2021",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "BOB",
+      485,
+      365,
+      220,
+      460,
+      285
+     ],
+     [
+      "PNB",
+      560,
+      500,
+      585,
+      405,
+      495
+     ],
+     [
+      "Union",
+      405,
+      235,
+      180,
+      585,
+      275
+     ],
+     [
+      "Indian",
+      145,
+      410,
+      425,
+      355,
+      245
+     ],
+     [
+      "SBI",
+      470,
+      455,
+      265,
+      425,
+      230
+     ]
+    ]
+   }
+  },
+  "answer": 0,
+  "explanation": "2021: 470; 2025: 230.\nChange = -240.\n% change = -240/470 × 100 = -51.06%."
  },
  {
   "id": "q1d97de09f02",
@@ -5463,6 +10780,152 @@
   "explanation": "2021: 530; 2025: 545.\nChange = 15.\n% change = 15/530 × 100 = 2.83%."
  },
  {
+  "id": "q1e3b1b241ad",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "hard",
+  "question": "By what percent did SBI's disbursement change from 2021 to 2025? (Negative means a fall.)",
+  "options": [
+   "-39.65%",
+   "-74.34%",
+   "-49.56%",
+   "-61.95%"
+  ],
+  "group": {
+   "id": "ga4b09c58d09",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2021",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "PNB",
+      215,
+      335,
+      125,
+      205,
+      210
+     ],
+     [
+      "Canara",
+      145,
+      560,
+      370,
+      340,
+      450
+     ],
+     [
+      "SBI",
+      565,
+      590,
+      500,
+      220,
+      285
+     ],
+     [
+      "BOB",
+      275,
+      575,
+      480,
+      455,
+      265
+     ],
+     [
+      "Indian",
+      420,
+      560,
+      400,
+      555,
+      215
+     ]
+    ]
+   }
+  },
+  "answer": 2,
+  "explanation": "2021: 565; 2025: 285.\nChange = -280.\n% change = -280/565 × 100 = -49.56%."
+ },
+ {
+  "id": "q1fb617d388a",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "hard",
+  "question": "What is the total amount disbursed by Union over all the years shown (₹ crore)?",
+  "options": [
+   "1126",
+   "889",
+   "1185",
+   "1182"
+  ],
+  "group": {
+   "id": "g800711075d2",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2021",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "SBI",
+      215,
+      290,
+      370,
+      350,
+      350
+     ],
+     [
+      "PNB",
+      240,
+      365,
+      465,
+      440,
+      515
+     ],
+     [
+      "Indian",
+      565,
+      390,
+      195,
+      450,
+      595
+     ],
+     [
+      "Union",
+      395,
+      105,
+      205,
+      315,
+      165
+     ],
+     [
+      "Canara",
+      205,
+      335,
+      345,
+      260,
+      255
+     ]
+    ]
+   }
+  },
+  "answer": 2,
+  "explanation": "Union: 395 + 105 + 205 + 315 + 165 = 1185."
+ },
+ {
   "id": "q212d59d438c",
   "subject": "quant",
   "topic": "data-interpretation",
@@ -5534,6 +10997,152 @@
   },
   "answer": 3,
   "explanation": "Totals: BOB 1230, PNB 1480, Union 1575, SBI 1995, Canara 1335.\nHighest: SBI (1995)."
+ },
+ {
+  "id": "q2157957adec",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "hard",
+  "question": "What is the ratio of BOB's disbursement to Canara's in 2023?",
+  "options": [
+   "41:89",
+   "89:42",
+   "88:41",
+   "89:41"
+  ],
+  "group": {
+   "id": "gad06e783e6a",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2021",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "Canara",
+      480,
+      455,
+      205,
+      565,
+      100
+     ],
+     [
+      "SBI",
+      110,
+      400,
+      450,
+      420,
+      500
+     ],
+     [
+      "Indian",
+      305,
+      310,
+      130,
+      360,
+      325
+     ],
+     [
+      "Union",
+      155,
+      460,
+      410,
+      410,
+      520
+     ],
+     [
+      "BOB",
+      520,
+      120,
+      445,
+      305,
+      125
+     ]
+    ]
+   }
+  },
+  "answer": 3,
+  "explanation": "2023: BOB = 445, Canara = 205.\n445:205, divide by 5: 89:41."
+ },
+ {
+  "id": "q29fa522a751",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "hard",
+  "question": "What is the total amount disbursed by Union over all the years shown (₹ crore)?",
+  "options": [
+   "2425",
+   "2428",
+   "2910",
+   "2061"
+  ],
+  "group": {
+   "id": "g90a028b786f",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2021",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "Canara",
+      380,
+      335,
+      260,
+      540,
+      275
+     ],
+     [
+      "Union",
+      575,
+      325,
+      515,
+      420,
+      590
+     ],
+     [
+      "BOB",
+      565,
+      175,
+      575,
+      510,
+      325
+     ],
+     [
+      "SBI",
+      275,
+      285,
+      245,
+      260,
+      515
+     ],
+     [
+      "PNB",
+      280,
+      260,
+      140,
+      220,
+      550
+     ]
+    ]
+   }
+  },
+  "answer": 0,
+  "explanation": "Union: 575 + 325 + 515 + 420 + 590 = 2425."
  },
  {
   "id": "q2abcde06056",
@@ -5682,6 +11291,298 @@
   "explanation": "2021: 275; 2025: 130.\nChange = -145.\n% change = -145/275 × 100 = -52.73%."
  },
  {
+  "id": "q2d795978273",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "hard",
+  "question": "What is the total amount disbursed by Indian over all the years shown (₹ crore)?",
+  "options": [
+   "1820",
+   "2275",
+   "1815",
+   "1825"
+  ],
+  "group": {
+   "id": "g97d9719f1fb",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2021",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "BOB",
+      380,
+      470,
+      280,
+      120,
+      105
+     ],
+     [
+      "Indian",
+      315,
+      495,
+      510,
+      290,
+      210
+     ],
+     [
+      "Union",
+      115,
+      550,
+      385,
+      285,
+      285
+     ],
+     [
+      "SBI",
+      260,
+      475,
+      385,
+      375,
+      300
+     ],
+     [
+      "Canara",
+      310,
+      395,
+      110,
+      215,
+      305
+     ]
+    ]
+   }
+  },
+  "answer": 0,
+  "explanation": "Indian: 315 + 495 + 510 + 290 + 210 = 1820."
+ },
+ {
+  "id": "q2df80a7d1c3",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "hard",
+  "question": "What is the ratio of BOB's disbursement to SBI's in 2024?",
+  "options": [
+   "110:119",
+   "119:110",
+   "119:111",
+   "59:55"
+  ],
+  "group": {
+   "id": "g486a92ece1e",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2021",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "BOB",
+      460,
+      135,
+      535,
+      595,
+      495
+     ],
+     [
+      "SBI",
+      535,
+      415,
+      345,
+      550,
+      430
+     ],
+     [
+      "Canara",
+      365,
+      395,
+      565,
+      310,
+      510
+     ],
+     [
+      "Indian",
+      285,
+      200,
+      135,
+      385,
+      105
+     ],
+     [
+      "PNB",
+      225,
+      550,
+      100,
+      515,
+      100
+     ]
+    ]
+   }
+  },
+  "answer": 1,
+  "explanation": "2024: BOB = 595, SBI = 550.\n595:550, divide by 5: 119:110."
+ },
+ {
+  "id": "q2f8875f1345",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "hard",
+  "question": "What is the average disbursement of the five banks in 2022 (₹ crore)?",
+  "options": [
+   "190",
+   "253",
+   "250",
+   "316"
+  ],
+  "group": {
+   "id": "gdaed981585b",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2021",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "Canara",
+      365,
+      275,
+      510,
+      265,
+      135
+     ],
+     [
+      "BOB",
+      520,
+      290,
+      400,
+      225,
+      370
+     ],
+     [
+      "PNB",
+      345,
+      145,
+      275,
+      115,
+      390
+     ],
+     [
+      "SBI",
+      125,
+      310,
+      475,
+      170,
+      375
+     ],
+     [
+      "Indian",
+      310,
+      245,
+      165,
+      165,
+      405
+     ]
+    ]
+   }
+  },
+  "answer": 1,
+  "explanation": "2022: 275 + 290 + 145 + 310 + 245 = 1265.\nAverage = 1265/5 = 253."
+ },
+ {
+  "id": "q2fd1203f2a6",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "hard",
+  "question": "By what percent did Indian's disbursement change from 2021 to 2025? (Negative means a fall.)",
+  "options": [
+   "-77.53%",
+   "-85.28%",
+   "-79.53%",
+   "-62.02%"
+  ],
+  "group": {
+   "id": "gb4c3d610d17",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2021",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "BOB",
+      115,
+      335,
+      210,
+      360,
+      165
+     ],
+     [
+      "Canara",
+      280,
+      240,
+      345,
+      395,
+      595
+     ],
+     [
+      "Indian",
+      445,
+      155,
+      540,
+      145,
+      100
+     ],
+     [
+      "SBI",
+      380,
+      385,
+      120,
+      225,
+      445
+     ],
+     [
+      "Union",
+      195,
+      345,
+      205,
+      250,
+      450
+     ]
+    ]
+   }
+  },
+  "answer": 0,
+  "explanation": "2021: 445; 2025: 100.\nChange = -345.\n% change = -345/445 × 100 = -77.53%."
+ },
+ {
   "id": "q319ce9ae3c1",
   "subject": "quant",
   "topic": "data-interpretation",
@@ -5753,6 +11654,79 @@
   },
   "answer": 3,
   "explanation": "2025: 415 + 325 + 185 + 495 + 130 = 1550.\nAverage = 1550/5 = 310."
+ },
+ {
+  "id": "q336578a0d1c",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "hard",
+  "question": "What is the ratio of BOB's disbursement to Indian's in 2023?",
+  "options": [
+   "41:108",
+   "42:109",
+   "43:108",
+   "7:18"
+  ],
+  "group": {
+   "id": "gb4c3d610d17",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2021",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "BOB",
+      115,
+      335,
+      210,
+      360,
+      165
+     ],
+     [
+      "Canara",
+      280,
+      240,
+      345,
+      395,
+      595
+     ],
+     [
+      "Indian",
+      445,
+      155,
+      540,
+      145,
+      100
+     ],
+     [
+      "SBI",
+      380,
+      385,
+      120,
+      225,
+      445
+     ],
+     [
+      "Union",
+      195,
+      345,
+      205,
+      250,
+      450
+     ]
+    ]
+   }
+  },
+  "answer": 3,
+  "explanation": "2023: BOB = 210, Indian = 540.\n210:540, divide by 30: 7:18."
  },
  {
   "id": "q36078eb03ee",
@@ -5899,6 +11873,225 @@
   },
   "answer": 1,
   "explanation": "2021: Indian = 230, Union = 190.\n230:190, divide by 10: 23:19."
+ },
+ {
+  "id": "q36daa79a888",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "hard",
+  "question": "What is the average disbursement of the five banks in 2023 (₹ crore)?",
+  "options": [
+   "438",
+   "448",
+   "453",
+   "447"
+  ],
+  "group": {
+   "id": "gfabd9375b8f",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2021",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "Canara",
+      570,
+      115,
+      550,
+      305,
+      565
+     ],
+     [
+      "BOB",
+      380,
+      510,
+      230,
+      240,
+      325
+     ],
+     [
+      "SBI",
+      240,
+      465,
+      545,
+      105,
+      195
+     ],
+     [
+      "Indian",
+      375,
+      410,
+      375,
+      480,
+      310
+     ],
+     [
+      "PNB",
+      165,
+      415,
+      540,
+      345,
+      435
+     ]
+    ]
+   }
+  },
+  "answer": 1,
+  "explanation": "2023: 550 + 230 + 545 + 375 + 540 = 2240.\nAverage = 2240/5 = 448."
+ },
+ {
+  "id": "q394c39b70a9",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "hard",
+  "question": "What is the average disbursement of the five banks in 2021 (₹ crore)?",
+  "options": [
+   "303",
+   "356",
+   "351",
+   "320"
+  ],
+  "group": {
+   "id": "g62d2542609d",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2021",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "SBI",
+      430,
+      575,
+      455,
+      160,
+      430
+     ],
+     [
+      "Union",
+      130,
+      145,
+      440,
+      165,
+      400
+     ],
+     [
+      "PNB",
+      485,
+      265,
+      370,
+      520,
+      195
+     ],
+     [
+      "BOB",
+      270,
+      270,
+      395,
+      150,
+      270
+     ],
+     [
+      "Canara",
+      465,
+      270,
+      515,
+      270,
+      230
+     ]
+    ]
+   }
+  },
+  "answer": 1,
+  "explanation": "2021: 430 + 130 + 485 + 270 + 465 = 1780.\nAverage = 1780/5 = 356."
+ },
+ {
+  "id": "q3a5ac1b4e89",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "hard",
+  "question": "Which bank disbursed the most in total over all the years shown?",
+  "options": [
+   "Indian",
+   "Canara",
+   "Union",
+   "BOB"
+  ],
+  "group": {
+   "id": "g97d9719f1fb",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2021",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "BOB",
+      380,
+      470,
+      280,
+      120,
+      105
+     ],
+     [
+      "Indian",
+      315,
+      495,
+      510,
+      290,
+      210
+     ],
+     [
+      "Union",
+      115,
+      550,
+      385,
+      285,
+      285
+     ],
+     [
+      "SBI",
+      260,
+      475,
+      385,
+      375,
+      300
+     ],
+     [
+      "Canara",
+      310,
+      395,
+      110,
+      215,
+      305
+     ]
+    ]
+   }
+  },
+  "answer": 0,
+  "explanation": "Totals: BOB 1355, Indian 1820, Union 1620, SBI 1795, Canara 1335.\nHighest: Indian (1820)."
  },
  {
   "id": "q3c272c0a1f7",
@@ -6412,6 +12605,79 @@
   "explanation": "2023: BOB = 280, Canara = 395.\n280:395, divide by 5: 56:79."
  },
  {
+  "id": "q44ed8fc6fa5",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "hard",
+  "question": "Which bank disbursed the most in total over all the years shown?",
+  "options": [
+   "Union",
+   "Canara",
+   "BOB",
+   "SBI"
+  ],
+  "group": {
+   "id": "g90a028b786f",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2021",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "Canara",
+      380,
+      335,
+      260,
+      540,
+      275
+     ],
+     [
+      "Union",
+      575,
+      325,
+      515,
+      420,
+      590
+     ],
+     [
+      "BOB",
+      565,
+      175,
+      575,
+      510,
+      325
+     ],
+     [
+      "SBI",
+      275,
+      285,
+      245,
+      260,
+      515
+     ],
+     [
+      "PNB",
+      280,
+      260,
+      140,
+      220,
+      550
+     ]
+    ]
+   }
+  },
+  "answer": 0,
+  "explanation": "Totals: Canara 1790, Union 2425, BOB 2150, SBI 1580, PNB 1450.\nHighest: Union (2425)."
+ },
+ {
   "id": "q45338693da6",
   "subject": "quant",
   "topic": "data-interpretation",
@@ -6556,6 +12822,79 @@
   },
   "answer": 2,
   "explanation": "2024: 400 + 455 + 545 + 390 + 390 = 2180.\nAverage = 2180/5 = 436."
+ },
+ {
+  "id": "q470ff8e78cd",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "hard",
+  "question": "What is the total amount disbursed by Canara over all the years shown (₹ crore)?",
+  "options": [
+   "1410",
+   "705",
+   "1409",
+   "1405"
+  ],
+  "group": {
+   "id": "g6ac13b09e08",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2021",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "Indian",
+      470,
+      465,
+      560,
+      475,
+      215
+     ],
+     [
+      "SBI",
+      275,
+      355,
+      135,
+      305,
+      265
+     ],
+     [
+      "PNB",
+      255,
+      105,
+      240,
+      485,
+      575
+     ],
+     [
+      "Union",
+      350,
+      115,
+      150,
+      320,
+      420
+     ],
+     [
+      "Canara",
+      195,
+      320,
+      420,
+      135,
+      340
+     ]
+    ]
+   }
+  },
+  "answer": 0,
+  "explanation": "Canara: 195 + 320 + 420 + 135 + 340 = 1410."
  },
  {
   "id": "q4882780b637",
@@ -6704,6 +13043,79 @@
   "explanation": "Union: 110 + 315 + 335 + 590 + 520 = 1870."
  },
  {
+  "id": "q527d5aac49c",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "hard",
+  "question": "Which bank disbursed the most in total over all the years shown?",
+  "options": [
+   "SBI",
+   "Union",
+   "PNB",
+   "Indian"
+  ],
+  "group": {
+   "id": "g7964374f400",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2021",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "BOB",
+      485,
+      365,
+      220,
+      460,
+      285
+     ],
+     [
+      "PNB",
+      560,
+      500,
+      585,
+      405,
+      495
+     ],
+     [
+      "Union",
+      405,
+      235,
+      180,
+      585,
+      275
+     ],
+     [
+      "Indian",
+      145,
+      410,
+      425,
+      355,
+      245
+     ],
+     [
+      "SBI",
+      470,
+      455,
+      265,
+      425,
+      230
+     ]
+    ]
+   }
+  },
+  "answer": 2,
+  "explanation": "Totals: BOB 1815, PNB 2545, Union 1680, Indian 1580, SBI 1845.\nHighest: PNB (2545)."
+ },
+ {
   "id": "q5473078f431",
   "subject": "quant",
   "topic": "data-interpretation",
@@ -6850,6 +13262,225 @@
   "explanation": "Totals: PNB 1750, Canara 2280, BOB 1415, SBI 2230, Union 1690.\nHighest: Canara (2280)."
  },
  {
+  "id": "q555a0101ec2",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "hard",
+  "question": "By what percent did Canara's disbursement change from 2021 to 2025? (Negative means a fall.)",
+  "options": [
+   "-79.17%",
+   "-89.17%",
+   "-82.17%",
+   "-118.75%"
+  ],
+  "group": {
+   "id": "gad06e783e6a",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2021",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "Canara",
+      480,
+      455,
+      205,
+      565,
+      100
+     ],
+     [
+      "SBI",
+      110,
+      400,
+      450,
+      420,
+      500
+     ],
+     [
+      "Indian",
+      305,
+      310,
+      130,
+      360,
+      325
+     ],
+     [
+      "Union",
+      155,
+      460,
+      410,
+      410,
+      520
+     ],
+     [
+      "BOB",
+      520,
+      120,
+      445,
+      305,
+      125
+     ]
+    ]
+   }
+  },
+  "answer": 0,
+  "explanation": "2021: 480; 2025: 100.\nChange = -380.\n% change = -380/480 × 100 = -79.17%."
+ },
+ {
+  "id": "q55b09caeb4e",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "hard",
+  "question": "What is the total amount disbursed by SBI over all the years shown (₹ crore)?",
+  "options": [
+   "2049",
+   "1640",
+   "2050",
+   "1538"
+  ],
+  "group": {
+   "id": "g62d2542609d",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2021",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "SBI",
+      430,
+      575,
+      455,
+      160,
+      430
+     ],
+     [
+      "Union",
+      130,
+      145,
+      440,
+      165,
+      400
+     ],
+     [
+      "PNB",
+      485,
+      265,
+      370,
+      520,
+      195
+     ],
+     [
+      "BOB",
+      270,
+      270,
+      395,
+      150,
+      270
+     ],
+     [
+      "Canara",
+      465,
+      270,
+      515,
+      270,
+      230
+     ]
+    ]
+   }
+  },
+  "answer": 2,
+  "explanation": "SBI: 430 + 575 + 455 + 160 + 430 = 2050."
+ },
+ {
+  "id": "q568fed7e298",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "hard",
+  "question": "What is the ratio of Canara's disbursement to Union's in 2023?",
+  "options": [
+   "5:14",
+   "14:5",
+   "84:31",
+   "83:30"
+  ],
+  "group": {
+   "id": "g6ac13b09e08",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2021",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "Indian",
+      470,
+      465,
+      560,
+      475,
+      215
+     ],
+     [
+      "SBI",
+      275,
+      355,
+      135,
+      305,
+      265
+     ],
+     [
+      "PNB",
+      255,
+      105,
+      240,
+      485,
+      575
+     ],
+     [
+      "Union",
+      350,
+      115,
+      150,
+      320,
+      420
+     ],
+     [
+      "Canara",
+      195,
+      320,
+      420,
+      135,
+      340
+     ]
+    ]
+   }
+  },
+  "answer": 1,
+  "explanation": "2023: Canara = 420, Union = 150.\n420:150, divide by 30: 14:5."
+ },
+ {
   "id": "q585ed15881c",
   "subject": "quant",
   "topic": "data-interpretation",
@@ -6923,6 +13554,298 @@
   "explanation": "2021: BOB = 315, SBI = 355.\n315:355, divide by 5: 63:71."
  },
  {
+  "id": "q59046e0229d",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "hard",
+  "question": "By what percent did Canara's disbursement change from 2021 to 2025? (Negative means a fall.)",
+  "options": [
+   "163.46%",
+   "392.3%",
+   "326.92%",
+   "321.92%"
+  ],
+  "group": {
+   "id": "g5db1629104f",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2021",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "Indian",
+      240,
+      550,
+      510,
+      330,
+      280
+     ],
+     [
+      "Canara",
+      130,
+      115,
+      240,
+      190,
+      555
+     ],
+     [
+      "SBI",
+      310,
+      505,
+      170,
+      485,
+      545
+     ],
+     [
+      "Union",
+      195,
+      515,
+      165,
+      110,
+      335
+     ],
+     [
+      "PNB",
+      535,
+      160,
+      390,
+      575,
+      435
+     ]
+    ]
+   }
+  },
+  "answer": 2,
+  "explanation": "2021: 130; 2025: 555.\nChange = 425.\n% change = 425/130 × 100 = 326.92%."
+ },
+ {
+  "id": "q5a1c5d86bf4",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "hard",
+  "question": "What is the total amount disbursed by BOB over all the years shown (₹ crore)?",
+  "options": [
+   "2220",
+   "1110",
+   "2775",
+   "2109"
+  ],
+  "group": {
+   "id": "g486a92ece1e",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2021",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "BOB",
+      460,
+      135,
+      535,
+      595,
+      495
+     ],
+     [
+      "SBI",
+      535,
+      415,
+      345,
+      550,
+      430
+     ],
+     [
+      "Canara",
+      365,
+      395,
+      565,
+      310,
+      510
+     ],
+     [
+      "Indian",
+      285,
+      200,
+      135,
+      385,
+      105
+     ],
+     [
+      "PNB",
+      225,
+      550,
+      100,
+      515,
+      100
+     ]
+    ]
+   }
+  },
+  "answer": 0,
+  "explanation": "BOB: 460 + 135 + 535 + 595 + 495 = 2220."
+ },
+ {
+  "id": "q5a31eb49015",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "hard",
+  "question": "What is the average disbursement of the five banks in 2024 (₹ crore)?",
+  "options": [
+   "447",
+   "473",
+   "474",
+   "471"
+  ],
+  "group": {
+   "id": "g486a92ece1e",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2021",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "BOB",
+      460,
+      135,
+      535,
+      595,
+      495
+     ],
+     [
+      "SBI",
+      535,
+      415,
+      345,
+      550,
+      430
+     ],
+     [
+      "Canara",
+      365,
+      395,
+      565,
+      310,
+      510
+     ],
+     [
+      "Indian",
+      285,
+      200,
+      135,
+      385,
+      105
+     ],
+     [
+      "PNB",
+      225,
+      550,
+      100,
+      515,
+      100
+     ]
+    ]
+   }
+  },
+  "answer": 3,
+  "explanation": "2024: 595 + 550 + 310 + 385 + 515 = 2355.\nAverage = 2355/5 = 471."
+ },
+ {
+  "id": "q60926acde7a",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "hard",
+  "question": "What is the average disbursement of the five banks in 2023 (₹ crore)?",
+  "options": [
+   "333",
+   "328",
+   "325",
+   "361"
+  ],
+  "group": {
+   "id": "gad06e783e6a",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2021",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "Canara",
+      480,
+      455,
+      205,
+      565,
+      100
+     ],
+     [
+      "SBI",
+      110,
+      400,
+      450,
+      420,
+      500
+     ],
+     [
+      "Indian",
+      305,
+      310,
+      130,
+      360,
+      325
+     ],
+     [
+      "Union",
+      155,
+      460,
+      410,
+      410,
+      520
+     ],
+     [
+      "BOB",
+      520,
+      120,
+      445,
+      305,
+      125
+     ]
+    ]
+   }
+  },
+  "answer": 1,
+  "explanation": "2023: 205 + 450 + 130 + 410 + 445 = 1640.\nAverage = 1640/5 = 328."
+ },
+ {
   "id": "q634925db1f2",
   "subject": "quant",
   "topic": "data-interpretation",
@@ -6994,6 +13917,371 @@
   },
   "answer": 1,
   "explanation": "2021: 345 + 360 + 285 + 480 + 510 = 1980.\nAverage = 1980/5 = 396."
+ },
+ {
+  "id": "q63c383d15f8",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "hard",
+  "question": "Which bank disbursed the most in total over all the years shown?",
+  "options": [
+   "Indian",
+   "SBI",
+   "Union",
+   "PNB"
+  ],
+  "group": {
+   "id": "g6ac13b09e08",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2021",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "Indian",
+      470,
+      465,
+      560,
+      475,
+      215
+     ],
+     [
+      "SBI",
+      275,
+      355,
+      135,
+      305,
+      265
+     ],
+     [
+      "PNB",
+      255,
+      105,
+      240,
+      485,
+      575
+     ],
+     [
+      "Union",
+      350,
+      115,
+      150,
+      320,
+      420
+     ],
+     [
+      "Canara",
+      195,
+      320,
+      420,
+      135,
+      340
+     ]
+    ]
+   }
+  },
+  "answer": 0,
+  "explanation": "Totals: Indian 2185, SBI 1335, PNB 1660, Union 1355, Canara 1410.\nHighest: Indian (2185)."
+ },
+ {
+  "id": "q63f63d15bab",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "hard",
+  "question": "What is the average disbursement of the five banks in 2024 (₹ crore)?",
+  "options": [
+   "389",
+   "387",
+   "429",
+   "390"
+  ],
+  "group": {
+   "id": "g90a028b786f",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2021",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "Canara",
+      380,
+      335,
+      260,
+      540,
+      275
+     ],
+     [
+      "Union",
+      575,
+      325,
+      515,
+      420,
+      590
+     ],
+     [
+      "BOB",
+      565,
+      175,
+      575,
+      510,
+      325
+     ],
+     [
+      "SBI",
+      275,
+      285,
+      245,
+      260,
+      515
+     ],
+     [
+      "PNB",
+      280,
+      260,
+      140,
+      220,
+      550
+     ]
+    ]
+   }
+  },
+  "answer": 3,
+  "explanation": "2024: 540 + 420 + 510 + 260 + 220 = 1950.\nAverage = 1950/5 = 390."
+ },
+ {
+  "id": "q64e62589ac5",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "hard",
+  "question": "What is the average disbursement of the five banks in 2023 (₹ crore)?",
+  "options": [
+   "302",
+   "335",
+   "337",
+   "334"
+  ],
+  "group": {
+   "id": "g7964374f400",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2021",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "BOB",
+      485,
+      365,
+      220,
+      460,
+      285
+     ],
+     [
+      "PNB",
+      560,
+      500,
+      585,
+      405,
+      495
+     ],
+     [
+      "Union",
+      405,
+      235,
+      180,
+      585,
+      275
+     ],
+     [
+      "Indian",
+      145,
+      410,
+      425,
+      355,
+      245
+     ],
+     [
+      "SBI",
+      470,
+      455,
+      265,
+      425,
+      230
+     ]
+    ]
+   }
+  },
+  "answer": 1,
+  "explanation": "2023: 220 + 585 + 180 + 425 + 265 = 1675.\nAverage = 1675/5 = 335."
+ },
+ {
+  "id": "q6999ba98c5e",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "hard",
+  "question": "What is the total amount disbursed by BOB over all the years shown (₹ crore)?",
+  "options": [
+   "1182",
+   "1007",
+   "1185",
+   "1244"
+  ],
+  "group": {
+   "id": "gb4c3d610d17",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2021",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "BOB",
+      115,
+      335,
+      210,
+      360,
+      165
+     ],
+     [
+      "Canara",
+      280,
+      240,
+      345,
+      395,
+      595
+     ],
+     [
+      "Indian",
+      445,
+      155,
+      540,
+      145,
+      100
+     ],
+     [
+      "SBI",
+      380,
+      385,
+      120,
+      225,
+      445
+     ],
+     [
+      "Union",
+      195,
+      345,
+      205,
+      250,
+      450
+     ]
+    ]
+   }
+  },
+  "answer": 2,
+  "explanation": "BOB: 115 + 335 + 210 + 360 + 165 = 1185."
+ },
+ {
+  "id": "q6b891ffbce9",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "hard",
+  "question": "By what percent did Canara's disbursement change from 2021 to 2025? (Negative means a fall.)",
+  "options": [
+   "-68.23%",
+   "-35.91%",
+   "-71.82%",
+   "-53.86%"
+  ],
+  "group": {
+   "id": "g2fbd01c4d47",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2021",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "Canara",
+      550,
+      570,
+      550,
+      555,
+      155
+     ],
+     [
+      "Union",
+      100,
+      180,
+      455,
+      585,
+      170
+     ],
+     [
+      "SBI",
+      255,
+      515,
+      140,
+      130,
+      105
+     ],
+     [
+      "Indian",
+      440,
+      575,
+      430,
+      320,
+      515
+     ],
+     [
+      "PNB",
+      130,
+      535,
+      560,
+      565,
+      175
+     ]
+    ]
+   }
+  },
+  "answer": 2,
+  "explanation": "2021: 550; 2025: 155.\nChange = -395.\n% change = -395/550 × 100 = -71.82%."
  },
  {
   "id": "q6da102c515c",
@@ -7142,6 +14430,79 @@
   "explanation": "2025: 260 + 565 + 220 + 280 + 150 = 1475.\nAverage = 1475/5 = 295."
  },
  {
+  "id": "q729c025354d",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "hard",
+  "question": "Which bank disbursed the most in total over all the years shown?",
+  "options": [
+   "Indian",
+   "PNB",
+   "Canara",
+   "SBI"
+  ],
+  "group": {
+   "id": "gfabd9375b8f",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2021",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "Canara",
+      570,
+      115,
+      550,
+      305,
+      565
+     ],
+     [
+      "BOB",
+      380,
+      510,
+      230,
+      240,
+      325
+     ],
+     [
+      "SBI",
+      240,
+      465,
+      545,
+      105,
+      195
+     ],
+     [
+      "Indian",
+      375,
+      410,
+      375,
+      480,
+      310
+     ],
+     [
+      "PNB",
+      165,
+      415,
+      540,
+      345,
+      435
+     ]
+    ]
+   }
+  },
+  "answer": 2,
+  "explanation": "Totals: Canara 2105, BOB 1685, SBI 1550, Indian 1950, PNB 1900.\nHighest: Canara (2105)."
+ },
+ {
   "id": "q744d5afd22f",
   "subject": "quant",
   "topic": "data-interpretation",
@@ -7213,6 +14574,79 @@
   },
   "answer": 2,
   "explanation": "2021: 340 + 455 + 375 + 320 + 370 = 1860.\nAverage = 1860/5 = 372."
+ },
+ {
+  "id": "q744e29aa9d8",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "hard",
+  "question": "What is the total amount disbursed by SBI over all the years shown (₹ crore)?",
+  "options": [
+   "2015",
+   "1914",
+   "2317",
+   "2018"
+  ],
+  "group": {
+   "id": "g5db1629104f",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2021",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "Indian",
+      240,
+      550,
+      510,
+      330,
+      280
+     ],
+     [
+      "Canara",
+      130,
+      115,
+      240,
+      190,
+      555
+     ],
+     [
+      "SBI",
+      310,
+      505,
+      170,
+      485,
+      545
+     ],
+     [
+      "Union",
+      195,
+      515,
+      165,
+      110,
+      335
+     ],
+     [
+      "PNB",
+      535,
+      160,
+      390,
+      575,
+      435
+     ]
+    ]
+   }
+  },
+  "answer": 0,
+  "explanation": "SBI: 310 + 505 + 170 + 485 + 545 = 2015."
  },
  {
   "id": "q752645b705a",
@@ -7361,6 +14795,79 @@
   "explanation": "Totals: Indian 1740, Union 1975, BOB 1575, Canara 1480, PNB 1660.\nHighest: Union (1975)."
  },
  {
+  "id": "q7791737367a",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "hard",
+  "question": "What is the average disbursement of the five banks in 2025 (₹ crore)?",
+  "options": [
+   "399",
+   "384",
+   "387",
+   "389"
+  ],
+  "group": {
+   "id": "g4dbaab904b6",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2021",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "SBI",
+      380,
+      245,
+      365,
+      480,
+      105
+     ],
+     [
+      "Canara",
+      530,
+      580,
+      330,
+      155,
+      555
+     ],
+     [
+      "BOB",
+      475,
+      130,
+      155,
+      360,
+      560
+     ],
+     [
+      "Union",
+      330,
+      225,
+      580,
+      530,
+      510
+     ],
+     [
+      "PNB",
+      365,
+      380,
+      365,
+      380,
+      215
+     ]
+    ]
+   }
+  },
+  "answer": 3,
+  "explanation": "2025: 105 + 555 + 560 + 510 + 215 = 1945.\nAverage = 1945/5 = 389."
+ },
+ {
   "id": "q781edbef853",
   "subject": "quant",
   "topic": "data-interpretation",
@@ -7432,6 +14939,225 @@
   },
   "answer": 2,
   "explanation": "BOB: 315 + 440 + 280 + 580 + 370 = 1985."
+ },
+ {
+  "id": "q782836e38d7",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "hard",
+  "question": "What is the ratio of PNB's disbursement to Indian's in 2022?",
+  "options": [
+   "4:7",
+   "29:50",
+   "30:49",
+   "29:49"
+  ],
+  "group": {
+   "id": "gdaed981585b",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2021",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "Canara",
+      365,
+      275,
+      510,
+      265,
+      135
+     ],
+     [
+      "BOB",
+      520,
+      290,
+      400,
+      225,
+      370
+     ],
+     [
+      "PNB",
+      345,
+      145,
+      275,
+      115,
+      390
+     ],
+     [
+      "SBI",
+      125,
+      310,
+      475,
+      170,
+      375
+     ],
+     [
+      "Indian",
+      310,
+      245,
+      165,
+      165,
+      405
+     ]
+    ]
+   }
+  },
+  "answer": 3,
+  "explanation": "2022: PNB = 145, Indian = 245.\n145:245, divide by 5: 29:49."
+ },
+ {
+  "id": "q7bb8b76da41",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "hard",
+  "question": "What is the average disbursement of the five banks in 2023 (₹ crore)?",
+  "options": [
+   "299",
+   "316",
+   "271",
+   "301"
+  ],
+  "group": {
+   "id": "g6ac13b09e08",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2021",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "Indian",
+      470,
+      465,
+      560,
+      475,
+      215
+     ],
+     [
+      "SBI",
+      275,
+      355,
+      135,
+      305,
+      265
+     ],
+     [
+      "PNB",
+      255,
+      105,
+      240,
+      485,
+      575
+     ],
+     [
+      "Union",
+      350,
+      115,
+      150,
+      320,
+      420
+     ],
+     [
+      "Canara",
+      195,
+      320,
+      420,
+      135,
+      340
+     ]
+    ]
+   }
+  },
+  "answer": 3,
+  "explanation": "2023: 560 + 135 + 240 + 150 + 420 = 1505.\nAverage = 1505/5 = 301."
+ },
+ {
+  "id": "q7bd3dcadd19",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "hard",
+  "question": "What is the total amount disbursed by BOB over all the years shown (₹ crore)?",
+  "options": [
+   "2178",
+   "908",
+   "1815",
+   "1814"
+  ],
+  "group": {
+   "id": "g7964374f400",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2021",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "BOB",
+      485,
+      365,
+      220,
+      460,
+      285
+     ],
+     [
+      "PNB",
+      560,
+      500,
+      585,
+      405,
+      495
+     ],
+     [
+      "Union",
+      405,
+      235,
+      180,
+      585,
+      275
+     ],
+     [
+      "Indian",
+      145,
+      410,
+      425,
+      355,
+      245
+     ],
+     [
+      "SBI",
+      470,
+      455,
+      265,
+      425,
+      230
+     ]
+    ]
+   }
+  },
+  "answer": 2,
+  "explanation": "BOB: 485 + 365 + 220 + 460 + 285 = 1815."
  },
  {
   "id": "q7e3558749cd",
@@ -7726,6 +15452,79 @@
   "explanation": "Indian: 230 + 470 + 145 + 180 + 540 = 1565."
  },
  {
+  "id": "q9181b96f1ba",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "hard",
+  "question": "Which bank disbursed the most in total over all the years shown?",
+  "options": [
+   "SBI",
+   "PNB",
+   "BOB",
+   "Canara"
+  ],
+  "group": {
+   "id": "ga4b09c58d09",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2021",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "PNB",
+      215,
+      335,
+      125,
+      205,
+      210
+     ],
+     [
+      "Canara",
+      145,
+      560,
+      370,
+      340,
+      450
+     ],
+     [
+      "SBI",
+      565,
+      590,
+      500,
+      220,
+      285
+     ],
+     [
+      "BOB",
+      275,
+      575,
+      480,
+      455,
+      265
+     ],
+     [
+      "Indian",
+      420,
+      560,
+      400,
+      555,
+      215
+     ]
+    ]
+   }
+  },
+  "answer": 0,
+  "explanation": "Totals: PNB 1090, Canara 1865, SBI 2160, BOB 2050, Indian 2150.\nHighest: SBI (2160)."
+ },
+ {
   "id": "q923cc04aed0",
   "subject": "quant",
   "topic": "data-interpretation",
@@ -8018,6 +15817,225 @@
   "explanation": "Totals: BOB 1920, Indian 2025, SBI 2410, Union 1660, Canara 1550.\nHighest: SBI (2410)."
  },
  {
+  "id": "q9a65c416886",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "hard",
+  "question": "What is the total amount disbursed by PNB over all the years shown (₹ crore)?",
+  "options": [
+   "1090",
+   "1144",
+   "926",
+   "1089"
+  ],
+  "group": {
+   "id": "ga4b09c58d09",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2021",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "PNB",
+      215,
+      335,
+      125,
+      205,
+      210
+     ],
+     [
+      "Canara",
+      145,
+      560,
+      370,
+      340,
+      450
+     ],
+     [
+      "SBI",
+      565,
+      590,
+      500,
+      220,
+      285
+     ],
+     [
+      "BOB",
+      275,
+      575,
+      480,
+      455,
+      265
+     ],
+     [
+      "Indian",
+      420,
+      560,
+      400,
+      555,
+      215
+     ]
+    ]
+   }
+  },
+  "answer": 0,
+  "explanation": "PNB: 215 + 335 + 125 + 205 + 210 = 1090."
+ },
+ {
+  "id": "q9a6862c25c1",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "hard",
+  "question": "Which bank disbursed the most in total over all the years shown?",
+  "options": [
+   "Indian",
+   "Canara",
+   "Union",
+   "SBI"
+  ],
+  "group": {
+   "id": "gad06e783e6a",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2021",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "Canara",
+      480,
+      455,
+      205,
+      565,
+      100
+     ],
+     [
+      "SBI",
+      110,
+      400,
+      450,
+      420,
+      500
+     ],
+     [
+      "Indian",
+      305,
+      310,
+      130,
+      360,
+      325
+     ],
+     [
+      "Union",
+      155,
+      460,
+      410,
+      410,
+      520
+     ],
+     [
+      "BOB",
+      520,
+      120,
+      445,
+      305,
+      125
+     ]
+    ]
+   }
+  },
+  "answer": 2,
+  "explanation": "Totals: Canara 1805, SBI 1880, Indian 1430, Union 1955, BOB 1515.\nHighest: Union (1955)."
+ },
+ {
+  "id": "q9ad5df3367c",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "hard",
+  "question": "By what percent did PNB's disbursement change from 2021 to 2025? (Negative means a fall.)",
+  "options": [
+   "114.58%",
+   "103.12%",
+   "109.58%",
+   "119.58%"
+  ],
+  "group": {
+   "id": "g800711075d2",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2021",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "SBI",
+      215,
+      290,
+      370,
+      350,
+      350
+     ],
+     [
+      "PNB",
+      240,
+      365,
+      465,
+      440,
+      515
+     ],
+     [
+      "Indian",
+      565,
+      390,
+      195,
+      450,
+      595
+     ],
+     [
+      "Union",
+      395,
+      105,
+      205,
+      315,
+      165
+     ],
+     [
+      "Canara",
+      205,
+      335,
+      345,
+      260,
+      255
+     ]
+    ]
+   }
+  },
+  "answer": 0,
+  "explanation": "2021: 240; 2025: 515.\nChange = 275.\n% change = 275/240 × 100 = 114.58%."
+ },
+ {
   "id": "q9e08fbd96e8",
   "subject": "quant",
   "topic": "data-interpretation",
@@ -8089,6 +16107,79 @@
   },
   "answer": 1,
   "explanation": "2021: 420; 2025: 490.\nChange = 70.\n% change = 70/420 × 100 = 16.67%."
+ },
+ {
+  "id": "q9f0e865064f",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "hard",
+  "question": "What is the total amount disbursed by SBI over all the years shown (₹ crore)?",
+  "options": [
+   "1575",
+   "1573",
+   "1339",
+   "2362"
+  ],
+  "group": {
+   "id": "g4dbaab904b6",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2021",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "SBI",
+      380,
+      245,
+      365,
+      480,
+      105
+     ],
+     [
+      "Canara",
+      530,
+      580,
+      330,
+      155,
+      555
+     ],
+     [
+      "BOB",
+      475,
+      130,
+      155,
+      360,
+      560
+     ],
+     [
+      "Union",
+      330,
+      225,
+      580,
+      530,
+      510
+     ],
+     [
+      "PNB",
+      365,
+      380,
+      365,
+      380,
+      215
+     ]
+    ]
+   }
+  },
+  "answer": 0,
+  "explanation": "SBI: 380 + 245 + 365 + 480 + 105 = 1575."
  },
  {
   "id": "qa11392afefc",
@@ -8164,6 +16255,225 @@
   "explanation": "SBI: 360 + 420 + 420 + 200 + 595 = 1995."
  },
  {
+  "id": "qa3fdb44df6e",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "hard",
+  "question": "What is the ratio of Indian's disbursement to Canara's in 2025?",
+  "options": [
+   "41:61",
+   "42:61",
+   "21:31",
+   "43:61"
+  ],
+  "group": {
+   "id": "g97d9719f1fb",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2021",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "BOB",
+      380,
+      470,
+      280,
+      120,
+      105
+     ],
+     [
+      "Indian",
+      315,
+      495,
+      510,
+      290,
+      210
+     ],
+     [
+      "Union",
+      115,
+      550,
+      385,
+      285,
+      285
+     ],
+     [
+      "SBI",
+      260,
+      475,
+      385,
+      375,
+      300
+     ],
+     [
+      "Canara",
+      310,
+      395,
+      110,
+      215,
+      305
+     ]
+    ]
+   }
+  },
+  "answer": 1,
+  "explanation": "2025: Indian = 210, Canara = 305.\n210:305, divide by 5: 42:61."
+ },
+ {
+  "id": "qa5494f05c97",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "hard",
+  "question": "Which bank disbursed the most in total over all the years shown?",
+  "options": [
+   "Canara",
+   "SBI",
+   "PNB",
+   "Union"
+  ],
+  "group": {
+   "id": "g2fbd01c4d47",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2021",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "Canara",
+      550,
+      570,
+      550,
+      555,
+      155
+     ],
+     [
+      "Union",
+      100,
+      180,
+      455,
+      585,
+      170
+     ],
+     [
+      "SBI",
+      255,
+      515,
+      140,
+      130,
+      105
+     ],
+     [
+      "Indian",
+      440,
+      575,
+      430,
+      320,
+      515
+     ],
+     [
+      "PNB",
+      130,
+      535,
+      560,
+      565,
+      175
+     ]
+    ]
+   }
+  },
+  "answer": 0,
+  "explanation": "Totals: Canara 2380, Union 1490, SBI 1145, Indian 2280, PNB 1965.\nHighest: Canara (2380)."
+ },
+ {
+  "id": "qa77cd3b4ebf",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "hard",
+  "question": "What is the ratio of Union's disbursement to PNB's in 2025?",
+  "options": [
+   "32:103",
+   "33:104",
+   "34:103",
+   "33:103"
+  ],
+  "group": {
+   "id": "g800711075d2",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2021",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "SBI",
+      215,
+      290,
+      370,
+      350,
+      350
+     ],
+     [
+      "PNB",
+      240,
+      365,
+      465,
+      440,
+      515
+     ],
+     [
+      "Indian",
+      565,
+      390,
+      195,
+      450,
+      595
+     ],
+     [
+      "Union",
+      395,
+      105,
+      205,
+      315,
+      165
+     ],
+     [
+      "Canara",
+      205,
+      335,
+      345,
+      260,
+      255
+     ]
+    ]
+   }
+  },
+  "answer": 3,
+  "explanation": "2025: Union = 165, PNB = 515.\n165:515, divide by 5: 33:103."
+ },
+ {
   "id": "qa85429a7d86",
   "subject": "quant",
   "topic": "data-interpretation",
@@ -8235,6 +16545,152 @@
   },
   "answer": 2,
   "explanation": "2021: 190; 2025: 305.\nChange = 115.\n% change = 115/190 × 100 = 60.53%."
+ },
+ {
+  "id": "qa8616359ec2",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "hard",
+  "question": "What is the ratio of SBI's disbursement to BOB's in 2025?",
+  "options": [
+   "5:28",
+   "3:16",
+   "21:113",
+   "11:56"
+  ],
+  "group": {
+   "id": "g4dbaab904b6",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2021",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "SBI",
+      380,
+      245,
+      365,
+      480,
+      105
+     ],
+     [
+      "Canara",
+      530,
+      580,
+      330,
+      155,
+      555
+     ],
+     [
+      "BOB",
+      475,
+      130,
+      155,
+      360,
+      560
+     ],
+     [
+      "Union",
+      330,
+      225,
+      580,
+      530,
+      510
+     ],
+     [
+      "PNB",
+      365,
+      380,
+      365,
+      380,
+      215
+     ]
+    ]
+   }
+  },
+  "answer": 1,
+  "explanation": "2025: SBI = 105, BOB = 560.\n105:560, divide by 35: 3:16."
+ },
+ {
+  "id": "qabf41c936bc",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "hard",
+  "question": "What is the ratio of PNB's disbursement to SBI's in 2024?",
+  "options": [
+   "10:11",
+   "41:44",
+   "41:45",
+   "21:22"
+  ],
+  "group": {
+   "id": "ga4b09c58d09",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2021",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "PNB",
+      215,
+      335,
+      125,
+      205,
+      210
+     ],
+     [
+      "Canara",
+      145,
+      560,
+      370,
+      340,
+      450
+     ],
+     [
+      "SBI",
+      565,
+      590,
+      500,
+      220,
+      285
+     ],
+     [
+      "BOB",
+      275,
+      575,
+      480,
+      455,
+      265
+     ],
+     [
+      "Indian",
+      420,
+      560,
+      400,
+      555,
+      215
+     ]
+    ]
+   }
+  },
+  "answer": 1,
+  "explanation": "2024: PNB = 205, SBI = 220.\n205:220, divide by 5: 41:44."
  },
  {
   "id": "qad14c269f89",
@@ -8383,6 +16839,79 @@
   "explanation": "2025: Indian = 170, PNB = 155.\n170:155, divide by 5: 34:31."
  },
  {
+  "id": "qae373a0278c",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "hard",
+  "question": "What is the ratio of Union's disbursement to Canara's in 2022?",
+  "options": [
+   "35:114",
+   "6:19",
+   "36:115",
+   "37:114"
+  ],
+  "group": {
+   "id": "g2fbd01c4d47",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2021",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "Canara",
+      550,
+      570,
+      550,
+      555,
+      155
+     ],
+     [
+      "Union",
+      100,
+      180,
+      455,
+      585,
+      170
+     ],
+     [
+      "SBI",
+      255,
+      515,
+      140,
+      130,
+      105
+     ],
+     [
+      "Indian",
+      440,
+      575,
+      430,
+      320,
+      515
+     ],
+     [
+      "PNB",
+      130,
+      535,
+      560,
+      565,
+      175
+     ]
+    ]
+   }
+  },
+  "answer": 1,
+  "explanation": "2022: Union = 180, Canara = 570.\n180:570, divide by 30: 6:19."
+ },
+ {
   "id": "qb37a61e5012",
   "subject": "quant",
   "topic": "data-interpretation",
@@ -8454,6 +16983,79 @@
   },
   "answer": 3,
   "explanation": "Union: 375 + 435 + 490 + 175 + 115 = 1590."
+ },
+ {
+  "id": "qb47b0fad28b",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "hard",
+  "question": "Which bank disbursed the most in total over all the years shown?",
+  "options": [
+   "SBI",
+   "PNB",
+   "BOB",
+   "Canara"
+  ],
+  "group": {
+   "id": "g486a92ece1e",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2021",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "BOB",
+      460,
+      135,
+      535,
+      595,
+      495
+     ],
+     [
+      "SBI",
+      535,
+      415,
+      345,
+      550,
+      430
+     ],
+     [
+      "Canara",
+      365,
+      395,
+      565,
+      310,
+      510
+     ],
+     [
+      "Indian",
+      285,
+      200,
+      135,
+      385,
+      105
+     ],
+     [
+      "PNB",
+      225,
+      550,
+      100,
+      515,
+      100
+     ]
+    ]
+   }
+  },
+  "answer": 0,
+  "explanation": "Totals: BOB 2220, SBI 2275, Canara 2145, Indian 1110, PNB 1490.\nHighest: SBI (2275)."
  },
  {
   "id": "qb64a7bdda01",
@@ -8529,6 +17131,152 @@
   "explanation": "2021: 150; 2025: 495.\nChange = 345.\n% change = 345/150 × 100 = 230%."
  },
  {
+  "id": "qb7dee222518",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "hard",
+  "question": "What is the total amount disbursed by PNB over all the years shown (₹ crore)?",
+  "options": [
+   "1016",
+   "1206",
+   "1270",
+   "1273"
+  ],
+  "group": {
+   "id": "gdaed981585b",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2021",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "Canara",
+      365,
+      275,
+      510,
+      265,
+      135
+     ],
+     [
+      "BOB",
+      520,
+      290,
+      400,
+      225,
+      370
+     ],
+     [
+      "PNB",
+      345,
+      145,
+      275,
+      115,
+      390
+     ],
+     [
+      "SBI",
+      125,
+      310,
+      475,
+      170,
+      375
+     ],
+     [
+      "Indian",
+      310,
+      245,
+      165,
+      165,
+      405
+     ]
+    ]
+   }
+  },
+  "answer": 2,
+  "explanation": "PNB: 345 + 145 + 275 + 115 + 390 = 1270."
+ },
+ {
+  "id": "qba6765b6b7d",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "hard",
+  "question": "What is the average disbursement of the five banks in 2025 (₹ crore)?",
+  "options": [
+   "265",
+   "239",
+   "205",
+   "241"
+  ],
+  "group": {
+   "id": "g97d9719f1fb",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2021",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "BOB",
+      380,
+      470,
+      280,
+      120,
+      105
+     ],
+     [
+      "Indian",
+      315,
+      495,
+      510,
+      290,
+      210
+     ],
+     [
+      "Union",
+      115,
+      550,
+      385,
+      285,
+      285
+     ],
+     [
+      "SBI",
+      260,
+      475,
+      385,
+      375,
+      300
+     ],
+     [
+      "Canara",
+      310,
+      395,
+      110,
+      215,
+      305
+     ]
+    ]
+   }
+  },
+  "answer": 3,
+  "explanation": "2025: 105 + 210 + 285 + 300 + 305 = 1205.\nAverage = 1205/5 = 241."
+ },
+ {
   "id": "qbac6b7cbdbd",
   "subject": "quant",
   "topic": "data-interpretation",
@@ -8600,6 +17348,79 @@
   },
   "answer": 0,
   "explanation": "Totals: BOB 1080, Canara 2020, Indian 2010, Union 1870, PNB 2270.\nHighest: PNB (2270)."
+ },
+ {
+  "id": "qbb8c2aae58c",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "hard",
+  "question": "What is the average disbursement of the five banks in 2024 (₹ crore)?",
+  "options": [
+   "354",
+   "352",
+   "360",
+   "355"
+  ],
+  "group": {
+   "id": "ga4b09c58d09",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2021",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "PNB",
+      215,
+      335,
+      125,
+      205,
+      210
+     ],
+     [
+      "Canara",
+      145,
+      560,
+      370,
+      340,
+      450
+     ],
+     [
+      "SBI",
+      565,
+      590,
+      500,
+      220,
+      285
+     ],
+     [
+      "BOB",
+      275,
+      575,
+      480,
+      455,
+      265
+     ],
+     [
+      "Indian",
+      420,
+      560,
+      400,
+      555,
+      215
+     ]
+    ]
+   }
+  },
+  "answer": 3,
+  "explanation": "2024: 205 + 340 + 220 + 455 + 555 = 1775.\nAverage = 1775/5 = 355."
  },
  {
   "id": "qbc330253175",
@@ -8675,6 +17496,79 @@
   "explanation": "Totals: Canara 1675, PNB 1550, BOB 1430, Union 2280, Indian 1265.\nHighest: Union (2280)."
  },
  {
+  "id": "qbd62df5b675",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "hard",
+  "question": "By what percent did Indian's disbursement change from 2021 to 2025? (Negative means a fall.)",
+  "options": [
+   "30.65%",
+   "45.97%",
+   "25.65%",
+   "29.12%"
+  ],
+  "group": {
+   "id": "gdaed981585b",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2021",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "Canara",
+      365,
+      275,
+      510,
+      265,
+      135
+     ],
+     [
+      "BOB",
+      520,
+      290,
+      400,
+      225,
+      370
+     ],
+     [
+      "PNB",
+      345,
+      145,
+      275,
+      115,
+      390
+     ],
+     [
+      "SBI",
+      125,
+      310,
+      475,
+      170,
+      375
+     ],
+     [
+      "Indian",
+      310,
+      245,
+      165,
+      165,
+      405
+     ]
+    ]
+   }
+  },
+  "answer": 0,
+  "explanation": "2021: 310; 2025: 405.\nChange = 95.\n% change = 95/310 × 100 = 30.65%."
+ },
+ {
   "id": "qbd8e416d73b",
   "subject": "quant",
   "topic": "data-interpretation",
@@ -8746,6 +17640,444 @@
   },
   "answer": 0,
   "explanation": "2021: 355; 2025: 185.\nChange = -170.\n% change = -170/355 × 100 = -47.89%."
+ },
+ {
+  "id": "qbddcf65b7af",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "hard",
+  "question": "What is the average disbursement of the five banks in 2023 (₹ crore)?",
+  "options": [
+   "312",
+   "284",
+   "294",
+   "426"
+  ],
+  "group": {
+   "id": "gb4c3d610d17",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2021",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "BOB",
+      115,
+      335,
+      210,
+      360,
+      165
+     ],
+     [
+      "Canara",
+      280,
+      240,
+      345,
+      395,
+      595
+     ],
+     [
+      "Indian",
+      445,
+      155,
+      540,
+      145,
+      100
+     ],
+     [
+      "SBI",
+      380,
+      385,
+      120,
+      225,
+      445
+     ],
+     [
+      "Union",
+      195,
+      345,
+      205,
+      250,
+      450
+     ]
+    ]
+   }
+  },
+  "answer": 1,
+  "explanation": "2023: 210 + 345 + 540 + 120 + 205 = 1420.\nAverage = 1420/5 = 284."
+ },
+ {
+  "id": "qbf474f41bc4",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "hard",
+  "question": "What is the total amount disbursed by BOB over all the years shown (₹ crore)?",
+  "options": [
+   "1288",
+   "1136",
+   "1515",
+   "2272"
+  ],
+  "group": {
+   "id": "gad06e783e6a",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2021",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "Canara",
+      480,
+      455,
+      205,
+      565,
+      100
+     ],
+     [
+      "SBI",
+      110,
+      400,
+      450,
+      420,
+      500
+     ],
+     [
+      "Indian",
+      305,
+      310,
+      130,
+      360,
+      325
+     ],
+     [
+      "Union",
+      155,
+      460,
+      410,
+      410,
+      520
+     ],
+     [
+      "BOB",
+      520,
+      120,
+      445,
+      305,
+      125
+     ]
+    ]
+   }
+  },
+  "answer": 2,
+  "explanation": "BOB: 520 + 120 + 445 + 305 + 125 = 1515."
+ },
+ {
+  "id": "qc1732ffff6a",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "hard",
+  "question": "What is the ratio of Union's disbursement to PNB's in 2024?",
+  "options": [
+   "11:21",
+   "21:11",
+   "28:15",
+   "83:44"
+  ],
+  "group": {
+   "id": "g90a028b786f",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2021",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "Canara",
+      380,
+      335,
+      260,
+      540,
+      275
+     ],
+     [
+      "Union",
+      575,
+      325,
+      515,
+      420,
+      590
+     ],
+     [
+      "BOB",
+      565,
+      175,
+      575,
+      510,
+      325
+     ],
+     [
+      "SBI",
+      275,
+      285,
+      245,
+      260,
+      515
+     ],
+     [
+      "PNB",
+      280,
+      260,
+      140,
+      220,
+      550
+     ]
+    ]
+   }
+  },
+  "answer": 1,
+  "explanation": "2024: Union = 420, PNB = 220.\n420:220, divide by 20: 21:11."
+ },
+ {
+  "id": "qc22cf9a50ac",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "hard",
+  "question": "Which bank disbursed the most in total over all the years shown?",
+  "options": [
+   "Canara",
+   "Union",
+   "Indian",
+   "PNB"
+  ],
+  "group": {
+   "id": "g800711075d2",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2021",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "SBI",
+      215,
+      290,
+      370,
+      350,
+      350
+     ],
+     [
+      "PNB",
+      240,
+      365,
+      465,
+      440,
+      515
+     ],
+     [
+      "Indian",
+      565,
+      390,
+      195,
+      450,
+      595
+     ],
+     [
+      "Union",
+      395,
+      105,
+      205,
+      315,
+      165
+     ],
+     [
+      "Canara",
+      205,
+      335,
+      345,
+      260,
+      255
+     ]
+    ]
+   }
+  },
+  "answer": 2,
+  "explanation": "Totals: SBI 1575, PNB 2025, Indian 2195, Union 1185, Canara 1400.\nHighest: Indian (2195)."
+ },
+ {
+  "id": "qc4c624296a6",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "hard",
+  "question": "By what percent did SBI's disbursement change from 2021 to 2025? (Negative means a fall.)",
+  "options": [
+   "-18.65%",
+   "-14.63%",
+   "-19.63%",
+   "-14.72%"
+  ],
+  "group": {
+   "id": "g486a92ece1e",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2021",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "BOB",
+      460,
+      135,
+      535,
+      595,
+      495
+     ],
+     [
+      "SBI",
+      535,
+      415,
+      345,
+      550,
+      430
+     ],
+     [
+      "Canara",
+      365,
+      395,
+      565,
+      310,
+      510
+     ],
+     [
+      "Indian",
+      285,
+      200,
+      135,
+      385,
+      105
+     ],
+     [
+      "PNB",
+      225,
+      550,
+      100,
+      515,
+      100
+     ]
+    ]
+   }
+  },
+  "answer": 2,
+  "explanation": "2021: 535; 2025: 430.\nChange = -105.\n% change = -105/535 × 100 = -19.63%."
+ },
+ {
+  "id": "qc4fde5c5e78",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "hard",
+  "question": "What is the total amount disbursed by Union over all the years shown (₹ crore)?",
+  "options": [
+   "1490",
+   "1488",
+   "1489",
+   "1493"
+  ],
+  "group": {
+   "id": "g2fbd01c4d47",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2021",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "Canara",
+      550,
+      570,
+      550,
+      555,
+      155
+     ],
+     [
+      "Union",
+      100,
+      180,
+      455,
+      585,
+      170
+     ],
+     [
+      "SBI",
+      255,
+      515,
+      140,
+      130,
+      105
+     ],
+     [
+      "Indian",
+      440,
+      575,
+      430,
+      320,
+      515
+     ],
+     [
+      "PNB",
+      130,
+      535,
+      560,
+      565,
+      175
+     ]
+    ]
+   }
+  },
+  "answer": 0,
+  "explanation": "Union: 100 + 180 + 455 + 585 + 170 = 1490."
  },
  {
   "id": "qc6afba87c2a",
@@ -8894,6 +18226,152 @@
   "explanation": "Indian: 590 + 190 + 545 + 245 + 170 = 1740."
  },
  {
+  "id": "qc7d38be51e8",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "hard",
+  "question": "What is the ratio of PNB's disbursement to Indian's in 2023?",
+  "options": [
+   "25:36",
+   "27:19",
+   "107:75",
+   "36:25"
+  ],
+  "group": {
+   "id": "gfabd9375b8f",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2021",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "Canara",
+      570,
+      115,
+      550,
+      305,
+      565
+     ],
+     [
+      "BOB",
+      380,
+      510,
+      230,
+      240,
+      325
+     ],
+     [
+      "SBI",
+      240,
+      465,
+      545,
+      105,
+      195
+     ],
+     [
+      "Indian",
+      375,
+      410,
+      375,
+      480,
+      310
+     ],
+     [
+      "PNB",
+      165,
+      415,
+      540,
+      345,
+      435
+     ]
+    ]
+   }
+  },
+  "answer": 3,
+  "explanation": "2023: PNB = 540, Indian = 375.\n540:375, divide by 15: 36:25."
+ },
+ {
+  "id": "qc7fc7ce5c52",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "hard",
+  "question": "Which bank disbursed the most in total over all the years shown?",
+  "options": [
+   "PNB",
+   "Canara",
+   "SBI",
+   "Union"
+  ],
+  "group": {
+   "id": "g62d2542609d",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2021",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "SBI",
+      430,
+      575,
+      455,
+      160,
+      430
+     ],
+     [
+      "Union",
+      130,
+      145,
+      440,
+      165,
+      400
+     ],
+     [
+      "PNB",
+      485,
+      265,
+      370,
+      520,
+      195
+     ],
+     [
+      "BOB",
+      270,
+      270,
+      395,
+      150,
+      270
+     ],
+     [
+      "Canara",
+      465,
+      270,
+      515,
+      270,
+      230
+     ]
+    ]
+   }
+  },
+  "answer": 2,
+  "explanation": "Totals: SBI 2050, Union 1280, PNB 1835, BOB 1355, Canara 1750.\nHighest: SBI (2050)."
+ },
+ {
   "id": "qc84011c3915",
   "subject": "quant",
   "topic": "data-interpretation",
@@ -8967,6 +18445,152 @@
   "explanation": "2021: 140; 2025: 190.\nChange = 50.\n% change = 50/140 × 100 = 35.71%."
  },
  {
+  "id": "qce3bafb302f",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "hard",
+  "question": "By what percent did Union's disbursement change from 2021 to 2025? (Negative means a fall.)",
+  "options": [
+   "19%",
+   "25%",
+   "20%",
+   "21%"
+  ],
+  "group": {
+   "id": "g6ac13b09e08",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2021",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "Indian",
+      470,
+      465,
+      560,
+      475,
+      215
+     ],
+     [
+      "SBI",
+      275,
+      355,
+      135,
+      305,
+      265
+     ],
+     [
+      "PNB",
+      255,
+      105,
+      240,
+      485,
+      575
+     ],
+     [
+      "Union",
+      350,
+      115,
+      150,
+      320,
+      420
+     ],
+     [
+      "Canara",
+      195,
+      320,
+      420,
+      135,
+      340
+     ]
+    ]
+   }
+  },
+  "answer": 2,
+  "explanation": "2021: 350; 2025: 420.\nChange = 70.\n% change = 70/350 × 100 = 20%."
+ },
+ {
+  "id": "qceb87ce3e4d",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "hard",
+  "question": "By what percent did PNB's disbursement change from 2021 to 2025? (Negative means a fall.)",
+  "options": [
+   "81.97%",
+   "101.25%",
+   "96.43%",
+   "93.43%"
+  ],
+  "group": {
+   "id": "g90a028b786f",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2021",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "Canara",
+      380,
+      335,
+      260,
+      540,
+      275
+     ],
+     [
+      "Union",
+      575,
+      325,
+      515,
+      420,
+      590
+     ],
+     [
+      "BOB",
+      565,
+      175,
+      575,
+      510,
+      325
+     ],
+     [
+      "SBI",
+      275,
+      285,
+      245,
+      260,
+      515
+     ],
+     [
+      "PNB",
+      280,
+      260,
+      140,
+      220,
+      550
+     ]
+    ]
+   }
+  },
+  "answer": 2,
+  "explanation": "2021: 280; 2025: 550.\nChange = 270.\n% change = 270/280 × 100 = 96.43%."
+ },
+ {
   "id": "qd0d89e4a042",
   "subject": "quant",
   "topic": "data-interpretation",
@@ -9038,6 +18662,79 @@
   },
   "answer": 3,
   "explanation": "Totals: BOB 2115, Indian 1590, Union 1590, Canara 1770, SBI 1685.\nHighest: BOB (2115)."
+ },
+ {
+  "id": "qd1987bd50ef",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "hard",
+  "question": "What is the total amount disbursed by PNB over all the years shown (₹ crore)?",
+  "options": [
+   "1899",
+   "950",
+   "1900",
+   "2090"
+  ],
+  "group": {
+   "id": "gfabd9375b8f",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2021",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "Canara",
+      570,
+      115,
+      550,
+      305,
+      565
+     ],
+     [
+      "BOB",
+      380,
+      510,
+      230,
+      240,
+      325
+     ],
+     [
+      "SBI",
+      240,
+      465,
+      545,
+      105,
+      195
+     ],
+     [
+      "Indian",
+      375,
+      410,
+      375,
+      480,
+      310
+     ],
+     [
+      "PNB",
+      165,
+      415,
+      540,
+      345,
+      435
+     ]
+    ]
+   }
+  },
+  "answer": 2,
+  "explanation": "PNB: 165 + 415 + 540 + 345 + 435 = 1900."
  },
  {
   "id": "qd2ffd2890a0",
@@ -9332,6 +19029,152 @@
   "explanation": "2021: 150; 2025: 545.\nChange = 395.\n% change = 395/150 × 100 = 263.33%."
  },
  {
+  "id": "qdc98208a7ba",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "hard",
+  "question": "Which bank disbursed the most in total over all the years shown?",
+  "options": [
+   "SBI",
+   "Indian",
+   "Canara",
+   "Union"
+  ],
+  "group": {
+   "id": "gb4c3d610d17",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2021",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "BOB",
+      115,
+      335,
+      210,
+      360,
+      165
+     ],
+     [
+      "Canara",
+      280,
+      240,
+      345,
+      395,
+      595
+     ],
+     [
+      "Indian",
+      445,
+      155,
+      540,
+      145,
+      100
+     ],
+     [
+      "SBI",
+      380,
+      385,
+      120,
+      225,
+      445
+     ],
+     [
+      "Union",
+      195,
+      345,
+      205,
+      250,
+      450
+     ]
+    ]
+   }
+  },
+  "answer": 2,
+  "explanation": "Totals: BOB 1185, Canara 1855, Indian 1385, SBI 1555, Union 1445.\nHighest: Canara (1855)."
+ },
+ {
+  "id": "qe6b887dfa77",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "hard",
+  "question": "What is the average disbursement of the five banks in 2022 (₹ crore)?",
+  "options": [
+   "474",
+   "485",
+   "570",
+   "475"
+  ],
+  "group": {
+   "id": "g2fbd01c4d47",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2021",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "Canara",
+      550,
+      570,
+      550,
+      555,
+      155
+     ],
+     [
+      "Union",
+      100,
+      180,
+      455,
+      585,
+      170
+     ],
+     [
+      "SBI",
+      255,
+      515,
+      140,
+      130,
+      105
+     ],
+     [
+      "Indian",
+      440,
+      575,
+      430,
+      320,
+      515
+     ],
+     [
+      "PNB",
+      130,
+      535,
+      560,
+      565,
+      175
+     ]
+    ]
+   }
+  },
+  "answer": 3,
+  "explanation": "2022: 570 + 180 + 515 + 575 + 535 = 2375.\nAverage = 2375/5 = 475."
+ },
+ {
   "id": "qe6b8a2645f3",
   "subject": "quant",
   "topic": "data-interpretation",
@@ -9405,6 +19248,152 @@
   "explanation": "2021: 520 + 220 + 190 + 550 + 230 = 1710.\nAverage = 1710/5 = 342."
  },
  {
+  "id": "qe76e826c0c1",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "hard",
+  "question": "Which bank disbursed the most in total over all the years shown?",
+  "options": [
+   "PNB",
+   "SBI",
+   "Union",
+   "Indian"
+  ],
+  "group": {
+   "id": "g5db1629104f",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2021",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "Indian",
+      240,
+      550,
+      510,
+      330,
+      280
+     ],
+     [
+      "Canara",
+      130,
+      115,
+      240,
+      190,
+      555
+     ],
+     [
+      "SBI",
+      310,
+      505,
+      170,
+      485,
+      545
+     ],
+     [
+      "Union",
+      195,
+      515,
+      165,
+      110,
+      335
+     ],
+     [
+      "PNB",
+      535,
+      160,
+      390,
+      575,
+      435
+     ]
+    ]
+   }
+  },
+  "answer": 0,
+  "explanation": "Totals: Indian 1910, Canara 1230, SBI 2015, Union 1320, PNB 2095.\nHighest: PNB (2095)."
+ },
+ {
+  "id": "qe7c4f1bec59",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "hard",
+  "question": "By what percent did BOB's disbursement change from 2021 to 2025? (Negative means a fall.)",
+  "options": [
+   "16.89%",
+   "17%",
+   "17.89%",
+   "22.89%"
+  ],
+  "group": {
+   "id": "g4dbaab904b6",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2021",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "SBI",
+      380,
+      245,
+      365,
+      480,
+      105
+     ],
+     [
+      "Canara",
+      530,
+      580,
+      330,
+      155,
+      555
+     ],
+     [
+      "BOB",
+      475,
+      130,
+      155,
+      360,
+      560
+     ],
+     [
+      "Union",
+      330,
+      225,
+      580,
+      530,
+      510
+     ],
+     [
+      "PNB",
+      365,
+      380,
+      365,
+      380,
+      215
+     ]
+    ]
+   }
+  },
+  "answer": 2,
+  "explanation": "2021: 475; 2025: 560.\nChange = 85.\n% change = 85/475 × 100 = 17.89%."
+ },
+ {
   "id": "qe7d6c172611",
   "subject": "quant",
   "topic": "data-interpretation",
@@ -9476,6 +19465,79 @@
   },
   "answer": 0,
   "explanation": "Totals: SBI 1915, BOB 1915, Union 1320, Canara 2165, Indian 1565.\nHighest: Canara (2165)."
+ },
+ {
+  "id": "qe83dec34e54",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "hard",
+  "question": "What is the average disbursement of the five banks in 2025 (₹ crore)?",
+  "options": [
+   "451",
+   "376",
+   "378",
+   "366"
+  ],
+  "group": {
+   "id": "g800711075d2",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2021",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "SBI",
+      215,
+      290,
+      370,
+      350,
+      350
+     ],
+     [
+      "PNB",
+      240,
+      365,
+      465,
+      440,
+      515
+     ],
+     [
+      "Indian",
+      565,
+      390,
+      195,
+      450,
+      595
+     ],
+     [
+      "Union",
+      395,
+      105,
+      205,
+      315,
+      165
+     ],
+     [
+      "Canara",
+      205,
+      335,
+      345,
+      260,
+      255
+     ]
+    ]
+   }
+  },
+  "answer": 1,
+  "explanation": "2025: 350 + 515 + 595 + 165 + 255 = 1880.\nAverage = 1880/5 = 376."
  },
  {
   "id": "qe8c4893e16d",
@@ -9989,6 +20051,79 @@
   "explanation": "Totals: Canara 1485, SBI 2130, BOB 1540, Indian 1770, PNB 1365.\nHighest: SBI (2130)."
  },
  {
+  "id": "qef4ac48cb1c",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "hard",
+  "question": "Which bank disbursed the most in total over all the years shown?",
+  "options": [
+   "Union",
+   "SBI",
+   "BOB",
+   "Canara"
+  ],
+  "group": {
+   "id": "g4dbaab904b6",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2021",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "SBI",
+      380,
+      245,
+      365,
+      480,
+      105
+     ],
+     [
+      "Canara",
+      530,
+      580,
+      330,
+      155,
+      555
+     ],
+     [
+      "BOB",
+      475,
+      130,
+      155,
+      360,
+      560
+     ],
+     [
+      "Union",
+      330,
+      225,
+      580,
+      530,
+      510
+     ],
+     [
+      "PNB",
+      365,
+      380,
+      365,
+      380,
+      215
+     ]
+    ]
+   }
+  },
+  "answer": 0,
+  "explanation": "Totals: SBI 1575, Canara 2150, BOB 1680, Union 2175, PNB 1705.\nHighest: Union (2175)."
+ },
+ {
   "id": "qef59be38371",
   "subject": "quant",
   "topic": "data-interpretation",
@@ -10060,6 +20195,79 @@
   },
   "answer": 3,
   "explanation": "2021: 475; 2025: 260.\nChange = -215.\n% change = -215/475 × 100 = -45.26%."
+ },
+ {
+  "id": "qf25c22b1cda",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "hard",
+  "question": "What is the ratio of SBI's disbursement to BOB's in 2021?",
+  "options": [
+   "27:43",
+   "86:55",
+   "85:54",
+   "43:27"
+  ],
+  "group": {
+   "id": "g62d2542609d",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2021",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "SBI",
+      430,
+      575,
+      455,
+      160,
+      430
+     ],
+     [
+      "Union",
+      130,
+      145,
+      440,
+      165,
+      400
+     ],
+     [
+      "PNB",
+      485,
+      265,
+      370,
+      520,
+      195
+     ],
+     [
+      "BOB",
+      270,
+      270,
+      395,
+      150,
+      270
+     ],
+     [
+      "Canara",
+      465,
+      270,
+      515,
+      270,
+      230
+     ]
+    ]
+   }
+  },
+  "answer": 3,
+  "explanation": "2021: SBI = 430, BOB = 270.\n430:270, divide by 10: 43:27."
  },
  {
   "id": "qf46f0233fba",
@@ -10208,6 +20416,152 @@
   "explanation": "2022: 245 + 215 + 440 + 315 + 460 = 1675.\nAverage = 1675/5 = 335."
  },
  {
+  "id": "qf7ad80f77b0",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "hard",
+  "question": "Which bank disbursed the most in total over all the years shown?",
+  "options": [
+   "Indian",
+   "SBI",
+   "BOB",
+   "PNB"
+  ],
+  "group": {
+   "id": "gdaed981585b",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2021",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "Canara",
+      365,
+      275,
+      510,
+      265,
+      135
+     ],
+     [
+      "BOB",
+      520,
+      290,
+      400,
+      225,
+      370
+     ],
+     [
+      "PNB",
+      345,
+      145,
+      275,
+      115,
+      390
+     ],
+     [
+      "SBI",
+      125,
+      310,
+      475,
+      170,
+      375
+     ],
+     [
+      "Indian",
+      310,
+      245,
+      165,
+      165,
+      405
+     ]
+    ]
+   }
+  },
+  "answer": 2,
+  "explanation": "Totals: Canara 1550, BOB 1805, PNB 1270, SBI 1455, Indian 1290.\nHighest: BOB (1805)."
+ },
+ {
+  "id": "qf7b2aeb4e20",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "hard",
+  "question": "By what percent did Indian's disbursement change from 2021 to 2025? (Negative means a fall.)",
+  "options": [
+   "-17.33%",
+   "-14.73%",
+   "-19.93%",
+   "-15.33%"
+  ],
+  "group": {
+   "id": "gfabd9375b8f",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2021",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "Canara",
+      570,
+      115,
+      550,
+      305,
+      565
+     ],
+     [
+      "BOB",
+      380,
+      510,
+      230,
+      240,
+      325
+     ],
+     [
+      "SBI",
+      240,
+      465,
+      545,
+      105,
+      195
+     ],
+     [
+      "Indian",
+      375,
+      410,
+      375,
+      480,
+      310
+     ],
+     [
+      "PNB",
+      165,
+      415,
+      540,
+      345,
+      435
+     ]
+    ]
+   }
+  },
+  "answer": 0,
+  "explanation": "2021: 375; 2025: 310.\nChange = -65.\n% change = -65/375 × 100 = -17.33%."
+ },
+ {
   "id": "qfa390f0195d",
   "subject": "quant",
   "topic": "data-interpretation",
@@ -10354,6 +20708,79 @@
   "explanation": "Totals: SBI 1595, Canara 1900, BOB 1455, Union 1455, Indian 2100.\nHighest: Indian (2100)."
  },
  {
+  "id": "qfb24b81bc79",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "hard",
+  "question": "What is the ratio of BOB's disbursement to SBI's in 2023?",
+  "options": [
+   "43:53",
+   "22:27",
+   "45:53",
+   "44:53"
+  ],
+  "group": {
+   "id": "g7964374f400",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2021",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "BOB",
+      485,
+      365,
+      220,
+      460,
+      285
+     ],
+     [
+      "PNB",
+      560,
+      500,
+      585,
+      405,
+      495
+     ],
+     [
+      "Union",
+      405,
+      235,
+      180,
+      585,
+      275
+     ],
+     [
+      "Indian",
+      145,
+      410,
+      425,
+      355,
+      245
+     ],
+     [
+      "SBI",
+      470,
+      455,
+      265,
+      425,
+      230
+     ]
+    ]
+   }
+  },
+  "answer": 3,
+  "explanation": "2023: BOB = 220, SBI = 265.\n220:265, divide by 5: 44:53."
+ },
+ {
   "id": "qfb9cb592c4b",
   "subject": "quant",
   "topic": "data-interpretation",
@@ -10425,6 +20852,79 @@
   },
   "answer": 3,
   "explanation": "2025: PNB = 260, SBI = 280.\n260:280, divide by 20: 13:14."
+ },
+ {
+  "id": "qfdc27e4bc56",
+  "subject": "quant",
+  "topic": "data-interpretation",
+  "level": "hard",
+  "question": "By what percent did BOB's disbursement change from 2021 to 2025? (Negative means a fall.)",
+  "options": [
+   "0%",
+   "10%",
+   "2%",
+   "-3%"
+  ],
+  "group": {
+   "id": "g62d2542609d",
+   "kind": "table",
+   "title": "Data interpretation",
+   "setup": {
+    "caption": "Loans disbursed by five banks (₹ crore)",
+    "columns": [
+     "Bank",
+     "2021",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "SBI",
+      430,
+      575,
+      455,
+      160,
+      430
+     ],
+     [
+      "Union",
+      130,
+      145,
+      440,
+      165,
+      400
+     ],
+     [
+      "PNB",
+      485,
+      265,
+      370,
+      520,
+      195
+     ],
+     [
+      "BOB",
+      270,
+      270,
+      395,
+      150,
+      270
+     ],
+     [
+      "Canara",
+      465,
+      270,
+      515,
+      270,
+      230
+     ]
+    ]
+   }
+  },
+  "answer": 0,
+  "explanation": "2021: 270; 2025: 270.\nChange = 0.\n% change = 0/270 × 100 = 0%."
  },
  {
   "id": "qfe8382f7e35",

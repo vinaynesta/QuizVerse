@@ -11,6 +11,7 @@ QuizVerse is a hobby project, so the goal is to run it for **€0 a month** whil
 | Static quiz files | Served with the app; they could also live on free static hosting |
 | HTTPS and a domain | A free subdomain plus a free TLS certificate |
 | Email (optional) | Only for password reset and reminders; can stay off until needed |
+| MCP server (AI assistants) | Runs inside the app at `/mcp`; no extra service, no model calls, no cost. A host that sleeps makes the first assistant request after a break slow. |
 
 The app is designed so that **no feature depends on a paid service**: email is off unless configured, practice quizzes work offline, and scoring runs on the server from a key file.
 

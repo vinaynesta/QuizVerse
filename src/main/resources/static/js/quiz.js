@@ -5,6 +5,7 @@ import {
 import { storeOfflineAttempt, storePendingAttempt } from "./pending.js";
 import { shareResult } from "./share.js";
 import { attemptStrategy, strategyTips } from "./strategy.js";
+import { isFigure, optionHtml, richTextHtml } from "./figures.js";
 import {
   dailyQuestions, groupSetupHtml, istToday, loadTopicPool, questionsById, shuffled, techDailyQuestions,
 } from "./questions.js";
@@ -86,10 +87,10 @@ function showLink(el, label, url) {
   el.replaceChildren(label, a);
 }
 
+/** Escapes text for HTML element content and attribute values (& < > " '). */
 function escapeHtml(text) {
-  const div = document.createElement("div");
-  div.textContent = text;
-  return div.innerHTML;
+  return String(text ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;").replace(/'/g, "&#39;");
 }
 
 // Hindi (#18): questions with a "hi" version show it when the viewer picks हिंदी; options are numbers and stay as they are.
@@ -164,10 +165,43 @@ function saveProgress() {
 function loadProgress() {
   try {
     const saved = JSON.parse(localStorage.getItem(PROGRESS_KEY));
-    return saved && saved.key === quizKey() ? saved : null;
+    return saved && saved.key === quizKey() ? cleanProgress(saved) : null;
   } catch {
     return null;
   }
+}
+
+const QUESTION_ID = /^q[0-9a-f]{11}$/;
+const clampInt = (x, max) => Math.max(0, Math.min(max, Math.floor(Number(x)) || 0));
+
+/**
+ * Saved progress comes from localStorage, which anything on this origin (or a browser extension) can edit, so every
+ * field is checked and coerced before it is used to rebuild the quiz or the result page. Anything malformed means
+ * no resume.
+ */
+function cleanProgress(saved) {
+  const choices = saved.answers;
+  if (!Array.isArray(choices) || choices.length > 500
+      || !choices.every((a) => a === null || (Number.isInteger(a) && a >= 0 && a <= 9))) return null;
+  // Per-question lists always come back with one entry per question (padded with false or 0).
+  const perQuestion = (list, map) => (Array.isArray(list) ? choices.map((_, i) => map(list[i])) : null);
+  const flags = (list) => perQuestion(list, Boolean);
+  const numbers = (list, max) => (Array.isArray(list) ? list.slice(0, 500).map((x) => clampInt(x, max)) : null);
+  const ids = saved.questionIds;
+  return {
+    key: String(saved.key),
+    endAt: Number.isFinite(saved.endAt) ? saved.endAt : 0,
+    current: clampInt(saved.current, 500),
+    answers: choices.slice(),
+    marked: flags(saved.marked),
+    visited: flags(saved.visited),
+    seconds: perQuestion(saved.seconds, (x) => clampInt(x, 36000)),
+    secIdx: clampInt(saved.secIdx, 50),
+    sectionUsed: numbers(saved.sectionUsed, 36000),
+    startToken: typeof saved.startToken === "string" && /^[A-Za-z0-9._~+/=-]{1,1000}$/.test(saved.startToken) ? saved.startToken : null,
+    extraTime: saved.extraTime === undefined ? undefined : Boolean(saved.extraTime),
+    questionIds: Array.isArray(ids) && ids.length <= 500 && ids.every((id) => typeof id === "string" && QUESTION_ID.test(id)) ? ids : null,
+  };
 }
 
 function clearProgress() {
@@ -251,6 +285,8 @@ async function loadPractice() {
     // Built on the results screen; questions come from the cached topic pools, so no login is needed.
     let retryIds = [];
     try { retryIds = JSON.parse(sessionStorage.getItem(RETRY_KEY) || "[]"); } catch { retryIds = []; }
+    // Session storage is editable too: keep only real question ids.
+    retryIds = Array.isArray(retryIds) ? retryIds.filter((id) => typeof id === "string" && QUESTION_ID.test(id)).slice(0, 500) : [];
     const retryQs = await questionsById(retryIds);
     if (retryQs.length === 0) {
       showStartError("Nothing to retry", 'Finish a quiz and pick "Retry wrong answers" on its results. <a href="index.html">Take a quiz</a>.');
@@ -373,6 +409,9 @@ let negativeMarking = 0.25;
 const STANDING_MIN_PLAYERS = 10;
 /** "1/3" reads better than 0.333; quarters stay as 0.25. */
 const penaltyText = () => (Math.abs(negativeMarking - 1 / 3) < 1e-9 ? "1/3" : String(negativeMarking));
+/** The penalty rule as a sentence; SSB OIR has none. */
+const penaltySentence = () => (negativeMarking > 0
+  ? `Each wrong answer costs ${penaltyText()} of the question's marks.` : "There is no negative marking.");
 
 function quizTitle() {
   if (practice) return practice.title;
@@ -397,7 +436,7 @@ function renderStart() {
     const sum = (k) => secs.reduce((n, x) => n + x[k], 0);
     const missing = stage.unavailable.map((u) => u.name);
     info = `${sum("questions")} questions, ${sum("marks")} marks, ${sum("minutes")} minutes in ${secs.length} sections: ${
-      secs.map((x) => `${x.name} (${x.minutes} min)`).join(", ")}. Each section has its own timer and locks when its time is up or you submit it. Each wrong answer costs ${penaltyText()} of the question's marks.${
+      secs.map((x) => `${x.name} (${x.minutes} min)`).join(", ")}. Each section has its own timer and locks when its time is up or you submit it. ${penaltySentence()}${
       missing.length ? ` ${missing.join(" and ")} ${missing.length > 1 ? "have" : "has"} no questions yet and ${missing.length > 1 ? "are" : "is"} left out.` : ""}`;
   } else if (practice) {
     info = timed()
@@ -405,7 +444,7 @@ function renderStart() {
       : `${practice.description}`;
   } else {
     info = timed()
-      ? `${section.questions} questions, ${section.marks} marks, ${section.minutes} minutes. Each wrong answer costs ${penaltyText()} of the question's marks.`
+      ? `${section.questions} questions, ${section.marks} marks, ${section.minutes} minutes. ${penaltySentence()}`
       : "Untimed practice. You see the answer after each question.";
   }
   $("start-info").textContent = info;
@@ -586,7 +625,7 @@ function optionsHtml(q, selected) {
   return q.options
     .map(
       (opt, i) =>
-        `<div class="option${selected === i ? " selected" : ""}" data-index="${i}" role="button" tabindex="0" aria-pressed="${selected === i}">${escapeHtml(opt)}</div>`
+        `<div class="option${selected === i ? " selected" : ""}" data-index="${i}" role="button" tabindex="0" aria-pressed="${selected === i}">${optionHtml(opt)}</div>`
     )
     .join("");
 }
@@ -613,7 +652,7 @@ function showQuestion() {
         ${questionToolsHtml(q)}
       </div>
       ${groupSetupHtml(q)}
-      <p${inHindi(q) ? ' lang="hi"' : ""}>${escapeHtml(questionText(q))}${inHindi(q) && q.hi.needsReview
+      <p${inHindi(q) ? ' lang="hi"' : ""}>${richTextHtml(questionText(q))}${inHindi(q) && q.hi.needsReview
         ? ' <span class="badge needs-review" title="Machine-drafted Hindi, still being checked">Draft</span>' : ""}</p>
       <div class="options">${optionsHtml(q, answers[current])}</div>
     </div>`;
@@ -737,7 +776,8 @@ function revealPractice() {
     else if (k === chosen) opt.classList.add("incorrect");
   });
   const ok = chosen === q.answer;
-  showResult(ok ? "Correct!" : `Incorrect. The correct answer is: ${q.options[q.answer]}`, ok);
+  const right = isFigure(q.options[q.answer]) ? `option ${"ABCDE"[q.answer]}` : q.options[q.answer];
+  showResult(ok ? "Correct!" : `Incorrect. The correct answer is: ${right}`, ok);
   if (explanationText(q)) showExplanation(explanationText(q));
   $("prev-button").style.display = current > 0 ? "block" : "none";
   if (current < questions.length - 1) {
@@ -978,7 +1018,7 @@ function showResults(thisSectionSecs) {
       const kind = a === null ? "skipped" : a === q.answer ? "right" : "wrong";
       const label = { skipped: "Not attempted", right: "Correct", wrong: "Wrong" }[kind];
       const star = user
-        ? `<button type="button" class="tool-button bookmark review-bookmark${bookmarked.has(q.id) ? " on" : ""}" data-id="${q.id}">${
+        ? `<button type="button" class="tool-button bookmark review-bookmark${bookmarked.has(q.id) ? " on" : ""}" data-id="${escapeHtml(q.id)}">${
           bookmarked.has(q.id) ? "★" : "☆"}</button>`
         : "";
       const heading = mock && sectionStart(i) === i
@@ -986,13 +1026,13 @@ function showResults(thisSectionSecs) {
       return `${heading}
       <div class="review-item ${kind}">
         <div class="review-head"><strong>Q${i - sectionStart(i) + 1}</strong>
-          <span class="review-tools"><span class="review-time">${seconds[i]}s</span>${star}
-            <button type="button" class="tool-button review-report" data-id="${q.id}" title="Report">⚑</button>
+          <span class="review-tools"><span class="review-time">${clampInt(seconds[i], 36000)}s</span>${star}
+            <button type="button" class="tool-button review-report" data-id="${escapeHtml(q.id)}" title="Report">⚑</button>
             <span class="badge ${kind}">${label}</span></span></div>
         ${q.group && (i === 0 || !questions[i - 1].group || questions[i - 1].group.id !== q.group.id) ? groupSetupHtml(q) : ""}
-        <p class="review-q"${inHindi(q) ? ' lang="hi"' : ""}>${escapeHtml(questionText(q))}</p>
-        <p><span class="review-key">Your answer</span> ${a === null ? "&mdash;" : escapeHtml(q.options[a])}</p>
-        <p><span class="review-key">Correct answer</span> ${escapeHtml(q.options[q.answer])}</p>
+        <p class="review-q"${inHindi(q) ? ' lang="hi"' : ""}>${richTextHtml(questionText(q))}</p>
+        <p><span class="review-key">Your answer</span> ${a === null ? "&mdash;" : optionHtml(q.options[a])}</p>
+        <p><span class="review-key">Correct answer</span> ${optionHtml(q.options[q.answer])}</p>
         ${explanationText(q) ? `<p class="review-expl"${inHindi(q) ? ' lang="hi"' : ""}>${escapeHtml(explanationText(q))}</p>` : ""}
       </div>`;
     })
@@ -1014,7 +1054,7 @@ function showResults(thisSectionSecs) {
           <div class="strategy-cell wrong"><b>${strategy.counts.wrong}</b><span>Wrong (${fmtTime(strategy.times.wrong)})</span></div>
           <div class="strategy-cell skipped"><b>${strategy.counts.skipped}</b><span>Skipped</span></div>
         </div>
-        <p class="strategy-note">Quick means at or under ${strategy.medianCorrectSeconds}s, the typical time for your correct answers here.</p>
+        <p class="strategy-note">Quick means at or under ${clampInt(strategy.medianCorrectSeconds, 36000)}s, the typical time for your correct answers here.</p>
         ${tips.map((t) => `<p class="strategy-tip">${escapeHtml(t)}</p>`).join("")}
       </section>` : "";
   const avgSecs = attempted ? Math.round(
@@ -1025,7 +1065,7 @@ function showResults(thisSectionSecs) {
       <div class="score-ring" style="--pct:${pct.toFixed(1)}">
         <div class="score-inner"><span class="score-num">${Number(score.toFixed(2))}</span><span class="score-max">out of ${maxMarks}</span></div>
       </div>
-      ${timed() ? '<p class="score-note">Negative marking applied</p>' : ""}
+      ${timed() && negativeMarking > 0 ? '<p class="score-note">Negative marking applied</p>' : ""}
       <div class="stat-row">
         <div class="stat right"><b>${correct}</b><span>Correct</span></div>
         <div class="stat wrong"><b>${wrong}</b><span>Wrong</span></div>

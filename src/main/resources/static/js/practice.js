@@ -6,10 +6,10 @@ const $ = (id) => document.getElementById(id);
 const preselected = new Set((new URLSearchParams(window.location.search).get("topics") || "").split(","));
 let listing = null;
 
+/** Escapes text for HTML element content and attribute values (& < > " '). */
 function escapeHtml(text) {
-  const div = document.createElement("div");
-  div.textContent = text;
-  return div.innerHTML;
+  return String(text ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;").replace(/'/g, "&#39;");
 }
 
 function render() {
@@ -17,8 +17,8 @@ function render() {
     .map((s) => `
       <fieldset class="topic-group">
         <legend>${escapeHtml(s.name)}
-          <button type="button" class="link-button" data-all="${s.id}">All</button>
-          <button type="button" class="link-button" data-none="${s.id}">None</button></legend>
+          <button type="button" class="link-button" data-all="${escapeHtml(s.id)}">All</button>
+          <button type="button" class="link-button" data-none="${escapeHtml(s.id)}">None</button></legend>
         <div class="topic-chips">${s.topics
           .map((t) => {
             const value = `${s.id}/${t.id}`;
