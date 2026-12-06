@@ -1,0 +1,2852 @@
+[
+ {
+  "subject": "quant",
+  "kind": "table",
+  "title": "Data interpretation",
+  "setup": {
+   "caption": "Loans disbursed by five banks (₹ crore)",
+   "columns": [
+    "Bank",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "rows": [
+    [
+     "BOB",
+     460,
+     135,
+     535,
+     595,
+     495
+    ],
+    [
+     "SBI",
+     535,
+     415,
+     345,
+     550,
+     430
+    ],
+    [
+     "Canara",
+     365,
+     395,
+     565,
+     310,
+     510
+    ],
+    [
+     "Indian",
+     285,
+     200,
+     135,
+     385,
+     105
+    ],
+    [
+     "PNB",
+     225,
+     550,
+     100,
+     515,
+     100
+    ]
+   ]
+  },
+  "questions": [
+   {
+    "topic": "data-interpretation",
+    "question": "What is the total amount disbursed by BOB over all the years shown (₹ crore)?",
+    "options": [
+     "2220",
+     "1110",
+     "2775",
+     "2109"
+    ],
+    "answer": 0,
+    "explanation": "BOB: 460 + 135 + 535 + 595 + 495 = 2220."
+   },
+   {
+    "topic": "data-interpretation",
+    "question": "What is the ratio of BOB's disbursement to SBI's in 2024?",
+    "options": [
+     "110:119",
+     "119:110",
+     "119:111",
+     "59:55"
+    ],
+    "answer": 1,
+    "explanation": "2024: BOB = 595, SBI = 550.\n595:550, divide by 5: 119:110."
+   },
+   {
+    "topic": "data-interpretation",
+    "question": "By what percent did SBI's disbursement change from 2021 to 2025? (Negative means a fall.)",
+    "options": [
+     "-18.65%",
+     "-14.63%",
+     "-19.63%",
+     "-14.72%"
+    ],
+    "answer": 2,
+    "explanation": "2021: 535; 2025: 430.\nChange = -105.\n% change = -105/535 × 100 = -19.63%."
+   },
+   {
+    "topic": "data-interpretation",
+    "question": "What is the average disbursement of the five banks in 2024 (₹ crore)?",
+    "options": [
+     "447",
+     "473",
+     "474",
+     "471"
+    ],
+    "answer": 3,
+    "explanation": "2024: 595 + 550 + 310 + 385 + 515 = 2355.\nAverage = 2355/5 = 471."
+   },
+   {
+    "topic": "data-interpretation",
+    "question": "Which bank disbursed the most in total over all the years shown?",
+    "options": [
+     "SBI",
+     "PNB",
+     "BOB",
+     "Canara"
+    ],
+    "answer": 0,
+    "explanation": "Totals: BOB 2220, SBI 2275, Canara 2145, Indian 1110, PNB 1490.\nHighest: SBI (2275)."
+   }
+  ],
+  "id": "g2-hard-1"
+ },
+ {
+  "subject": "reasoning",
+  "kind": "text",
+  "title": "Puzzle",
+  "setup": "6 people, Gautam, Jaya, Kiran, Lata, Neha, Rahul, live on the 6 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: blue, green, pink, red, white, yellow.\nKiran lives on a floor above Lata.\nKiran lives on a floor above Jaya.\nLata lives on a floor above Rahul.\nExactly one person lives between Neha and Gautam.\nGautam lives on a floor above Neha.\nJaya lives on the ground floor (floor 1).\nNeha lives on a floor above Rahul.\nGautam lives on a floor above Kiran.\nNeha likes red.\nLata likes blue.\nThe person on floor 1 likes white.\nKiran likes pink.\nRahul likes yellow.\nThe person on floor 6 likes green.",
+  "questions": [
+   {
+    "topic": "puzzle",
+    "question": "Who lives on the top floor?",
+    "options": [
+     "Rahul",
+     "Gautam",
+     "Neha",
+     "Lata"
+    ],
+    "answer": 1,
+    "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Jaya (white), 2 Rahul (yellow), 3 Lata (blue), 4 Neha (red), 5 Kiran (pink), 6 Gautam (green).\nTop floor: Gautam."
+   },
+   {
+    "topic": "puzzle",
+    "question": "Which colour does Gautam like?",
+    "options": [
+     "red",
+     "yellow",
+     "green",
+     "pink"
+    ],
+    "answer": 2,
+    "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Jaya (white), 2 Rahul (yellow), 3 Lata (blue), 4 Neha (red), 5 Kiran (pink), 6 Gautam (green).\nGautam: green."
+   },
+   {
+    "topic": "puzzle",
+    "question": "Who lives immediately above Rahul?",
+    "options": [
+     "Gautam",
+     "Kiran",
+     "Rahul",
+     "Lata"
+    ],
+    "answer": 3,
+    "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Jaya (white), 2 Rahul (yellow), 3 Lata (blue), 4 Neha (red), 5 Kiran (pink), 6 Gautam (green).\nFloor 3: Lata."
+   },
+   {
+    "topic": "puzzle",
+    "question": "On which floor does the person who likes pink live?",
+    "options": [
+     "5",
+     "4",
+     "3",
+     "2"
+    ],
+    "answer": 0,
+    "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Jaya (white), 2 Rahul (yellow), 3 Lata (blue), 4 Neha (red), 5 Kiran (pink), 6 Gautam (green).\npink is Kiran's colour; Kiran is on floor 5."
+   },
+   {
+    "topic": "puzzle",
+    "question": "How many people live between Kiran and Gautam?",
+    "options": [
+     "3",
+     "0",
+     "4",
+     "2"
+    ],
+    "answer": 1,
+    "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Jaya (white), 2 Rahul (yellow), 3 Lata (blue), 4 Neha (red), 5 Kiran (pink), 6 Gautam (green).\nKiran is on floor 5, Gautam on floor 6: 0 between."
+   }
+  ],
+  "id": "g2-hard-2"
+ },
+ {
+  "subject": "quant",
+  "kind": "table",
+  "title": "Data interpretation",
+  "setup": {
+   "caption": "Loans disbursed by five banks (₹ crore)",
+   "columns": [
+    "Bank",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "rows": [
+    [
+     "SBI",
+     430,
+     575,
+     455,
+     160,
+     430
+    ],
+    [
+     "Union",
+     130,
+     145,
+     440,
+     165,
+     400
+    ],
+    [
+     "PNB",
+     485,
+     265,
+     370,
+     520,
+     195
+    ],
+    [
+     "BOB",
+     270,
+     270,
+     395,
+     150,
+     270
+    ],
+    [
+     "Canara",
+     465,
+     270,
+     515,
+     270,
+     230
+    ]
+   ]
+  },
+  "questions": [
+   {
+    "topic": "data-interpretation",
+    "question": "What is the total amount disbursed by SBI over all the years shown (₹ crore)?",
+    "options": [
+     "2049",
+     "1640",
+     "2050",
+     "1538"
+    ],
+    "answer": 2,
+    "explanation": "SBI: 430 + 575 + 455 + 160 + 430 = 2050."
+   },
+   {
+    "topic": "data-interpretation",
+    "question": "What is the ratio of SBI's disbursement to BOB's in 2021?",
+    "options": [
+     "27:43",
+     "86:55",
+     "85:54",
+     "43:27"
+    ],
+    "answer": 3,
+    "explanation": "2021: SBI = 430, BOB = 270.\n430:270, divide by 10: 43:27."
+   },
+   {
+    "topic": "data-interpretation",
+    "question": "By what percent did BOB's disbursement change from 2021 to 2025? (Negative means a fall.)",
+    "options": [
+     "0%",
+     "10%",
+     "2%",
+     "-3%"
+    ],
+    "answer": 0,
+    "explanation": "2021: 270; 2025: 270.\nChange = 0.\n% change = 0/270 × 100 = 0%."
+   },
+   {
+    "topic": "data-interpretation",
+    "question": "What is the average disbursement of the five banks in 2021 (₹ crore)?",
+    "options": [
+     "303",
+     "356",
+     "351",
+     "320"
+    ],
+    "answer": 1,
+    "explanation": "2021: 430 + 130 + 485 + 270 + 465 = 1780.\nAverage = 1780/5 = 356."
+   },
+   {
+    "topic": "data-interpretation",
+    "question": "Which bank disbursed the most in total over all the years shown?",
+    "options": [
+     "PNB",
+     "Canara",
+     "SBI",
+     "Union"
+    ],
+    "answer": 2,
+    "explanation": "Totals: SBI 2050, Union 1280, PNB 1835, BOB 1355, Canara 1750.\nHighest: SBI (2050)."
+   }
+  ],
+  "id": "g2-hard-3"
+ },
+ {
+  "subject": "reasoning",
+  "kind": "text",
+  "title": "Puzzle",
+  "setup": "6 people, Gautam, Imran, Kiran, Manoj, Priya, Varun, live on the 6 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: black, blue, green, pink, white, yellow.\nKiran lives on a floor above Gautam.\nExactly one person lives between Manoj and Varun.\nKiran lives on a floor above Manoj.\nImran lives on a floor above Manoj.\nKiran lives on an odd-numbered floor.\nExactly one person lives between Priya and Imran.\nGautam lives on a floor above Manoj.\nPriya lives on a floor above Imran.\nKiran likes white.\nImran likes pink.\nPriya likes green.\nThe person on floor 3 likes black.\nGautam likes yellow.\nManoj likes blue.",
+  "questions": [
+   {
+    "topic": "puzzle",
+    "question": "Who lives on the top floor?",
+    "options": [
+     "Varun",
+     "Manoj",
+     "Imran",
+     "Priya"
+    ],
+    "answer": 3,
+    "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Manoj (blue), 2 Gautam (yellow), 3 Varun (black), 4 Imran (pink), 5 Kiran (white), 6 Priya (green).\nTop floor: Priya."
+   },
+   {
+    "topic": "puzzle",
+    "question": "Which colour does Kiran like?",
+    "options": [
+     "white",
+     "blue",
+     "yellow",
+     "black"
+    ],
+    "answer": 0,
+    "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Manoj (blue), 2 Gautam (yellow), 3 Varun (black), 4 Imran (pink), 5 Kiran (white), 6 Priya (green).\nKiran: white."
+   },
+   {
+    "topic": "puzzle",
+    "question": "Who lives immediately above Kiran?",
+    "options": [
+     "Kiran",
+     "Priya",
+     "Manoj",
+     "Imran"
+    ],
+    "answer": 1,
+    "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Manoj (blue), 2 Gautam (yellow), 3 Varun (black), 4 Imran (pink), 5 Kiran (white), 6 Priya (green).\nFloor 6: Priya."
+   },
+   {
+    "topic": "puzzle",
+    "question": "On which floor does the person who likes black live?",
+    "options": [
+     "2",
+     "5",
+     "3",
+     "6"
+    ],
+    "answer": 2,
+    "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Manoj (blue), 2 Gautam (yellow), 3 Varun (black), 4 Imran (pink), 5 Kiran (white), 6 Priya (green).\nblack is Varun's colour; Varun is on floor 3."
+   },
+   {
+    "topic": "puzzle",
+    "question": "How many people live between Kiran and Manoj?",
+    "options": [
+     "0",
+     "4",
+     "1",
+     "3"
+    ],
+    "answer": 3,
+    "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Manoj (blue), 2 Gautam (yellow), 3 Varun (black), 4 Imran (pink), 5 Kiran (white), 6 Priya (green).\nKiran is on floor 5, Manoj on floor 1: 3 between."
+   }
+  ],
+  "id": "g2-hard-4"
+ },
+ {
+  "subject": "quant",
+  "kind": "table",
+  "title": "Data interpretation",
+  "setup": {
+   "caption": "Loans disbursed by five banks (₹ crore)",
+   "columns": [
+    "Bank",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "rows": [
+    [
+     "SBI",
+     380,
+     245,
+     365,
+     480,
+     105
+    ],
+    [
+     "Canara",
+     530,
+     580,
+     330,
+     155,
+     555
+    ],
+    [
+     "BOB",
+     475,
+     130,
+     155,
+     360,
+     560
+    ],
+    [
+     "Union",
+     330,
+     225,
+     580,
+     530,
+     510
+    ],
+    [
+     "PNB",
+     365,
+     380,
+     365,
+     380,
+     215
+    ]
+   ]
+  },
+  "questions": [
+   {
+    "topic": "data-interpretation",
+    "question": "What is the total amount disbursed by SBI over all the years shown (₹ crore)?",
+    "options": [
+     "1575",
+     "1573",
+     "1339",
+     "2362"
+    ],
+    "answer": 0,
+    "explanation": "SBI: 380 + 245 + 365 + 480 + 105 = 1575."
+   },
+   {
+    "topic": "data-interpretation",
+    "question": "What is the ratio of SBI's disbursement to BOB's in 2025?",
+    "options": [
+     "5:28",
+     "3:16",
+     "21:113",
+     "11:56"
+    ],
+    "answer": 1,
+    "explanation": "2025: SBI = 105, BOB = 560.\n105:560, divide by 35: 3:16."
+   },
+   {
+    "topic": "data-interpretation",
+    "question": "By what percent did BOB's disbursement change from 2021 to 2025? (Negative means a fall.)",
+    "options": [
+     "16.89%",
+     "17%",
+     "17.89%",
+     "22.89%"
+    ],
+    "answer": 2,
+    "explanation": "2021: 475; 2025: 560.\nChange = 85.\n% change = 85/475 × 100 = 17.89%."
+   },
+   {
+    "topic": "data-interpretation",
+    "question": "What is the average disbursement of the five banks in 2025 (₹ crore)?",
+    "options": [
+     "399",
+     "384",
+     "387",
+     "389"
+    ],
+    "answer": 3,
+    "explanation": "2025: 105 + 555 + 560 + 510 + 215 = 1945.\nAverage = 1945/5 = 389."
+   },
+   {
+    "topic": "data-interpretation",
+    "question": "Which bank disbursed the most in total over all the years shown?",
+    "options": [
+     "Union",
+     "SBI",
+     "BOB",
+     "Canara"
+    ],
+    "answer": 0,
+    "explanation": "Totals: SBI 1575, Canara 2150, BOB 1680, Union 2175, PNB 1705.\nHighest: Union (2175)."
+   }
+  ],
+  "id": "g2-hard-5"
+ },
+ {
+  "subject": "reasoning",
+  "kind": "text",
+  "title": "Puzzle",
+  "setup": "6 people, Chetan, Eshan, Gautam, Imran, Kiran, Neha, live on the 6 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: black, blue, green, red, white, yellow.\nGautam lives on a floor above Neha.\nKiran lives on a floor above Imran.\nExactly one person lives between Eshan and Gautam.\nGautam lives on a floor above Imran.\nEshan lives on the top floor.\nKiran lives immediately above Imran.\nExactly one person lives between Imran and Neha.\nImran likes green.\nKiran likes white.\nThe person on floor 4 likes black.\nThe person on floor 6 likes yellow.\nNeha likes red.\nChetan likes blue.",
+  "questions": [
+   {
+    "topic": "puzzle",
+    "question": "Who lives on the top floor?",
+    "options": [
+     "Neha",
+     "Eshan",
+     "Imran",
+     "Chetan"
+    ],
+    "answer": 1,
+    "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Imran (green), 2 Kiran (white), 3 Neha (red), 4 Gautam (black), 5 Chetan (blue), 6 Eshan (yellow).\nTop floor: Eshan."
+   },
+   {
+    "topic": "puzzle",
+    "question": "Which colour does Kiran like?",
+    "options": [
+     "black",
+     "blue",
+     "white",
+     "yellow"
+    ],
+    "answer": 2,
+    "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Imran (green), 2 Kiran (white), 3 Neha (red), 4 Gautam (black), 5 Chetan (blue), 6 Eshan (yellow).\nKiran: white."
+   },
+   {
+    "topic": "puzzle",
+    "question": "Who lives immediately above Neha?",
+    "options": [
+     "Imran",
+     "Chetan",
+     "Eshan",
+     "Gautam"
+    ],
+    "answer": 3,
+    "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Imran (green), 2 Kiran (white), 3 Neha (red), 4 Gautam (black), 5 Chetan (blue), 6 Eshan (yellow).\nFloor 4: Gautam."
+   },
+   {
+    "topic": "puzzle",
+    "question": "On which floor does the person who likes red live?",
+    "options": [
+     "3",
+     "2",
+     "6",
+     "4"
+    ],
+    "answer": 0,
+    "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Imran (green), 2 Kiran (white), 3 Neha (red), 4 Gautam (black), 5 Chetan (blue), 6 Eshan (yellow).\nred is Neha's colour; Neha is on floor 3."
+   },
+   {
+    "topic": "puzzle",
+    "question": "How many people live between Eshan and Neha?",
+    "options": [
+     "3",
+     "2",
+     "4",
+     "1"
+    ],
+    "answer": 1,
+    "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Imran (green), 2 Kiran (white), 3 Neha (red), 4 Gautam (black), 5 Chetan (blue), 6 Eshan (yellow).\nEshan is on floor 6, Neha on floor 3: 2 between."
+   }
+  ],
+  "id": "g2-hard-6"
+ },
+ {
+  "subject": "quant",
+  "kind": "table",
+  "title": "Data interpretation",
+  "setup": {
+   "caption": "Loans disbursed by five banks (₹ crore)",
+   "columns": [
+    "Bank",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "rows": [
+    [
+     "Canara",
+     570,
+     115,
+     550,
+     305,
+     565
+    ],
+    [
+     "BOB",
+     380,
+     510,
+     230,
+     240,
+     325
+    ],
+    [
+     "SBI",
+     240,
+     465,
+     545,
+     105,
+     195
+    ],
+    [
+     "Indian",
+     375,
+     410,
+     375,
+     480,
+     310
+    ],
+    [
+     "PNB",
+     165,
+     415,
+     540,
+     345,
+     435
+    ]
+   ]
+  },
+  "questions": [
+   {
+    "topic": "data-interpretation",
+    "question": "What is the total amount disbursed by PNB over all the years shown (₹ crore)?",
+    "options": [
+     "1899",
+     "950",
+     "1900",
+     "2090"
+    ],
+    "answer": 2,
+    "explanation": "PNB: 165 + 415 + 540 + 345 + 435 = 1900."
+   },
+   {
+    "topic": "data-interpretation",
+    "question": "What is the ratio of PNB's disbursement to Indian's in 2023?",
+    "options": [
+     "25:36",
+     "27:19",
+     "107:75",
+     "36:25"
+    ],
+    "answer": 3,
+    "explanation": "2023: PNB = 540, Indian = 375.\n540:375, divide by 15: 36:25."
+   },
+   {
+    "topic": "data-interpretation",
+    "question": "By what percent did Indian's disbursement change from 2021 to 2025? (Negative means a fall.)",
+    "options": [
+     "-17.33%",
+     "-14.73%",
+     "-19.93%",
+     "-15.33%"
+    ],
+    "answer": 0,
+    "explanation": "2021: 375; 2025: 310.\nChange = -65.\n% change = -65/375 × 100 = -17.33%."
+   },
+   {
+    "topic": "data-interpretation",
+    "question": "What is the average disbursement of the five banks in 2023 (₹ crore)?",
+    "options": [
+     "438",
+     "448",
+     "453",
+     "447"
+    ],
+    "answer": 1,
+    "explanation": "2023: 550 + 230 + 545 + 375 + 540 = 2240.\nAverage = 2240/5 = 448."
+   },
+   {
+    "topic": "data-interpretation",
+    "question": "Which bank disbursed the most in total over all the years shown?",
+    "options": [
+     "Indian",
+     "PNB",
+     "Canara",
+     "SBI"
+    ],
+    "answer": 2,
+    "explanation": "Totals: Canara 2105, BOB 1685, SBI 1550, Indian 1950, PNB 1900.\nHighest: Canara (2105)."
+   }
+  ],
+  "id": "g2-hard-7"
+ },
+ {
+  "subject": "reasoning",
+  "kind": "text",
+  "title": "Puzzle",
+  "setup": "6 people, Deepa, Eshan, Hema, Manoj, Usha, Yash, live on the 6 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: black, blue, pink, red, white, yellow.\nEshan lives on an even-numbered floor.\nManoj lives on the top floor.\nEshan lives immediately above Usha.\nHema lives on an odd-numbered floor.\nUsha lives immediately above Deepa.\nHema lives on a floor above Deepa.\nUsha likes red.\nHema likes pink.\nThe person on floor 4 likes blue.\nManoj likes black.\nDeepa likes white.\nYash likes yellow.",
+  "questions": [
+   {
+    "topic": "puzzle",
+    "question": "Who lives on the top floor?",
+    "options": [
+     "Usha",
+     "Eshan",
+     "Deepa",
+     "Manoj"
+    ],
+    "answer": 3,
+    "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Yash (yellow), 2 Deepa (white), 3 Usha (red), 4 Eshan (blue), 5 Hema (pink), 6 Manoj (black).\nTop floor: Manoj."
+   },
+   {
+    "topic": "puzzle",
+    "question": "Which colour does Manoj like?",
+    "options": [
+     "black",
+     "red",
+     "white",
+     "blue"
+    ],
+    "answer": 0,
+    "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Yash (yellow), 2 Deepa (white), 3 Usha (red), 4 Eshan (blue), 5 Hema (pink), 6 Manoj (black).\nManoj: black."
+   },
+   {
+    "topic": "puzzle",
+    "question": "Who lives immediately above Deepa?",
+    "options": [
+     "Deepa",
+     "Usha",
+     "Hema",
+     "Eshan"
+    ],
+    "answer": 1,
+    "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Yash (yellow), 2 Deepa (white), 3 Usha (red), 4 Eshan (blue), 5 Hema (pink), 6 Manoj (black).\nFloor 3: Usha."
+   },
+   {
+    "topic": "puzzle",
+    "question": "On which floor does the person who likes blue live?",
+    "options": [
+     "3",
+     "2",
+     "4",
+     "1"
+    ],
+    "answer": 2,
+    "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Yash (yellow), 2 Deepa (white), 3 Usha (red), 4 Eshan (blue), 5 Hema (pink), 6 Manoj (black).\nblue is Eshan's colour; Eshan is on floor 4."
+   },
+   {
+    "topic": "puzzle",
+    "question": "How many people live between Usha and Deepa?",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "0"
+    ],
+    "answer": 3,
+    "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Yash (yellow), 2 Deepa (white), 3 Usha (red), 4 Eshan (blue), 5 Hema (pink), 6 Manoj (black).\nUsha is on floor 3, Deepa on floor 2: 0 between."
+   }
+  ],
+  "id": "g2-hard-8"
+ },
+ {
+  "subject": "quant",
+  "kind": "table",
+  "title": "Data interpretation",
+  "setup": {
+   "caption": "Loans disbursed by five banks (₹ crore)",
+   "columns": [
+    "Bank",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "rows": [
+    [
+     "Indian",
+     470,
+     465,
+     560,
+     475,
+     215
+    ],
+    [
+     "SBI",
+     275,
+     355,
+     135,
+     305,
+     265
+    ],
+    [
+     "PNB",
+     255,
+     105,
+     240,
+     485,
+     575
+    ],
+    [
+     "Union",
+     350,
+     115,
+     150,
+     320,
+     420
+    ],
+    [
+     "Canara",
+     195,
+     320,
+     420,
+     135,
+     340
+    ]
+   ]
+  },
+  "questions": [
+   {
+    "topic": "data-interpretation",
+    "question": "What is the total amount disbursed by Canara over all the years shown (₹ crore)?",
+    "options": [
+     "1410",
+     "705",
+     "1409",
+     "1405"
+    ],
+    "answer": 0,
+    "explanation": "Canara: 195 + 320 + 420 + 135 + 340 = 1410."
+   },
+   {
+    "topic": "data-interpretation",
+    "question": "What is the ratio of Canara's disbursement to Union's in 2023?",
+    "options": [
+     "5:14",
+     "14:5",
+     "84:31",
+     "83:30"
+    ],
+    "answer": 1,
+    "explanation": "2023: Canara = 420, Union = 150.\n420:150, divide by 30: 14:5."
+   },
+   {
+    "topic": "data-interpretation",
+    "question": "By what percent did Union's disbursement change from 2021 to 2025? (Negative means a fall.)",
+    "options": [
+     "19%",
+     "25%",
+     "20%",
+     "21%"
+    ],
+    "answer": 2,
+    "explanation": "2021: 350; 2025: 420.\nChange = 70.\n% change = 70/350 × 100 = 20%."
+   },
+   {
+    "topic": "data-interpretation",
+    "question": "What is the average disbursement of the five banks in 2023 (₹ crore)?",
+    "options": [
+     "299",
+     "316",
+     "271",
+     "301"
+    ],
+    "answer": 3,
+    "explanation": "2023: 560 + 135 + 240 + 150 + 420 = 1505.\nAverage = 1505/5 = 301."
+   },
+   {
+    "topic": "data-interpretation",
+    "question": "Which bank disbursed the most in total over all the years shown?",
+    "options": [
+     "Indian",
+     "SBI",
+     "Union",
+     "PNB"
+    ],
+    "answer": 0,
+    "explanation": "Totals: Indian 2185, SBI 1335, PNB 1660, Union 1355, Canara 1410.\nHighest: Indian (2185)."
+   }
+  ],
+  "id": "g2-hard-9"
+ },
+ {
+  "subject": "reasoning",
+  "kind": "text",
+  "title": "Puzzle",
+  "setup": "6 people, Bhavna, Deepa, Omkar, Priya, Usha, Wasim, live on the 6 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: black, blue, pink, red, white, yellow.\nDeepa lives on the top floor.\nPriya lives on a floor above Bhavna.\nExactly one person lives between Usha and Wasim.\nWasim lives on a floor above Priya.\nBhavna lives immediately above Omkar.\nPriya likes pink.\nThe person on floor 5 likes white.\nBhavna likes blue.\nThe person on floor 6 likes yellow.\nUsha likes red.\nThe person on floor 1 likes black.",
+  "questions": [
+   {
+    "topic": "puzzle",
+    "question": "Who lives on the top floor?",
+    "options": [
+     "Usha",
+     "Deepa",
+     "Omkar",
+     "Bhavna"
+    ],
+    "answer": 1,
+    "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Omkar (black), 2 Bhavna (blue), 3 Usha (red), 4 Priya (pink), 5 Wasim (white), 6 Deepa (yellow).\nTop floor: Deepa."
+   },
+   {
+    "topic": "puzzle",
+    "question": "Which colour does Omkar like?",
+    "options": [
+     "white",
+     "blue",
+     "black",
+     "pink"
+    ],
+    "answer": 2,
+    "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Omkar (black), 2 Bhavna (blue), 3 Usha (red), 4 Priya (pink), 5 Wasim (white), 6 Deepa (yellow).\nOmkar: black."
+   },
+   {
+    "topic": "puzzle",
+    "question": "Who lives immediately above Bhavna?",
+    "options": [
+     "Priya",
+     "Omkar",
+     "Deepa",
+     "Usha"
+    ],
+    "answer": 3,
+    "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Omkar (black), 2 Bhavna (blue), 3 Usha (red), 4 Priya (pink), 5 Wasim (white), 6 Deepa (yellow).\nFloor 3: Usha."
+   },
+   {
+    "topic": "puzzle",
+    "question": "On which floor does the person who likes white live?",
+    "options": [
+     "5",
+     "2",
+     "3",
+     "4"
+    ],
+    "answer": 0,
+    "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Omkar (black), 2 Bhavna (blue), 3 Usha (red), 4 Priya (pink), 5 Wasim (white), 6 Deepa (yellow).\nwhite is Wasim's colour; Wasim is on floor 5."
+   },
+   {
+    "topic": "puzzle",
+    "question": "How many people live between Usha and Deepa?",
+    "options": [
+     "4",
+     "2",
+     "0",
+     "1"
+    ],
+    "answer": 1,
+    "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Omkar (black), 2 Bhavna (blue), 3 Usha (red), 4 Priya (pink), 5 Wasim (white), 6 Deepa (yellow).\nUsha is on floor 3, Deepa on floor 6: 2 between."
+   }
+  ],
+  "id": "g2-hard-10"
+ },
+ {
+  "subject": "quant",
+  "kind": "table",
+  "title": "Data interpretation",
+  "setup": {
+   "caption": "Loans disbursed by five banks (₹ crore)",
+   "columns": [
+    "Bank",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "rows": [
+    [
+     "BOB",
+     115,
+     335,
+     210,
+     360,
+     165
+    ],
+    [
+     "Canara",
+     280,
+     240,
+     345,
+     395,
+     595
+    ],
+    [
+     "Indian",
+     445,
+     155,
+     540,
+     145,
+     100
+    ],
+    [
+     "SBI",
+     380,
+     385,
+     120,
+     225,
+     445
+    ],
+    [
+     "Union",
+     195,
+     345,
+     205,
+     250,
+     450
+    ]
+   ]
+  },
+  "questions": [
+   {
+    "topic": "data-interpretation",
+    "question": "What is the total amount disbursed by BOB over all the years shown (₹ crore)?",
+    "options": [
+     "1182",
+     "1007",
+     "1185",
+     "1244"
+    ],
+    "answer": 2,
+    "explanation": "BOB: 115 + 335 + 210 + 360 + 165 = 1185."
+   },
+   {
+    "topic": "data-interpretation",
+    "question": "What is the ratio of BOB's disbursement to Indian's in 2023?",
+    "options": [
+     "41:108",
+     "42:109",
+     "43:108",
+     "7:18"
+    ],
+    "answer": 3,
+    "explanation": "2023: BOB = 210, Indian = 540.\n210:540, divide by 30: 7:18."
+   },
+   {
+    "topic": "data-interpretation",
+    "question": "By what percent did Indian's disbursement change from 2021 to 2025? (Negative means a fall.)",
+    "options": [
+     "-77.53%",
+     "-85.28%",
+     "-79.53%",
+     "-62.02%"
+    ],
+    "answer": 0,
+    "explanation": "2021: 445; 2025: 100.\nChange = -345.\n% change = -345/445 × 100 = -77.53%."
+   },
+   {
+    "topic": "data-interpretation",
+    "question": "What is the average disbursement of the five banks in 2023 (₹ crore)?",
+    "options": [
+     "312",
+     "284",
+     "294",
+     "426"
+    ],
+    "answer": 1,
+    "explanation": "2023: 210 + 345 + 540 + 120 + 205 = 1420.\nAverage = 1420/5 = 284."
+   },
+   {
+    "topic": "data-interpretation",
+    "question": "Which bank disbursed the most in total over all the years shown?",
+    "options": [
+     "SBI",
+     "Indian",
+     "Canara",
+     "Union"
+    ],
+    "answer": 2,
+    "explanation": "Totals: BOB 1185, Canara 1855, Indian 1385, SBI 1555, Union 1445.\nHighest: Canara (1855)."
+   }
+  ],
+  "id": "g2-hard-11"
+ },
+ {
+  "subject": "reasoning",
+  "kind": "text",
+  "title": "Puzzle",
+  "setup": "6 people, Chetan, Farah, Manoj, Sneha, Wasim, Zoya, live on the 6 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: black, blue, green, red, white, yellow.\nSneha lives on the top floor.\nChetan lives on a floor above Farah.\nExactly one person lives between Zoya and Farah.\nExactly one person lives between Wasim and Farah.\nZoya lives on a floor above Farah.\nChetan likes black.\nZoya likes green.\nThe person on floor 1 likes yellow.\nManoj likes blue.\nFarah likes red.\nThe person on floor 6 likes white.",
+  "questions": [
+   {
+    "topic": "puzzle",
+    "question": "Who lives on the top floor?",
+    "options": [
+     "Zoya",
+     "Farah",
+     "Chetan",
+     "Sneha"
+    ],
+    "answer": 3,
+    "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Wasim (yellow), 2 Manoj (blue), 3 Farah (red), 4 Chetan (black), 5 Zoya (green), 6 Sneha (white).\nTop floor: Sneha."
+   },
+   {
+    "topic": "puzzle",
+    "question": "Which colour does Sneha like?",
+    "options": [
+     "white",
+     "red",
+     "yellow",
+     "green"
+    ],
+    "answer": 0,
+    "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Wasim (yellow), 2 Manoj (blue), 3 Farah (red), 4 Chetan (black), 5 Zoya (green), 6 Sneha (white).\nSneha: white."
+   },
+   {
+    "topic": "puzzle",
+    "question": "Who lives immediately above Manoj?",
+    "options": [
+     "Chetan",
+     "Farah",
+     "Wasim",
+     "Sneha"
+    ],
+    "answer": 1,
+    "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Wasim (yellow), 2 Manoj (blue), 3 Farah (red), 4 Chetan (black), 5 Zoya (green), 6 Sneha (white).\nFloor 3: Farah."
+   },
+   {
+    "topic": "puzzle",
+    "question": "On which floor does the person who likes red live?",
+    "options": [
+     "5",
+     "4",
+     "3",
+     "2"
+    ],
+    "answer": 2,
+    "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Wasim (yellow), 2 Manoj (blue), 3 Farah (red), 4 Chetan (black), 5 Zoya (green), 6 Sneha (white).\nred is Farah's colour; Farah is on floor 3."
+   },
+   {
+    "topic": "puzzle",
+    "question": "How many people live between Manoj and Sneha?",
+    "options": [
+     "4",
+     "0",
+     "2",
+     "3"
+    ],
+    "answer": 3,
+    "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Wasim (yellow), 2 Manoj (blue), 3 Farah (red), 4 Chetan (black), 5 Zoya (green), 6 Sneha (white).\nManoj is on floor 2, Sneha on floor 6: 3 between."
+   }
+  ],
+  "id": "g2-hard-12"
+ },
+ {
+  "subject": "quant",
+  "kind": "table",
+  "title": "Data interpretation",
+  "setup": {
+   "caption": "Loans disbursed by five banks (₹ crore)",
+   "columns": [
+    "Bank",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "rows": [
+    [
+     "Canara",
+     550,
+     570,
+     550,
+     555,
+     155
+    ],
+    [
+     "Union",
+     100,
+     180,
+     455,
+     585,
+     170
+    ],
+    [
+     "SBI",
+     255,
+     515,
+     140,
+     130,
+     105
+    ],
+    [
+     "Indian",
+     440,
+     575,
+     430,
+     320,
+     515
+    ],
+    [
+     "PNB",
+     130,
+     535,
+     560,
+     565,
+     175
+    ]
+   ]
+  },
+  "questions": [
+   {
+    "topic": "data-interpretation",
+    "question": "What is the total amount disbursed by Union over all the years shown (₹ crore)?",
+    "options": [
+     "1490",
+     "1488",
+     "1489",
+     "1493"
+    ],
+    "answer": 0,
+    "explanation": "Union: 100 + 180 + 455 + 585 + 170 = 1490."
+   },
+   {
+    "topic": "data-interpretation",
+    "question": "What is the ratio of Union's disbursement to Canara's in 2022?",
+    "options": [
+     "35:114",
+     "6:19",
+     "36:115",
+     "37:114"
+    ],
+    "answer": 1,
+    "explanation": "2022: Union = 180, Canara = 570.\n180:570, divide by 30: 6:19."
+   },
+   {
+    "topic": "data-interpretation",
+    "question": "By what percent did Canara's disbursement change from 2021 to 2025? (Negative means a fall.)",
+    "options": [
+     "-68.23%",
+     "-35.91%",
+     "-71.82%",
+     "-53.86%"
+    ],
+    "answer": 2,
+    "explanation": "2021: 550; 2025: 155.\nChange = -395.\n% change = -395/550 × 100 = -71.82%."
+   },
+   {
+    "topic": "data-interpretation",
+    "question": "What is the average disbursement of the five banks in 2022 (₹ crore)?",
+    "options": [
+     "474",
+     "485",
+     "570",
+     "475"
+    ],
+    "answer": 3,
+    "explanation": "2022: 570 + 180 + 515 + 575 + 535 = 2375.\nAverage = 2375/5 = 475."
+   },
+   {
+    "topic": "data-interpretation",
+    "question": "Which bank disbursed the most in total over all the years shown?",
+    "options": [
+     "Canara",
+     "SBI",
+     "PNB",
+     "Union"
+    ],
+    "answer": 0,
+    "explanation": "Totals: Canara 2380, Union 1490, SBI 1145, Indian 2280, PNB 1965.\nHighest: Canara (2380)."
+   }
+  ],
+  "id": "g2-hard-13"
+ },
+ {
+  "subject": "reasoning",
+  "kind": "text",
+  "title": "Puzzle",
+  "setup": "6 people, Bhavna, Deepa, Hema, Kiran, Priya, Sneha, live on the 6 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: blue, green, pink, red, white, yellow.\nBhavna lives on a floor above Deepa.\nExactly one person lives between Kiran and Hema.\nDeepa lives on an odd-numbered floor.\nDeepa lives immediately above Sneha.\nExactly one person lives between Sneha and Kiran.\nThe person on floor 4 likes green.\nThe person on floor 5 likes pink.\nThe person on floor 6 likes yellow.\nSneha likes blue.\nDeepa likes white.\nThe person on floor 1 likes red.",
+  "questions": [
+   {
+    "topic": "puzzle",
+    "question": "Who lives on the top floor?",
+    "options": [
+     "Bhavna",
+     "Hema",
+     "Sneha",
+     "Priya"
+    ],
+    "answer": 1,
+    "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Priya (red), 2 Sneha (blue), 3 Deepa (white), 4 Kiran (green), 5 Bhavna (pink), 6 Hema (yellow).\nTop floor: Hema."
+   },
+   {
+    "topic": "puzzle",
+    "question": "Which colour does Hema like?",
+    "options": [
+     "white",
+     "blue",
+     "yellow",
+     "red"
+    ],
+    "answer": 2,
+    "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Priya (red), 2 Sneha (blue), 3 Deepa (white), 4 Kiran (green), 5 Bhavna (pink), 6 Hema (yellow).\nHema: yellow."
+   },
+   {
+    "topic": "puzzle",
+    "question": "Who lives immediately above Sneha?",
+    "options": [
+     "Sneha",
+     "Hema",
+     "Bhavna",
+     "Deepa"
+    ],
+    "answer": 3,
+    "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Priya (red), 2 Sneha (blue), 3 Deepa (white), 4 Kiran (green), 5 Bhavna (pink), 6 Hema (yellow).\nFloor 3: Deepa."
+   },
+   {
+    "topic": "puzzle",
+    "question": "On which floor does the person who likes yellow live?",
+    "options": [
+     "6",
+     "2",
+     "4",
+     "1"
+    ],
+    "answer": 0,
+    "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Priya (red), 2 Sneha (blue), 3 Deepa (white), 4 Kiran (green), 5 Bhavna (pink), 6 Hema (yellow).\nyellow is Hema's colour; Hema is on floor 6."
+   },
+   {
+    "topic": "puzzle",
+    "question": "How many people live between Priya and Deepa?",
+    "options": [
+     "3",
+     "1",
+     "4",
+     "2"
+    ],
+    "answer": 1,
+    "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Priya (red), 2 Sneha (blue), 3 Deepa (white), 4 Kiran (green), 5 Bhavna (pink), 6 Hema (yellow).\nPriya is on floor 1, Deepa on floor 3: 1 between."
+   }
+  ],
+  "id": "g2-hard-14"
+ },
+ {
+  "subject": "quant",
+  "kind": "table",
+  "title": "Data interpretation",
+  "setup": {
+   "caption": "Loans disbursed by five banks (₹ crore)",
+   "columns": [
+    "Bank",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "rows": [
+    [
+     "Canara",
+     480,
+     455,
+     205,
+     565,
+     100
+    ],
+    [
+     "SBI",
+     110,
+     400,
+     450,
+     420,
+     500
+    ],
+    [
+     "Indian",
+     305,
+     310,
+     130,
+     360,
+     325
+    ],
+    [
+     "Union",
+     155,
+     460,
+     410,
+     410,
+     520
+    ],
+    [
+     "BOB",
+     520,
+     120,
+     445,
+     305,
+     125
+    ]
+   ]
+  },
+  "questions": [
+   {
+    "topic": "data-interpretation",
+    "question": "What is the total amount disbursed by BOB over all the years shown (₹ crore)?",
+    "options": [
+     "1288",
+     "1136",
+     "1515",
+     "2272"
+    ],
+    "answer": 2,
+    "explanation": "BOB: 520 + 120 + 445 + 305 + 125 = 1515."
+   },
+   {
+    "topic": "data-interpretation",
+    "question": "What is the ratio of BOB's disbursement to Canara's in 2023?",
+    "options": [
+     "41:89",
+     "89:42",
+     "88:41",
+     "89:41"
+    ],
+    "answer": 3,
+    "explanation": "2023: BOB = 445, Canara = 205.\n445:205, divide by 5: 89:41."
+   },
+   {
+    "topic": "data-interpretation",
+    "question": "By what percent did Canara's disbursement change from 2021 to 2025? (Negative means a fall.)",
+    "options": [
+     "-79.17%",
+     "-89.17%",
+     "-82.17%",
+     "-118.75%"
+    ],
+    "answer": 0,
+    "explanation": "2021: 480; 2025: 100.\nChange = -380.\n% change = -380/480 × 100 = -79.17%."
+   },
+   {
+    "topic": "data-interpretation",
+    "question": "What is the average disbursement of the five banks in 2023 (₹ crore)?",
+    "options": [
+     "333",
+     "328",
+     "325",
+     "361"
+    ],
+    "answer": 1,
+    "explanation": "2023: 205 + 450 + 130 + 410 + 445 = 1640.\nAverage = 1640/5 = 328."
+   },
+   {
+    "topic": "data-interpretation",
+    "question": "Which bank disbursed the most in total over all the years shown?",
+    "options": [
+     "Indian",
+     "Canara",
+     "Union",
+     "SBI"
+    ],
+    "answer": 2,
+    "explanation": "Totals: Canara 1805, SBI 1880, Indian 1430, Union 1955, BOB 1515.\nHighest: Union (1955)."
+   }
+  ],
+  "id": "g2-hard-15"
+ },
+ {
+  "subject": "reasoning",
+  "kind": "text",
+  "title": "Puzzle",
+  "setup": "6 people, Amit, Bhavna, Deepa, Neha, Rahul, Tarun, live on the 6 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: blue, green, pink, red, white, yellow.\nNeha lives on a floor above Amit.\nExactly one person lives between Bhavna and Deepa.\nDeepa lives on a floor above Amit.\nRahul lives on a floor above Amit.\nTarun lives immediately above Deepa.\nRahul lives on a floor above Neha.\nRahul lives on an even-numbered floor.\nBhavna lives on an odd-numbered floor.\nBhavna lives on the ground floor (floor 1).\nRahul likes white.\nThe person on floor 3 likes blue.\nThe person on floor 5 likes pink.\nAmit likes red.\nBhavna likes yellow.\nTarun likes green.",
+  "questions": [
+   {
+    "topic": "puzzle",
+    "question": "Who lives on the top floor?",
+    "options": [
+     "Tarun",
+     "Deepa",
+     "Amit",
+     "Rahul"
+    ],
+    "answer": 3,
+    "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Bhavna (yellow), 2 Amit (red), 3 Deepa (blue), 4 Tarun (green), 5 Neha (pink), 6 Rahul (white).\nTop floor: Rahul."
+   },
+   {
+    "topic": "puzzle",
+    "question": "Which colour does Tarun like?",
+    "options": [
+     "green",
+     "yellow",
+     "white",
+     "pink"
+    ],
+    "answer": 0,
+    "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Bhavna (yellow), 2 Amit (red), 3 Deepa (blue), 4 Tarun (green), 5 Neha (pink), 6 Rahul (white).\nTarun: green."
+   },
+   {
+    "topic": "puzzle",
+    "question": "Who lives immediately above Amit?",
+    "options": [
+     "Rahul",
+     "Deepa",
+     "Amit",
+     "Bhavna"
+    ],
+    "answer": 1,
+    "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Bhavna (yellow), 2 Amit (red), 3 Deepa (blue), 4 Tarun (green), 5 Neha (pink), 6 Rahul (white).\nFloor 3: Deepa."
+   },
+   {
+    "topic": "puzzle",
+    "question": "On which floor does the person who likes green live?",
+    "options": [
+     "1",
+     "3",
+     "4",
+     "5"
+    ],
+    "answer": 2,
+    "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Bhavna (yellow), 2 Amit (red), 3 Deepa (blue), 4 Tarun (green), 5 Neha (pink), 6 Rahul (white).\ngreen is Tarun's colour; Tarun is on floor 4."
+   },
+   {
+    "topic": "puzzle",
+    "question": "How many people live between Neha and Bhavna?",
+    "options": [
+     "2",
+     "4",
+     "1",
+     "3"
+    ],
+    "answer": 3,
+    "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Bhavna (yellow), 2 Amit (red), 3 Deepa (blue), 4 Tarun (green), 5 Neha (pink), 6 Rahul (white).\nNeha is on floor 5, Bhavna on floor 1: 3 between."
+   }
+  ],
+  "id": "g2-hard-16"
+ },
+ {
+  "subject": "quant",
+  "kind": "table",
+  "title": "Data interpretation",
+  "setup": {
+   "caption": "Loans disbursed by five banks (₹ crore)",
+   "columns": [
+    "Bank",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "rows": [
+    [
+     "Indian",
+     240,
+     550,
+     510,
+     330,
+     280
+    ],
+    [
+     "Canara",
+     130,
+     115,
+     240,
+     190,
+     555
+    ],
+    [
+     "SBI",
+     310,
+     505,
+     170,
+     485,
+     545
+    ],
+    [
+     "Union",
+     195,
+     515,
+     165,
+     110,
+     335
+    ],
+    [
+     "PNB",
+     535,
+     160,
+     390,
+     575,
+     435
+    ]
+   ]
+  },
+  "questions": [
+   {
+    "topic": "data-interpretation",
+    "question": "What is the total amount disbursed by SBI over all the years shown (₹ crore)?",
+    "options": [
+     "2015",
+     "1914",
+     "2317",
+     "2018"
+    ],
+    "answer": 0,
+    "explanation": "SBI: 310 + 505 + 170 + 485 + 545 = 2015."
+   },
+   {
+    "topic": "data-interpretation",
+    "question": "What is the ratio of SBI's disbursement to Canara's in 2023?",
+    "options": [
+     "11:16",
+     "17:24",
+     "34:49",
+     "35:48"
+    ],
+    "answer": 1,
+    "explanation": "2023: SBI = 170, Canara = 240.\n170:240, divide by 10: 17:24."
+   },
+   {
+    "topic": "data-interpretation",
+    "question": "By what percent did Canara's disbursement change from 2021 to 2025? (Negative means a fall.)",
+    "options": [
+     "163.46%",
+     "392.3%",
+     "326.92%",
+     "321.92%"
+    ],
+    "answer": 2,
+    "explanation": "2021: 130; 2025: 555.\nChange = 425.\n% change = 425/130 × 100 = 326.92%."
+   },
+   {
+    "topic": "data-interpretation",
+    "question": "What is the average disbursement of the five banks in 2023 (₹ crore)?",
+    "options": [
+     "294",
+     "369",
+     "300",
+     "295"
+    ],
+    "answer": 3,
+    "explanation": "2023: 510 + 240 + 170 + 165 + 390 = 1475.\nAverage = 1475/5 = 295."
+   },
+   {
+    "topic": "data-interpretation",
+    "question": "Which bank disbursed the most in total over all the years shown?",
+    "options": [
+     "PNB",
+     "SBI",
+     "Union",
+     "Indian"
+    ],
+    "answer": 0,
+    "explanation": "Totals: Indian 1910, Canara 1230, SBI 2015, Union 1320, PNB 2095.\nHighest: PNB (2095)."
+   }
+  ],
+  "id": "g2-hard-17"
+ },
+ {
+  "subject": "reasoning",
+  "kind": "text",
+  "title": "Puzzle",
+  "setup": "6 people, Amit, Bhavna, Eshan, Hema, Sneha, Zoya, live on the 6 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: black, blue, green, pink, white, yellow.\nEshan lives on an even-numbered floor.\nHema lives immediately above Amit.\nSneha lives on a floor above Hema.\nZoya lives immediately above Eshan.\nExactly one person lives between Bhavna and Hema.\nAmit likes blue.\nEshan likes pink.\nThe person on floor 1 likes black.\nThe person on floor 3 likes yellow.\nThe person on floor 6 likes white.\nThe person on floor 5 likes green.",
+  "questions": [
+   {
+    "topic": "puzzle",
+    "question": "Who lives on the top floor?",
+    "options": [
+     "Hema",
+     "Sneha",
+     "Eshan",
+     "Bhavna"
+    ],
+    "answer": 1,
+    "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Bhavna (black), 2 Amit (blue), 3 Hema (yellow), 4 Eshan (pink), 5 Zoya (green), 6 Sneha (white).\nTop floor: Sneha."
+   },
+   {
+    "topic": "puzzle",
+    "question": "Which colour does Sneha like?",
+    "options": [
+     "yellow",
+     "blue",
+     "white",
+     "green"
+    ],
+    "answer": 2,
+    "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Bhavna (black), 2 Amit (blue), 3 Hema (yellow), 4 Eshan (pink), 5 Zoya (green), 6 Sneha (white).\nSneha: white."
+   },
+   {
+    "topic": "puzzle",
+    "question": "Who lives immediately above Hema?",
+    "options": [
+     "Amit",
+     "Hema",
+     "Bhavna",
+     "Eshan"
+    ],
+    "answer": 3,
+    "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Bhavna (black), 2 Amit (blue), 3 Hema (yellow), 4 Eshan (pink), 5 Zoya (green), 6 Sneha (white).\nFloor 4: Eshan."
+   },
+   {
+    "topic": "puzzle",
+    "question": "On which floor does the person who likes black live?",
+    "options": [
+     "1",
+     "6",
+     "2",
+     "4"
+    ],
+    "answer": 0,
+    "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Bhavna (black), 2 Amit (blue), 3 Hema (yellow), 4 Eshan (pink), 5 Zoya (green), 6 Sneha (white).\nblack is Bhavna's colour; Bhavna is on floor 1."
+   },
+   {
+    "topic": "puzzle",
+    "question": "How many people live between Eshan and Sneha?",
+    "options": [
+     "3",
+     "1",
+     "2",
+     "0"
+    ],
+    "answer": 1,
+    "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Bhavna (black), 2 Amit (blue), 3 Hema (yellow), 4 Eshan (pink), 5 Zoya (green), 6 Sneha (white).\nEshan is on floor 4, Sneha on floor 6: 1 between."
+   }
+  ],
+  "id": "g2-hard-18"
+ },
+ {
+  "subject": "quant",
+  "kind": "table",
+  "title": "Data interpretation",
+  "setup": {
+   "caption": "Loans disbursed by five banks (₹ crore)",
+   "columns": [
+    "Bank",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "rows": [
+    [
+     "SBI",
+     215,
+     290,
+     370,
+     350,
+     350
+    ],
+    [
+     "PNB",
+     240,
+     365,
+     465,
+     440,
+     515
+    ],
+    [
+     "Indian",
+     565,
+     390,
+     195,
+     450,
+     595
+    ],
+    [
+     "Union",
+     395,
+     105,
+     205,
+     315,
+     165
+    ],
+    [
+     "Canara",
+     205,
+     335,
+     345,
+     260,
+     255
+    ]
+   ]
+  },
+  "questions": [
+   {
+    "topic": "data-interpretation",
+    "question": "What is the total amount disbursed by Union over all the years shown (₹ crore)?",
+    "options": [
+     "1126",
+     "889",
+     "1185",
+     "1182"
+    ],
+    "answer": 2,
+    "explanation": "Union: 395 + 105 + 205 + 315 + 165 = 1185."
+   },
+   {
+    "topic": "data-interpretation",
+    "question": "What is the ratio of Union's disbursement to PNB's in 2025?",
+    "options": [
+     "32:103",
+     "33:104",
+     "34:103",
+     "33:103"
+    ],
+    "answer": 3,
+    "explanation": "2025: Union = 165, PNB = 515.\n165:515, divide by 5: 33:103."
+   },
+   {
+    "topic": "data-interpretation",
+    "question": "By what percent did PNB's disbursement change from 2021 to 2025? (Negative means a fall.)",
+    "options": [
+     "114.58%",
+     "103.12%",
+     "109.58%",
+     "119.58%"
+    ],
+    "answer": 0,
+    "explanation": "2021: 240; 2025: 515.\nChange = 275.\n% change = 275/240 × 100 = 114.58%."
+   },
+   {
+    "topic": "data-interpretation",
+    "question": "What is the average disbursement of the five banks in 2025 (₹ crore)?",
+    "options": [
+     "451",
+     "376",
+     "378",
+     "366"
+    ],
+    "answer": 1,
+    "explanation": "2025: 350 + 515 + 595 + 165 + 255 = 1880.\nAverage = 1880/5 = 376."
+   },
+   {
+    "topic": "data-interpretation",
+    "question": "Which bank disbursed the most in total over all the years shown?",
+    "options": [
+     "Canara",
+     "Union",
+     "Indian",
+     "PNB"
+    ],
+    "answer": 2,
+    "explanation": "Totals: SBI 1575, PNB 2025, Indian 2195, Union 1185, Canara 1400.\nHighest: Indian (2195)."
+   }
+  ],
+  "id": "g2-hard-19"
+ },
+ {
+  "subject": "reasoning",
+  "kind": "text",
+  "title": "Puzzle",
+  "setup": "6 people, Jaya, Kiran, Manoj, Rahul, Tarun, Yash, live on the 6 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: black, blue, green, pink, white, yellow.\nJaya lives on a floor above Rahul.\nExactly one person lives between Tarun and Yash.\nYash lives immediately above Manoj.\nYash lives on an even-numbered floor.\nJaya lives on a floor above Yash.\nRahul lives on a floor above Manoj.\nRahul lives immediately above Tarun.\nYash likes green.\nJaya likes pink.\nThe person on floor 3 likes yellow.\nTarun likes black.\nThe person on floor 1 likes blue.\nRahul likes white.",
+  "questions": [
+   {
+    "topic": "puzzle",
+    "question": "Who lives on the top floor?",
+    "options": [
+     "Kiran",
+     "Tarun",
+     "Rahul",
+     "Jaya"
+    ],
+    "answer": 3,
+    "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Manoj (blue), 2 Yash (green), 3 Kiran (yellow), 4 Tarun (black), 5 Rahul (white), 6 Jaya (pink).\nTop floor: Jaya."
+   },
+   {
+    "topic": "puzzle",
+    "question": "Which colour does Tarun like?",
+    "options": [
+     "black",
+     "white",
+     "yellow",
+     "pink"
+    ],
+    "answer": 0,
+    "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Manoj (blue), 2 Yash (green), 3 Kiran (yellow), 4 Tarun (black), 5 Rahul (white), 6 Jaya (pink).\nTarun: black."
+   },
+   {
+    "topic": "puzzle",
+    "question": "Who lives immediately above Kiran?",
+    "options": [
+     "Jaya",
+     "Tarun",
+     "Manoj",
+     "Kiran"
+    ],
+    "answer": 1,
+    "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Manoj (blue), 2 Yash (green), 3 Kiran (yellow), 4 Tarun (black), 5 Rahul (white), 6 Jaya (pink).\nFloor 4: Tarun."
+   },
+   {
+    "topic": "puzzle",
+    "question": "On which floor does the person who likes green live?",
+    "options": [
+     "3",
+     "1",
+     "2",
+     "4"
+    ],
+    "answer": 2,
+    "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Manoj (blue), 2 Yash (green), 3 Kiran (yellow), 4 Tarun (black), 5 Rahul (white), 6 Jaya (pink).\ngreen is Yash's colour; Yash is on floor 2."
+   },
+   {
+    "topic": "puzzle",
+    "question": "How many people live between Rahul and Tarun?",
+    "options": [
+     "3",
+     "1",
+     "4",
+     "0"
+    ],
+    "answer": 3,
+    "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Manoj (blue), 2 Yash (green), 3 Kiran (yellow), 4 Tarun (black), 5 Rahul (white), 6 Jaya (pink).\nRahul is on floor 5, Tarun on floor 4: 0 between."
+   }
+  ],
+  "id": "g2-hard-20"
+ },
+ {
+  "subject": "quant",
+  "kind": "table",
+  "title": "Data interpretation",
+  "setup": {
+   "caption": "Loans disbursed by five banks (₹ crore)",
+   "columns": [
+    "Bank",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "rows": [
+    [
+     "PNB",
+     215,
+     335,
+     125,
+     205,
+     210
+    ],
+    [
+     "Canara",
+     145,
+     560,
+     370,
+     340,
+     450
+    ],
+    [
+     "SBI",
+     565,
+     590,
+     500,
+     220,
+     285
+    ],
+    [
+     "BOB",
+     275,
+     575,
+     480,
+     455,
+     265
+    ],
+    [
+     "Indian",
+     420,
+     560,
+     400,
+     555,
+     215
+    ]
+   ]
+  },
+  "questions": [
+   {
+    "topic": "data-interpretation",
+    "question": "What is the total amount disbursed by PNB over all the years shown (₹ crore)?",
+    "options": [
+     "1090",
+     "1144",
+     "926",
+     "1089"
+    ],
+    "answer": 0,
+    "explanation": "PNB: 215 + 335 + 125 + 205 + 210 = 1090."
+   },
+   {
+    "topic": "data-interpretation",
+    "question": "What is the ratio of PNB's disbursement to SBI's in 2024?",
+    "options": [
+     "10:11",
+     "41:44",
+     "41:45",
+     "21:22"
+    ],
+    "answer": 1,
+    "explanation": "2024: PNB = 205, SBI = 220.\n205:220, divide by 5: 41:44."
+   },
+   {
+    "topic": "data-interpretation",
+    "question": "By what percent did SBI's disbursement change from 2021 to 2025? (Negative means a fall.)",
+    "options": [
+     "-39.65%",
+     "-74.34%",
+     "-49.56%",
+     "-61.95%"
+    ],
+    "answer": 2,
+    "explanation": "2021: 565; 2025: 285.\nChange = -280.\n% change = -280/565 × 100 = -49.56%."
+   },
+   {
+    "topic": "data-interpretation",
+    "question": "What is the average disbursement of the five banks in 2024 (₹ crore)?",
+    "options": [
+     "354",
+     "352",
+     "360",
+     "355"
+    ],
+    "answer": 3,
+    "explanation": "2024: 205 + 340 + 220 + 455 + 555 = 1775.\nAverage = 1775/5 = 355."
+   },
+   {
+    "topic": "data-interpretation",
+    "question": "Which bank disbursed the most in total over all the years shown?",
+    "options": [
+     "SBI",
+     "PNB",
+     "BOB",
+     "Canara"
+    ],
+    "answer": 0,
+    "explanation": "Totals: PNB 1090, Canara 1865, SBI 2160, BOB 2050, Indian 2150.\nHighest: SBI (2160)."
+   }
+  ],
+  "id": "g2-hard-21"
+ },
+ {
+  "subject": "reasoning",
+  "kind": "text",
+  "title": "Puzzle",
+  "setup": "6 people, Chetan, Farah, Imran, Lata, Manoj, Omkar, live on the 6 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: blue, green, pink, red, white, yellow.\nFarah lives immediately above Omkar.\nFarah lives on a floor above Lata.\nManoj lives on a floor above Omkar.\nExactly one person lives between Manoj and Imran.\nExactly one person lives between Manoj and Omkar.\nFarah likes white.\nThe person on floor 5 likes yellow.\nThe person on floor 1 likes red.\nThe person on floor 2 likes blue.\nThe person on floor 6 likes green.\nThe person on floor 4 likes pink.",
+  "questions": [
+   {
+    "topic": "puzzle",
+    "question": "Who lives on the top floor?",
+    "options": [
+     "Farah",
+     "Imran",
+     "Manoj",
+     "Chetan"
+    ],
+    "answer": 1,
+    "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Lata (red), 2 Omkar (blue), 3 Farah (white), 4 Manoj (pink), 5 Chetan (yellow), 6 Imran (green).\nTop floor: Imran."
+   },
+   {
+    "topic": "puzzle",
+    "question": "Which colour does Manoj like?",
+    "options": [
+     "red",
+     "green",
+     "pink",
+     "blue"
+    ],
+    "answer": 2,
+    "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Lata (red), 2 Omkar (blue), 3 Farah (white), 4 Manoj (pink), 5 Chetan (yellow), 6 Imran (green).\nManoj: pink."
+   },
+   {
+    "topic": "puzzle",
+    "question": "Who lives immediately above Omkar?",
+    "options": [
+     "Omkar",
+     "Manoj",
+     "Chetan",
+     "Farah"
+    ],
+    "answer": 3,
+    "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Lata (red), 2 Omkar (blue), 3 Farah (white), 4 Manoj (pink), 5 Chetan (yellow), 6 Imran (green).\nFloor 3: Farah."
+   },
+   {
+    "topic": "puzzle",
+    "question": "On which floor does the person who likes pink live?",
+    "options": [
+     "4",
+     "2",
+     "1",
+     "5"
+    ],
+    "answer": 0,
+    "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Lata (red), 2 Omkar (blue), 3 Farah (white), 4 Manoj (pink), 5 Chetan (yellow), 6 Imran (green).\npink is Manoj's colour; Manoj is on floor 4."
+   },
+   {
+    "topic": "puzzle",
+    "question": "How many people live between Omkar and Chetan?",
+    "options": [
+     "0",
+     "2",
+     "4",
+     "1"
+    ],
+    "answer": 1,
+    "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Lata (red), 2 Omkar (blue), 3 Farah (white), 4 Manoj (pink), 5 Chetan (yellow), 6 Imran (green).\nOmkar is on floor 2, Chetan on floor 5: 2 between."
+   }
+  ],
+  "id": "g2-hard-22"
+ },
+ {
+  "subject": "quant",
+  "kind": "table",
+  "title": "Data interpretation",
+  "setup": {
+   "caption": "Loans disbursed by five banks (₹ crore)",
+   "columns": [
+    "Bank",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "rows": [
+    [
+     "Canara",
+     365,
+     275,
+     510,
+     265,
+     135
+    ],
+    [
+     "BOB",
+     520,
+     290,
+     400,
+     225,
+     370
+    ],
+    [
+     "PNB",
+     345,
+     145,
+     275,
+     115,
+     390
+    ],
+    [
+     "SBI",
+     125,
+     310,
+     475,
+     170,
+     375
+    ],
+    [
+     "Indian",
+     310,
+     245,
+     165,
+     165,
+     405
+    ]
+   ]
+  },
+  "questions": [
+   {
+    "topic": "data-interpretation",
+    "question": "What is the total amount disbursed by PNB over all the years shown (₹ crore)?",
+    "options": [
+     "1016",
+     "1206",
+     "1270",
+     "1273"
+    ],
+    "answer": 2,
+    "explanation": "PNB: 345 + 145 + 275 + 115 + 390 = 1270."
+   },
+   {
+    "topic": "data-interpretation",
+    "question": "What is the ratio of PNB's disbursement to Indian's in 2022?",
+    "options": [
+     "4:7",
+     "29:50",
+     "30:49",
+     "29:49"
+    ],
+    "answer": 3,
+    "explanation": "2022: PNB = 145, Indian = 245.\n145:245, divide by 5: 29:49."
+   },
+   {
+    "topic": "data-interpretation",
+    "question": "By what percent did Indian's disbursement change from 2021 to 2025? (Negative means a fall.)",
+    "options": [
+     "30.65%",
+     "45.97%",
+     "25.65%",
+     "29.12%"
+    ],
+    "answer": 0,
+    "explanation": "2021: 310; 2025: 405.\nChange = 95.\n% change = 95/310 × 100 = 30.65%."
+   },
+   {
+    "topic": "data-interpretation",
+    "question": "What is the average disbursement of the five banks in 2022 (₹ crore)?",
+    "options": [
+     "190",
+     "253",
+     "250",
+     "316"
+    ],
+    "answer": 1,
+    "explanation": "2022: 275 + 290 + 145 + 310 + 245 = 1265.\nAverage = 1265/5 = 253."
+   },
+   {
+    "topic": "data-interpretation",
+    "question": "Which bank disbursed the most in total over all the years shown?",
+    "options": [
+     "Indian",
+     "SBI",
+     "BOB",
+     "PNB"
+    ],
+    "answer": 2,
+    "explanation": "Totals: Canara 1550, BOB 1805, PNB 1270, SBI 1455, Indian 1290.\nHighest: BOB (1805)."
+   }
+  ],
+  "id": "g2-hard-23"
+ },
+ {
+  "subject": "reasoning",
+  "kind": "text",
+  "title": "Puzzle",
+  "setup": "6 people, Hema, Manoj, Priya, Rahul, Usha, Wasim, live on the 6 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: blue, green, pink, red, white, yellow.\nExactly one person lives between Priya and Hema.\nHema lives immediately above Manoj.\nExactly one person lives between Manoj and Rahul.\nHema lives on an odd-numbered floor.\nManoj lives on a floor above Usha.\nRahul lives on a floor above Hema.\nExactly one person lives between Hema and Usha.\nThe person on floor 5 likes yellow.\nThe person on floor 2 likes red.\nThe person on floor 4 likes white.\nThe person on floor 1 likes green.\nWasim likes pink.\nHema likes blue.",
+  "questions": [
+   {
+    "topic": "puzzle",
+    "question": "Who lives on the top floor?",
+    "options": [
+     "Usha",
+     "Hema",
+     "Rahul",
+     "Wasim"
+    ],
+    "answer": 3,
+    "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Usha (green), 2 Manoj (red), 3 Hema (blue), 4 Rahul (white), 5 Priya (yellow), 6 Wasim (pink).\nTop floor: Wasim."
+   },
+   {
+    "topic": "puzzle",
+    "question": "Which colour does Rahul like?",
+    "options": [
+     "white",
+     "yellow",
+     "green",
+     "blue"
+    ],
+    "answer": 0,
+    "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Usha (green), 2 Manoj (red), 3 Hema (blue), 4 Rahul (white), 5 Priya (yellow), 6 Wasim (pink).\nRahul: white."
+   },
+   {
+    "topic": "puzzle",
+    "question": "Who lives immediately above Hema?",
+    "options": [
+     "Usha",
+     "Rahul",
+     "Manoj",
+     "Wasim"
+    ],
+    "answer": 1,
+    "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Usha (green), 2 Manoj (red), 3 Hema (blue), 4 Rahul (white), 5 Priya (yellow), 6 Wasim (pink).\nFloor 4: Rahul."
+   },
+   {
+    "topic": "puzzle",
+    "question": "On which floor does the person who likes red live?",
+    "options": [
+     "5",
+     "1",
+     "2",
+     "3"
+    ],
+    "answer": 2,
+    "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Usha (green), 2 Manoj (red), 3 Hema (blue), 4 Rahul (white), 5 Priya (yellow), 6 Wasim (pink).\nred is Manoj's colour; Manoj is on floor 2."
+   },
+   {
+    "topic": "puzzle",
+    "question": "How many people live between Rahul and Hema?",
+    "options": [
+     "2",
+     "4",
+     "1",
+     "0"
+    ],
+    "answer": 3,
+    "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Usha (green), 2 Manoj (red), 3 Hema (blue), 4 Rahul (white), 5 Priya (yellow), 6 Wasim (pink).\nRahul is on floor 4, Hema on floor 3: 0 between."
+   }
+  ],
+  "id": "g2-hard-24"
+ },
+ {
+  "subject": "quant",
+  "kind": "table",
+  "title": "Data interpretation",
+  "setup": {
+   "caption": "Loans disbursed by five banks (₹ crore)",
+   "columns": [
+    "Bank",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "rows": [
+    [
+     "Canara",
+     380,
+     335,
+     260,
+     540,
+     275
+    ],
+    [
+     "Union",
+     575,
+     325,
+     515,
+     420,
+     590
+    ],
+    [
+     "BOB",
+     565,
+     175,
+     575,
+     510,
+     325
+    ],
+    [
+     "SBI",
+     275,
+     285,
+     245,
+     260,
+     515
+    ],
+    [
+     "PNB",
+     280,
+     260,
+     140,
+     220,
+     550
+    ]
+   ]
+  },
+  "questions": [
+   {
+    "topic": "data-interpretation",
+    "question": "What is the total amount disbursed by Union over all the years shown (₹ crore)?",
+    "options": [
+     "2425",
+     "2428",
+     "2910",
+     "2061"
+    ],
+    "answer": 0,
+    "explanation": "Union: 575 + 325 + 515 + 420 + 590 = 2425."
+   },
+   {
+    "topic": "data-interpretation",
+    "question": "What is the ratio of Union's disbursement to PNB's in 2024?",
+    "options": [
+     "11:21",
+     "21:11",
+     "28:15",
+     "83:44"
+    ],
+    "answer": 1,
+    "explanation": "2024: Union = 420, PNB = 220.\n420:220, divide by 20: 21:11."
+   },
+   {
+    "topic": "data-interpretation",
+    "question": "By what percent did PNB's disbursement change from 2021 to 2025? (Negative means a fall.)",
+    "options": [
+     "81.97%",
+     "101.25%",
+     "96.43%",
+     "93.43%"
+    ],
+    "answer": 2,
+    "explanation": "2021: 280; 2025: 550.\nChange = 270.\n% change = 270/280 × 100 = 96.43%."
+   },
+   {
+    "topic": "data-interpretation",
+    "question": "What is the average disbursement of the five banks in 2024 (₹ crore)?",
+    "options": [
+     "389",
+     "387",
+     "429",
+     "390"
+    ],
+    "answer": 3,
+    "explanation": "2024: 540 + 420 + 510 + 260 + 220 = 1950.\nAverage = 1950/5 = 390."
+   },
+   {
+    "topic": "data-interpretation",
+    "question": "Which bank disbursed the most in total over all the years shown?",
+    "options": [
+     "Union",
+     "Canara",
+     "BOB",
+     "SBI"
+    ],
+    "answer": 0,
+    "explanation": "Totals: Canara 1790, Union 2425, BOB 2150, SBI 1580, PNB 1450.\nHighest: Union (2425)."
+   }
+  ],
+  "id": "g2-hard-25"
+ },
+ {
+  "subject": "reasoning",
+  "kind": "text",
+  "title": "Puzzle",
+  "setup": "6 people, Eshan, Imran, Omkar, Rahul, Usha, Yash, live on the 6 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: black, blue, green, pink, white, yellow.\nImran lives on a floor above Yash.\nUsha lives on an odd-numbered floor.\nEshan lives on the top floor.\nRahul lives on an even-numbered floor.\nExactly one person lives between Imran and Rahul.\nOmkar lives on a floor above Imran.\nUsha lives on a floor above Yash.\nImran lives on a floor above Usha.\nOmkar likes blue.\nImran likes pink.\nThe person on floor 2 likes black.\nEshan likes white.\nYash likes yellow.\nThe person on floor 3 likes green.",
+  "questions": [
+   {
+    "topic": "puzzle",
+    "question": "Who lives on the top floor?",
+    "options": [
+     "Usha",
+     "Eshan",
+     "Imran",
+     "Omkar"
+    ],
+    "answer": 1,
+    "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Yash (yellow), 2 Rahul (black), 3 Usha (green), 4 Imran (pink), 5 Omkar (blue), 6 Eshan (white).\nTop floor: Eshan."
+   },
+   {
+    "topic": "puzzle",
+    "question": "Which colour does Rahul like?",
+    "options": [
+     "blue",
+     "yellow",
+     "black",
+     "green"
+    ],
+    "answer": 2,
+    "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Yash (yellow), 2 Rahul (black), 3 Usha (green), 4 Imran (pink), 5 Omkar (blue), 6 Eshan (white).\nRahul: black."
+   },
+   {
+    "topic": "puzzle",
+    "question": "Who lives immediately above Rahul?",
+    "options": [
+     "Imran",
+     "Omkar",
+     "Eshan",
+     "Usha"
+    ],
+    "answer": 3,
+    "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Yash (yellow), 2 Rahul (black), 3 Usha (green), 4 Imran (pink), 5 Omkar (blue), 6 Eshan (white).\nFloor 3: Usha."
+   },
+   {
+    "topic": "puzzle",
+    "question": "On which floor does the person who likes black live?",
+    "options": [
+     "2",
+     "1",
+     "4",
+     "6"
+    ],
+    "answer": 0,
+    "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Yash (yellow), 2 Rahul (black), 3 Usha (green), 4 Imran (pink), 5 Omkar (blue), 6 Eshan (white).\nblack is Rahul's colour; Rahul is on floor 2."
+   },
+   {
+    "topic": "puzzle",
+    "question": "How many people live between Usha and Rahul?",
+    "options": [
+     "1",
+     "0",
+     "4",
+     "2"
+    ],
+    "answer": 1,
+    "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Yash (yellow), 2 Rahul (black), 3 Usha (green), 4 Imran (pink), 5 Omkar (blue), 6 Eshan (white).\nUsha is on floor 3, Rahul on floor 2: 0 between."
+   }
+  ],
+  "id": "g2-hard-26"
+ },
+ {
+  "subject": "quant",
+  "kind": "table",
+  "title": "Data interpretation",
+  "setup": {
+   "caption": "Loans disbursed by five banks (₹ crore)",
+   "columns": [
+    "Bank",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "rows": [
+    [
+     "BOB",
+     485,
+     365,
+     220,
+     460,
+     285
+    ],
+    [
+     "PNB",
+     560,
+     500,
+     585,
+     405,
+     495
+    ],
+    [
+     "Union",
+     405,
+     235,
+     180,
+     585,
+     275
+    ],
+    [
+     "Indian",
+     145,
+     410,
+     425,
+     355,
+     245
+    ],
+    [
+     "SBI",
+     470,
+     455,
+     265,
+     425,
+     230
+    ]
+   ]
+  },
+  "questions": [
+   {
+    "topic": "data-interpretation",
+    "question": "What is the total amount disbursed by BOB over all the years shown (₹ crore)?",
+    "options": [
+     "2178",
+     "908",
+     "1815",
+     "1814"
+    ],
+    "answer": 2,
+    "explanation": "BOB: 485 + 365 + 220 + 460 + 285 = 1815."
+   },
+   {
+    "topic": "data-interpretation",
+    "question": "What is the ratio of BOB's disbursement to SBI's in 2023?",
+    "options": [
+     "43:53",
+     "22:27",
+     "45:53",
+     "44:53"
+    ],
+    "answer": 3,
+    "explanation": "2023: BOB = 220, SBI = 265.\n220:265, divide by 5: 44:53."
+   },
+   {
+    "topic": "data-interpretation",
+    "question": "By what percent did SBI's disbursement change from 2021 to 2025? (Negative means a fall.)",
+    "options": [
+     "-51.06%",
+     "-43.4%",
+     "-61.06%",
+     "-41.06%"
+    ],
+    "answer": 0,
+    "explanation": "2021: 470; 2025: 230.\nChange = -240.\n% change = -240/470 × 100 = -51.06%."
+   },
+   {
+    "topic": "data-interpretation",
+    "question": "What is the average disbursement of the five banks in 2023 (₹ crore)?",
+    "options": [
+     "302",
+     "335",
+     "337",
+     "334"
+    ],
+    "answer": 1,
+    "explanation": "2023: 220 + 585 + 180 + 425 + 265 = 1675.\nAverage = 1675/5 = 335."
+   },
+   {
+    "topic": "data-interpretation",
+    "question": "Which bank disbursed the most in total over all the years shown?",
+    "options": [
+     "SBI",
+     "Union",
+     "PNB",
+     "Indian"
+    ],
+    "answer": 2,
+    "explanation": "Totals: BOB 1815, PNB 2545, Union 1680, Indian 1580, SBI 1845.\nHighest: PNB (2545)."
+   }
+  ],
+  "id": "g2-hard-27"
+ },
+ {
+  "subject": "reasoning",
+  "kind": "text",
+  "title": "Puzzle",
+  "setup": "6 people, Chetan, Farah, Neha, Priya, Usha, Yash, live on the 6 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: blue, green, pink, red, white, yellow.\nExactly one person lives between Chetan and Neha.\nFarah lives immediately above Usha.\nFarah lives on a floor above Neha.\nExactly one person lives between Farah and Chetan.\nPriya lives on a floor above Neha.\nChetan lives on a floor above Yash.\nChetan lives on a floor above Priya.\nThe person on floor 6 likes blue.\nThe person on floor 1 likes yellow.\nUsha likes green.\nThe person on floor 3 likes pink.\nNeha likes white.\nThe person on floor 4 likes red.",
+  "questions": [
+   {
+    "topic": "puzzle",
+    "question": "Who lives on the top floor?",
+    "options": [
+     "Chetan",
+     "Yash",
+     "Neha",
+     "Farah"
+    ],
+    "answer": 3,
+    "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Yash (yellow), 2 Neha (white), 3 Priya (pink), 4 Chetan (red), 5 Usha (green), 6 Farah (blue).\nTop floor: Farah."
+   },
+   {
+    "topic": "puzzle",
+    "question": "Which colour does Chetan like?",
+    "options": [
+     "red",
+     "pink",
+     "yellow",
+     "blue"
+    ],
+    "answer": 0,
+    "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Yash (yellow), 2 Neha (white), 3 Priya (pink), 4 Chetan (red), 5 Usha (green), 6 Farah (blue).\nChetan: red."
+   },
+   {
+    "topic": "puzzle",
+    "question": "Who lives immediately above Chetan?",
+    "options": [
+     "Neha",
+     "Usha",
+     "Yash",
+     "Priya"
+    ],
+    "answer": 1,
+    "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Yash (yellow), 2 Neha (white), 3 Priya (pink), 4 Chetan (red), 5 Usha (green), 6 Farah (blue).\nFloor 5: Usha."
+   },
+   {
+    "topic": "puzzle",
+    "question": "On which floor does the person who likes blue live?",
+    "options": [
+     "2",
+     "3",
+     "6",
+     "5"
+    ],
+    "answer": 2,
+    "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Yash (yellow), 2 Neha (white), 3 Priya (pink), 4 Chetan (red), 5 Usha (green), 6 Farah (blue).\nblue is Farah's colour; Farah is on floor 6."
+   },
+   {
+    "topic": "puzzle",
+    "question": "How many people live between Farah and Usha?",
+    "options": [
+     "4",
+     "1",
+     "3",
+     "0"
+    ],
+    "answer": 3,
+    "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Yash (yellow), 2 Neha (white), 3 Priya (pink), 4 Chetan (red), 5 Usha (green), 6 Farah (blue).\nFarah is on floor 6, Usha on floor 5: 0 between."
+   }
+  ],
+  "id": "g2-hard-28"
+ },
+ {
+  "subject": "quant",
+  "kind": "table",
+  "title": "Data interpretation",
+  "setup": {
+   "caption": "Loans disbursed by five banks (₹ crore)",
+   "columns": [
+    "Bank",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "rows": [
+    [
+     "BOB",
+     380,
+     470,
+     280,
+     120,
+     105
+    ],
+    [
+     "Indian",
+     315,
+     495,
+     510,
+     290,
+     210
+    ],
+    [
+     "Union",
+     115,
+     550,
+     385,
+     285,
+     285
+    ],
+    [
+     "SBI",
+     260,
+     475,
+     385,
+     375,
+     300
+    ],
+    [
+     "Canara",
+     310,
+     395,
+     110,
+     215,
+     305
+    ]
+   ]
+  },
+  "questions": [
+   {
+    "topic": "data-interpretation",
+    "question": "What is the total amount disbursed by Indian over all the years shown (₹ crore)?",
+    "options": [
+     "1820",
+     "2275",
+     "1815",
+     "1825"
+    ],
+    "answer": 0,
+    "explanation": "Indian: 315 + 495 + 510 + 290 + 210 = 1820."
+   },
+   {
+    "topic": "data-interpretation",
+    "question": "What is the ratio of Indian's disbursement to Canara's in 2025?",
+    "options": [
+     "41:61",
+     "42:61",
+     "21:31",
+     "43:61"
+    ],
+    "answer": 1,
+    "explanation": "2025: Indian = 210, Canara = 305.\n210:305, divide by 5: 42:61."
+   },
+   {
+    "topic": "data-interpretation",
+    "question": "By what percent did Canara's disbursement change from 2021 to 2025? (Negative means a fall.)",
+    "options": [
+     "-1.69%",
+     "-1.45%",
+     "-1.61%",
+     "3.39%"
+    ],
+    "answer": 2,
+    "explanation": "2021: 310; 2025: 305.\nChange = -5.\n% change = -5/310 × 100 = -1.61%."
+   },
+   {
+    "topic": "data-interpretation",
+    "question": "What is the average disbursement of the five banks in 2025 (₹ crore)?",
+    "options": [
+     "265",
+     "239",
+     "205",
+     "241"
+    ],
+    "answer": 3,
+    "explanation": "2025: 105 + 210 + 285 + 300 + 305 = 1205.\nAverage = 1205/5 = 241."
+   },
+   {
+    "topic": "data-interpretation",
+    "question": "Which bank disbursed the most in total over all the years shown?",
+    "options": [
+     "Indian",
+     "Canara",
+     "Union",
+     "BOB"
+    ],
+    "answer": 0,
+    "explanation": "Totals: BOB 1355, Indian 1820, Union 1620, SBI 1795, Canara 1335.\nHighest: Indian (1820)."
+   }
+  ],
+  "id": "g2-hard-29"
+ },
+ {
+  "subject": "reasoning",
+  "kind": "text",
+  "title": "Puzzle",
+  "setup": "6 people, Kiran, Manoj, Sneha, Varun, Wasim, Zoya, live on the 6 floors of a building, one per floor (floor 1 is the bottom). Each likes a different colour: blue, green, pink, red, white, yellow.\nExactly one person lives between Zoya and Kiran.\nVarun lives immediately above Wasim.\nKiran lives immediately above Sneha.\nSneha lives on a floor above Zoya.\nWasim lives immediately above Manoj.\nSneha lives on an odd-numbered floor.\nSneha likes pink.\nWasim likes blue.\nThe person on floor 3 likes white.\nThe person on floor 6 likes yellow.\nZoya likes red.\nThe person on floor 1 likes green.",
+  "questions": [
+   {
+    "topic": "puzzle",
+    "question": "Who lives on the top floor?",
+    "options": [
+     "Wasim",
+     "Kiran",
+     "Varun",
+     "Sneha"
+    ],
+    "answer": 1,
+    "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Manoj (green), 2 Wasim (blue), 3 Varun (white), 4 Zoya (red), 5 Sneha (pink), 6 Kiran (yellow).\nTop floor: Kiran."
+   },
+   {
+    "topic": "puzzle",
+    "question": "Which colour does Zoya like?",
+    "options": [
+     "green",
+     "pink",
+     "red",
+     "white"
+    ],
+    "answer": 2,
+    "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Manoj (green), 2 Wasim (blue), 3 Varun (white), 4 Zoya (red), 5 Sneha (pink), 6 Kiran (yellow).\nZoya: red."
+   },
+   {
+    "topic": "puzzle",
+    "question": "Who lives immediately above Wasim?",
+    "options": [
+     "Manoj",
+     "Sneha",
+     "Wasim",
+     "Varun"
+    ],
+    "answer": 3,
+    "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Manoj (green), 2 Wasim (blue), 3 Varun (white), 4 Zoya (red), 5 Sneha (pink), 6 Kiran (yellow).\nFloor 3: Varun."
+   },
+   {
+    "topic": "puzzle",
+    "question": "On which floor does the person who likes pink live?",
+    "options": [
+     "5",
+     "2",
+     "3",
+     "6"
+    ],
+    "answer": 0,
+    "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Manoj (green), 2 Wasim (blue), 3 Varun (white), 4 Zoya (red), 5 Sneha (pink), 6 Kiran (yellow).\npink is Sneha's colour; Sneha is on floor 5."
+   },
+   {
+    "topic": "puzzle",
+    "question": "How many people live between Manoj and Wasim?",
+    "options": [
+     "2",
+     "0",
+     "3",
+     "4"
+    ],
+    "answer": 1,
+    "explanation": "Place people using the floor clues first; only one arrangement fits all of them.\nBottom to top: 1 Manoj (green), 2 Wasim (blue), 3 Varun (white), 4 Zoya (red), 5 Sneha (pink), 6 Kiran (yellow).\nManoj is on floor 1, Wasim on floor 2: 0 between."
+   }
+  ],
+  "id": "g2-hard-30"
+ }
+]

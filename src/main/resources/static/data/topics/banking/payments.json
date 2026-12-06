@@ -1,18 +1,34 @@
 [
  {
+  "id": "q04b1f512ee9",
+  "subject": "banking",
+  "topic": "payments",
+  "level": "easy",
+  "question": "RTGS stands for:",
+  "options": [
+   "Real Time Gross Service",
+   "Reserve Transfer General Settlement",
+   "Real Time Gross Settlement",
+   "Rapid Transfer Gross System"
+  ],
+  "needsReview": true,
+  "answer": 2,
+  "explanation": "Each transfer is settled individually in real time."
+ },
+ {
   "id": "q086578d587c",
   "subject": "banking",
   "topic": "payments",
   "level": "easy",
   "question": "In card payments, what does 'POS' stand for?",
   "options": [
+   "Payment Order System",
    "Point of Sale",
-   "Primary Online Settlement",
    "Pay On Shipment",
-   "Payment Order System"
+   "Primary Online Settlement"
   ],
   "needsReview": true,
-  "answer": 0,
+  "answer": 1,
   "explanation": "A POS terminal is the device at a merchant's counter used to accept card payments."
  },
  {
@@ -23,12 +39,12 @@
   "question": "A cheque is an example of a:",
   "options": [
    "Insurance contract",
-   "Government security",
+   "Negotiable instrument",
    "Derivative contract",
-   "Negotiable instrument"
+   "Government security"
   ],
   "needsReview": true,
-  "answer": 3,
+  "answer": 1,
   "explanation": "Under the Negotiable Instruments Act, 1881, a cheque is a negotiable instrument."
  },
  {
@@ -38,13 +54,13 @@
   "level": "easy",
   "question": "Which body regulates payment and settlement systems in India?",
   "options": [
-   "SEBI",
+   "Reserve Bank of India",
    "Ministry of Finance",
-   "IRDAI",
-   "Reserve Bank of India"
+   "SEBI",
+   "IRDAI"
   ],
   "needsReview": true,
-  "answer": 3,
+  "answer": 0,
   "explanation": "The RBI regulates and supervises payment systems under the Payment and Settlement Systems Act, 2007."
  },
  {
@@ -70,13 +86,13 @@
   "level": "easy",
   "question": "What does 'IMPS' stand for?",
   "options": [
-   "Instant Money Processing System",
-   "Interbank Mobile Payment Scheme",
    "Immediate Payment Service",
+   "Interbank Mobile Payment Scheme",
+   "Instant Money Processing System",
    "Integrated Monetary Payment Service"
   ],
   "needsReview": true,
-  "answer": 2,
+  "answer": 0,
   "explanation": "IMPS is the Immediate Payment Service run by NPCI for instant interbank transfers."
  },
  {
@@ -87,12 +103,12 @@
   "question": "FASTag is mainly used for:",
   "options": [
    "Paying electricity bills",
-   "Electronic toll collection on highways",
+   "Withdrawing cash at ATMs",
    "Clearing cheques",
-   "Withdrawing cash at ATMs"
+   "Electronic toll collection on highways"
   ],
   "needsReview": true,
-  "answer": 1,
+  "answer": 3,
   "explanation": "FASTag enables automatic deduction of toll charges as a vehicle passes a toll plaza."
  },
  {
@@ -102,13 +118,13 @@
   "level": "easy",
   "question": "A customer's instruction to the bank to make fixed payments from the account at regular intervals is a:",
   "options": [
+   "Letter of credit",
    "Stop payment order",
    "Standing instruction",
-   "Letter of credit",
    "Garnishee order"
   ],
   "needsReview": true,
-  "answer": 1,
+  "answer": 2,
   "explanation": "Standing instructions automate recurring payments such as insurance premiums or RD instalments."
  },
  {
@@ -118,13 +134,13 @@
   "level": "easy",
   "question": "What does 'RTGS' stand for?",
   "options": [
-   "Rapid Transfer Gross System",
+   "Real Transfer Guaranteed Settlement",
    "Real Time General Settlement",
-   "Real Time Gross Settlement",
-   "Real Transfer Guaranteed Settlement"
+   "Rapid Transfer Gross System",
+   "Real Time Gross Settlement"
   ],
   "needsReview": true,
-  "answer": 2,
+  "answer": 3,
   "explanation": "RTGS stands for Real Time Gross Settlement, where each transaction is settled individually as it occurs."
  },
  {
@@ -166,13 +182,13 @@
   "level": "easy",
   "question": "In UPI, what does 'VPA' stand for?",
   "options": [
-   "Virtual Payment Address",
    "Verified Personal Account",
+   "Virtual Payment Address",
    "Virtual Private Access",
    "Valid Payment Authorisation"
   ],
   "needsReview": true,
-  "answer": 0,
+  "answer": 1,
   "explanation": "A Virtual Payment Address (UPI ID) lets users send and receive money without sharing account details."
  },
  {
@@ -231,12 +247,12 @@
   "question": "Which payment system is meant for large-value transfers settled one by one in real time?",
   "options": [
    "NEFT",
-   "Cheque clearing",
    "RTGS",
+   "Cheque clearing",
    "ECS"
   ],
   "needsReview": true,
-  "answer": 2,
+  "answer": 1,
   "explanation": "RTGS (Real Time Gross Settlement) settles each transfer individually, in real time; it is meant for ₹2 lakh and above."
  },
  {
@@ -262,14 +278,30 @@
   "level": "easy",
   "question": "On a payment card, 'CVV' stands for:",
   "options": [
-   "Card Validity Verification",
    "Card Verification Value",
+   "Customer Verified Voucher",
    "Credit Value Verifier",
-   "Customer Verified Voucher"
+   "Card Validity Verification"
   ],
   "needsReview": true,
-  "answer": 1,
+  "answer": 0,
   "explanation": "The CVV is a security code used to verify card-not-present transactions."
+ },
+ {
+  "id": "q777e68d77a4",
+  "subject": "banking",
+  "topic": "payments",
+  "level": "easy",
+  "question": "What is the minimum amount for an RTGS transfer?",
+  "options": [
+   "₹1 lakh",
+   "₹50,000",
+   "There is no minimum",
+   "₹2 lakh"
+  ],
+  "needsReview": true,
+  "answer": 3,
+  "explanation": "RTGS is for large-value transfers of ₹2 lakh and above."
  },
  {
   "id": "q8353fb92bab",
@@ -279,12 +311,12 @@
   "question": "What does 'NPCI' stand for?",
   "options": [
    "National Payment Clearing Institute",
-   "National Payments Corporation of India",
+   "National Public Credit Institution",
    "National Processing Corporation of India",
-   "National Public Credit Institution"
+   "National Payments Corporation of India"
   ],
   "needsReview": true,
-  "answer": 1,
+  "answer": 3,
   "explanation": "NPCI is the National Payments Corporation of India, the umbrella organisation for retail payments."
  },
  {
@@ -294,14 +326,30 @@
   "level": "easy",
   "question": "What does 'UPI' stand for?",
   "options": [
-   "Universal Payment Instrument",
    "Unified Payments Interface",
    "United Payments Infrastructure",
+   "Universal Payment Instrument",
    "Unified Processing Interface"
   ],
   "needsReview": true,
-  "answer": 1,
+  "answer": 0,
   "explanation": "UPI stands for Unified Payments Interface, NPCI's mobile-based instant payment system."
+ },
+ {
+  "id": "q8d76ed4929d",
+  "subject": "banking",
+  "topic": "payments",
+  "level": "easy",
+  "question": "The RuPay card network was launched by:",
+  "options": [
+   "NPCI",
+   "RBI",
+   "SBI",
+   "Visa"
+  ],
+  "needsReview": true,
+  "answer": 0,
+  "explanation": "RuPay is NPCI's domestic card scheme."
  },
  {
   "id": "q91b8bc50b5a",
@@ -310,13 +358,13 @@
   "level": "easy",
   "question": "Contactless 'tap and pay' card payments use which technology?",
   "options": [
-   "Global Positioning System",
+   "Near Field Communication",
    "Optical Character Recognition",
    "Magnetic Ink Recognition",
-   "Near Field Communication"
+   "Global Positioning System"
   ],
   "needsReview": true,
-  "answer": 3,
+  "answer": 0,
   "explanation": "Contactless cards communicate with the terminal using NFC over a very short range."
  },
  {
@@ -326,13 +374,13 @@
   "level": "easy",
   "question": "RuPay is:",
   "options": [
+   "India's domestic card payment network",
    "A mobile wallet run by RBI",
-   "A government pension scheme",
    "A cheque clearing system",
-   "India's domestic card payment network"
+   "A government pension scheme"
   ],
   "needsReview": true,
-  "answer": 3,
+  "answer": 0,
   "explanation": "RuPay is the indigenous card payment network developed by NPCI."
  },
  {
@@ -342,14 +390,30 @@
   "level": "easy",
   "question": "In the Cheque Truncation System, what is sent to the drawee bank instead of the physical cheque?",
   "options": [
-   "An electronic image of the cheque with its data",
+   "A photocopy sent by courier",
    "A demand draft",
    "An SMS from the customer",
-   "A photocopy sent by courier"
+   "An electronic image of the cheque with its data"
   ],
   "needsReview": true,
-  "answer": 0,
+  "answer": 3,
   "explanation": "CTS stops the physical cheque at the presenting bank and transmits its electronic image and data for clearing."
+ },
+ {
+  "id": "qade5d341538",
+  "subject": "banking",
+  "topic": "payments",
+  "level": "easy",
+  "question": "NEFT stands for:",
+  "options": [
+   "Net Electronic Fund Transfer",
+   "National Electronic Funds Transfer",
+   "National Easy Funds Transfer",
+   "New Electronic Finance Transfer"
+  ],
+  "needsReview": true,
+  "answer": 1,
+  "explanation": "NEFT is a nationwide electronic funds transfer system."
  },
  {
   "id": "qb43b6451a0a",
@@ -358,13 +422,13 @@
   "level": "easy",
   "question": "In 'QR code' payments, what does 'QR' stand for?",
   "options": [
-   "Query Reference",
    "Quick Response",
    "Quality Record",
+   "Query Reference",
    "Quick Remittance"
   ],
   "needsReview": true,
-  "answer": 1,
+  "answer": 0,
   "explanation": "QR stands for Quick Response, a two-dimensional barcode scanned to make payments."
  },
  {
@@ -374,14 +438,30 @@
   "level": "easy",
   "question": "Under the Cheque Truncation System, what is sent to the clearing house instead of the physical cheque?",
   "options": [
-   "A demand draft for the same amount",
-   "A photocopy sent by courier",
    "Only the account holder's signature",
-   "An electronic image of the cheque with its MICR data"
+   "A photocopy sent by courier",
+   "An electronic image of the cheque with its MICR data",
+   "A demand draft for the same amount"
   ],
   "needsReview": true,
-  "answer": 3,
+  "answer": 2,
   "explanation": "CTS truncates the paper cheque at the presenting bank and sends its image and MICR data electronically."
+ },
+ {
+  "id": "qcfa25d19b33",
+  "subject": "banking",
+  "topic": "payments",
+  "level": "easy",
+  "question": "IMPS is:",
+  "options": [
+   "A stock exchange",
+   "A card network",
+   "A 24x7 instant interbank transfer service",
+   "A credit rating agency"
+  ],
+  "needsReview": true,
+  "answer": 2,
+  "explanation": "IMPS (Immediate Payment Service) is run by NPCI."
  },
  {
   "id": "qd395961f93a",
@@ -407,12 +487,12 @@
   "question": "Visa and Mastercard are examples of:",
   "options": [
    "Credit rating agencies",
-   "Payment banks",
    "Card payment networks",
+   "Payment banks",
    "Stock exchanges"
   ],
   "needsReview": true,
-  "answer": 2,
+  "answer": 1,
   "explanation": "Visa and Mastercard are international card networks that connect issuing and acquiring banks."
  },
  {
@@ -422,13 +502,13 @@
   "level": "easy",
   "question": "Which payment system is used for bulk recurring payments such as salaries, pensions and dividends?",
   "options": [
-   "RTGS",
    "NACH",
    "CTS",
+   "RTGS",
    "AePS"
   ],
   "needsReview": true,
-  "answer": 1,
+  "answer": 0,
   "explanation": "NACH handles high-volume, repetitive credit and debit transactions like salaries, pensions and EMIs."
  },
  {
@@ -439,12 +519,12 @@
   "question": "What does 'NACH' stand for?",
   "options": [
    "National Advanced Credit House",
-   "National Account Clearing Hub",
+   "National Automated Clearing House",
    "Networked Automatic Cheque Handling",
-   "National Automated Clearing House"
+   "National Account Clearing Hub"
   ],
   "needsReview": true,
-  "answer": 3,
+  "answer": 1,
   "explanation": "NACH is the National Automated Clearing House, used for bulk and repetitive payments."
  },
  {
@@ -454,14 +534,30 @@
   "level": "easy",
   "question": "What does 'CCIL' stand for?",
   "options": [
-   "Central Clearing Institute of India Ltd",
    "Clearing Corporation of India Ltd",
+   "Credit Corporation of India Ltd",
    "Capital Clearing and Investment Ltd",
-   "Credit Corporation of India Ltd"
+   "Central Clearing Institute of India Ltd"
   ],
   "needsReview": true,
-  "answer": 1,
+  "answer": 0,
   "explanation": "CCIL is the Clearing Corporation of India Ltd, which clears government securities, forex and money market deals."
+ },
+ {
+  "id": "qf9eca7431b7",
+  "subject": "banking",
+  "topic": "payments",
+  "level": "easy",
+  "question": "The National Payments Corporation of India was set up in:",
+  "options": [
+   "2008",
+   "2016",
+   "2012",
+   "2000"
+  ],
+  "needsReview": true,
+  "answer": 0,
+  "explanation": "NPCI was incorporated in 2008."
  },
  {
   "id": "q0a9f39a2439",
@@ -502,13 +598,13 @@
   "level": "medium",
   "question": "NPCI is incorporated as a:",
   "options": [
-   "Statutory body under the RBI Act",
    "Not-for-profit company",
+   "Statutory body under the RBI Act",
    "Public sector bank",
    "Cooperative society"
   ],
   "needsReview": true,
-  "answer": 1,
+  "answer": 0,
   "explanation": "NPCI is a not-for-profit company owned by a consortium of banks."
  },
  {
@@ -518,13 +614,13 @@
   "level": "medium",
   "question": "TReDS is an electronic platform for:",
   "options": [
+   "Paying income and corporate taxes",
    "Trading government securities online",
-   "Discounting trade receivables of MSMEs",
    "Settling interbank foreign exchange deals",
-   "Paying income and corporate taxes"
+   "Discounting trade receivables of MSMEs"
   ],
   "needsReview": true,
-  "answer": 1,
+  "answer": 3,
   "explanation": "The Trade Receivables Discounting System lets MSMEs get invoices on large buyers financed."
  },
  {
@@ -551,13 +647,29 @@
   "question": "CCIL primarily provides clearing and settlement for:",
   "options": [
    "Retail UPI payments",
-   "Toll payments",
    "Cheque clearing",
-   "Government securities, forex and money market transactions"
+   "Government securities, forex and money market transactions",
+   "Toll payments"
   ],
   "needsReview": true,
-  "answer": 3,
+  "answer": 2,
   "explanation": "CCIL clears and settles trades in government securities, foreign exchange and money market instruments."
+ },
+ {
+  "id": "q3125f924f37",
+  "subject": "banking",
+  "topic": "payments",
+  "level": "medium",
+  "question": "Card tokenisation, mandatory from October 2022, means:",
+  "options": [
+   "Cards are made of metal",
+   "Cards work only in India",
+   "The card number is replaced by a unique token for online payments",
+   "Cards carry a QR code"
+  ],
+  "needsReview": true,
+  "answer": 2,
+  "explanation": "Merchants may not store card details."
  },
  {
   "id": "q39f018cc181",
@@ -566,13 +678,13 @@
   "level": "medium",
   "question": "In card payments, 'EMV' chip technology is named after:",
   "options": [
-   "Europay, Mastercard and Visa",
    "Electronic Money Verification",
+   "Europay, Mastercard and Visa",
    "Encrypted Merchant Validation",
    "Euro Monetary Vault"
   ],
   "needsReview": true,
-  "answer": 0,
+  "answer": 1,
   "explanation": "EMV is the global chip-card standard originally developed by Europay, Mastercard and Visa."
  },
  {
@@ -582,13 +694,13 @@
   "level": "medium",
   "question": "In which year was the RuPay card network launched?",
   "options": [
-   "2016",
-   "2008",
    "2010",
-   "2012"
+   "2008",
+   "2012",
+   "2016"
   ],
   "needsReview": true,
-  "answer": 3,
+  "answer": 2,
   "explanation": "NPCI launched RuPay in 2012 as India's domestic card scheme."
  },
  {
@@ -598,13 +710,13 @@
   "level": "medium",
   "question": "A lender collecting monthly EMIs from a borrower's account through a mandate typically uses:",
   "options": [
+   "NACH Debit",
    "NACH Credit",
-   "CTS",
    "RTGS",
-   "NACH Debit"
+   "CTS"
   ],
   "needsReview": true,
-  "answer": 3,
+  "answer": 0,
   "explanation": "NACH Debit lets institutions collect recurring payments such as EMIs and premiums under a customer mandate."
  },
  {
@@ -615,12 +727,12 @@
   "question": "A payment gateway, unlike a payment aggregator, typically:",
   "options": [
    "Issues credit and debit cards to customers",
-   "Holds merchants' funds in an escrow account",
    "Routes transactions technically without handling funds",
+   "Holds merchants' funds in an escrow account",
    "Settles interbank RTGS payments for banks"
   ],
   "needsReview": true,
-  "answer": 2,
+  "answer": 1,
   "explanation": "Gateways are technology providers, while aggregators pool and settle funds to merchants."
  },
  {
@@ -630,14 +742,46 @@
   "level": "medium",
   "question": "How many digits does an MICR code on a cheque have?",
   "options": [
-   "9",
-   "6",
    "11",
+   "6",
+   "9",
    "12"
   ],
   "needsReview": true,
-  "answer": 0,
+  "answer": 2,
   "explanation": "The 9-digit MICR code identifies the city, bank and branch."
+ },
+ {
+  "id": "q5aa8e9650a3",
+  "subject": "banking",
+  "topic": "payments",
+  "level": "medium",
+  "question": "The Positive Pay System for cheques applies to cheques of:",
+  "options": [
+   "₹1 crore and above",
+   "Any amount",
+   "₹10 lakh and above",
+   "₹50,000 and above"
+  ],
+  "needsReview": true,
+  "answer": 3,
+  "explanation": "Key details are confirmed before payment."
+ },
+ {
+  "id": "q617264f6c5e",
+  "subject": "banking",
+  "topic": "payments",
+  "level": "medium",
+  "question": "e-RUPI, launched in 2021, is a:",
+  "options": [
+   "Stock index",
+   "Prepaid, purpose-specific digital voucher",
+   "Credit card",
+   "Cryptocurrency"
+  ],
+  "needsReview": true,
+  "answer": 1,
+  "explanation": "e-RUPI is a voucher delivered by SMS or QR code for a set purpose."
  },
  {
   "id": "q6371d4c87ff",
@@ -647,12 +791,12 @@
   "question": "The Merchant Discount Rate (MDR) is the fee paid by the:",
   "options": [
    "Government for issuing its bonds",
-   "Bank for borrowing from the RBI overnight",
+   "Merchant for accepting digital payments",
    "Customer for withdrawing cash at ATMs",
-   "Merchant for accepting digital payments"
+   "Bank for borrowing from the RBI overnight"
   ],
   "needsReview": true,
-  "answer": 3,
+  "answer": 1,
   "explanation": "MDR is charged to merchants and shared among the acquirer, issuer and network."
  },
  {
@@ -662,14 +806,30 @@
   "level": "medium",
   "question": "NACH replaced which earlier clearing system?",
   "options": [
+   "SWIFT",
    "RTGS",
    "Electronic Clearing Service (ECS)",
-   "SWIFT",
    "IMPS"
   ],
   "needsReview": true,
-  "answer": 1,
+  "answer": 2,
   "explanation": "NACH was introduced to replace the multiple ECS systems with a centralised platform."
+ },
+ {
+  "id": "q75eb9004c96",
+  "subject": "banking",
+  "topic": "payments",
+  "level": "medium",
+  "question": "The Payment and Settlement Systems Act was passed in:",
+  "options": [
+   "1999",
+   "2007",
+   "1993",
+   "2016"
+  ],
+  "needsReview": true,
+  "answer": 1,
+  "explanation": "The PSS Act, 2007 gives RBI oversight of payment systems."
  },
  {
   "id": "q7ef3dada1f6",
@@ -680,8 +840,8 @@
   "options": [
    "Minimum security features and standards for cheque leaves",
    "ATM installation norms",
-   "Interest rates on savings accounts",
-   "Limits for UPI transfers"
+   "Limits for UPI transfers",
+   "Interest rates on savings accounts"
   ],
   "needsReview": true,
   "answer": 0,
@@ -695,13 +855,29 @@
   "question": "Settlement in RTGS is:",
   "options": [
    "Net, in hourly batches",
-   "Net, at the end of the day",
    "Gross, transaction by transaction, and final",
+   "Net, at the end of the day",
    "Gross, but reversible by the sender"
   ],
   "needsReview": true,
-  "answer": 2,
+  "answer": 1,
   "explanation": "RTGS settles each transaction individually and continuously, and settlement is final and irrevocable."
+ },
+ {
+  "id": "q9793dd85708",
+  "subject": "banking",
+  "topic": "payments",
+  "level": "medium",
+  "question": "The TReDS platform is used to:",
+  "options": [
+   "Discount MSME invoices",
+   "Trade shares",
+   "Transfer pensions",
+   "Pay taxes"
+  ],
+  "needsReview": true,
+  "answer": 0,
+  "explanation": "Trade Receivables Discounting System."
  },
  {
   "id": "q99b9ca71cef",
@@ -743,12 +919,12 @@
   "question": "In which year was NPCI incorporated?",
   "options": [
    "2004",
+   "2016",
    "2012",
-   "2008",
-   "2016"
+   "2008"
   ],
   "needsReview": true,
-  "answer": 2,
+  "answer": 3,
   "explanation": "NPCI was incorporated in December 2008."
  },
  {
@@ -760,11 +936,11 @@
   "options": [
    "Clearing Corporations",
    "Primary Dealers",
-   "Lead Banks",
-   "Payment Service Providers (PSPs)"
+   "Payment Service Providers (PSPs)",
+   "Lead Banks"
   ],
   "needsReview": true,
-  "answer": 3,
+  "answer": 2,
   "explanation": "PSP banks connect users and third-party apps to the UPI platform."
  },
  {
@@ -790,13 +966,13 @@
   "level": "medium",
   "question": "On a cheque, 'MICR' stands for:",
   "options": [
-   "Machine Integrated Cheque Reader",
    "Magnetic Ink Character Recognition",
+   "Machine Integrated Cheque Reader",
    "Magnetic Identification Code Register",
    "Micro Ink Code Recognition"
   ],
   "needsReview": true,
-  "answer": 1,
+  "answer": 0,
   "explanation": "MICR is the magnetic ink code line printed on cheques for machine reading."
  },
  {
@@ -807,12 +983,12 @@
   "question": "FASTag works under which NPCI programme?",
   "options": [
    "National Financial Switch (NFS)",
-   "National Electronic Toll Collection (NETC)",
+   "Aadhaar Payment Bridge System (APBS)",
    "Bharat Bill Payment System (BBPS)",
-   "Aadhaar Payment Bridge System (APBS)"
+   "National Electronic Toll Collection (NETC)"
   ],
   "needsReview": true,
-  "answer": 1,
+  "answer": 3,
   "explanation": "FASTag-based toll payments run on NPCI's NETC programme."
  },
  {
@@ -822,13 +998,13 @@
   "level": "medium",
   "question": "Who operates NEFT and RTGS in India?",
   "options": [
+   "NPCI",
    "Reserve Bank of India",
    "CCIL",
-   "NPCI",
    "State Bank of India"
   ],
   "needsReview": true,
-  "answer": 0,
+  "answer": 1,
   "explanation": "Both NEFT and RTGS are owned and operated by the RBI."
  },
  {
@@ -838,13 +1014,13 @@
   "level": "medium",
   "question": "AePS allows a customer to do basic banking transactions using:",
   "options": [
-   "Only a cheque book",
-   "Aadhaar number and biometric authentication",
+   "A demand draft",
    "A credit card and PIN",
-   "A demand draft"
+   "Only a cheque book",
+   "Aadhaar number and biometric authentication"
   ],
   "needsReview": true,
-  "answer": 1,
+  "answer": 3,
   "explanation": "AePS uses Aadhaar authentication at micro-ATMs or BC points for cash withdrawal, deposit and balance enquiry."
  },
  {
@@ -854,13 +1030,13 @@
   "level": "medium",
   "question": "NPCI was set up as an initiative of RBI and:",
   "options": [
-   "Indian Banks' Association (IBA)",
+   "IRDAI",
    "SEBI",
    "NABARD",
-   "IRDAI"
+   "Indian Banks' Association (IBA)"
   ],
   "needsReview": true,
-  "answer": 0,
+  "answer": 3,
   "explanation": "NPCI was promoted by RBI and the Indian Banks' Association under the PSS Act, 2007."
  },
  {
@@ -888,11 +1064,11 @@
   "options": [
    "9",
    "8",
-   "11",
-   "12"
+   "12",
+   "11"
   ],
   "needsReview": true,
-  "answer": 2,
+  "answer": 3,
   "explanation": "The IFSC is an 11-character alphanumeric code: 4 letters for the bank, a 0, and 6 characters for the branch."
  },
  {
@@ -902,13 +1078,13 @@
   "level": "medium",
   "question": "The Payment and Settlement Systems Act was enacted in which year?",
   "options": [
-   "2002",
-   "1999",
    "2007",
+   "1999",
+   "2002",
    "2012"
   ],
   "needsReview": true,
-  "answer": 2,
+  "answer": 0,
   "explanation": "The PSS Act was enacted in 2007 to regulate payment systems in India."
  },
  {
@@ -919,8 +1095,8 @@
   "question": "In which year was UPI launched?",
   "options": [
    "2016",
-   "2014",
    "2019",
+   "2014",
    "2012"
   ],
   "needsReview": true,
@@ -944,20 +1120,68 @@
   "explanation": "RTGS is run by RBI, while IMPS, UPI and NACH are NPCI systems."
  },
  {
+  "id": "qf8def6ce55c",
+  "subject": "banking",
+  "topic": "payments",
+  "level": "medium",
+  "question": "The Cheque Truncation System speeds up clearing by:",
+  "options": [
+   "Raising cheque limits",
+   "Sending an electronic image of the cheque instead of the paper",
+   "Removing signatures",
+   "Printing new cheques"
+  ],
+  "needsReview": true,
+  "answer": 1,
+  "explanation": "The physical cheque stays with the presenting bank."
+ },
+ {
+  "id": "qfa7dbefe33f",
+  "subject": "banking",
+  "topic": "payments",
+  "level": "medium",
+  "question": "RTGS became available round the clock (24x7) in:",
+  "options": [
+   "November 2016",
+   "December 2019",
+   "December 2020",
+   "January 2018"
+  ],
+  "needsReview": true,
+  "answer": 2,
+  "explanation": "RTGS went 24x7 on 14 December 2020."
+ },
+ {
   "id": "q008c46ac8f3",
   "subject": "banking",
   "topic": "payments",
   "level": "hard",
   "question": "IMPS was launched by NPCI in which year?",
   "options": [
-   "2010",
-   "2012",
    "2008",
+   "2012",
+   "2010",
    "2014"
   ],
   "needsReview": true,
-  "answer": 0,
+  "answer": 2,
   "explanation": "IMPS was launched in November 2010."
+ },
+ {
+  "id": "q013ccb719b2",
+  "subject": "banking",
+  "topic": "payments",
+  "level": "hard",
+  "question": "UPI's Unified Payments Interface runs on top of which older NPCI system?",
+  "options": [
+   "NEFT",
+   "RTGS",
+   "IMPS",
+   "NACH"
+  ],
+  "needsReview": true,
+  "answer": 2,
+  "explanation": "UPI transfers use IMPS rails."
  },
  {
   "id": "q0345b675cc1",
@@ -966,13 +1190,13 @@
   "level": "hard",
   "question": "In an 11-character IFSC, the fifth character is:",
   "options": [
+   "Zero (0), reserved for future use",
    "The first letter of the state",
-   "The bank's account type",
    "A check digit",
-   "Zero (0), reserved for future use"
+   "The bank's account type"
   ],
   "needsReview": true,
-  "answer": 3,
+  "answer": 0,
   "explanation": "The first four letters identify the bank, the fifth is 0, and the last six identify the branch."
  },
  {
@@ -982,9 +1206,9 @@
   "level": "hard",
   "question": "The Asian Clearing Union, which settles payments among central banks of member countries, is headquartered in:",
   "options": [
+   "Dhaka",
    "Colombo",
    "Manila",
-   "Dhaka",
    "Tehran"
   ],
   "needsReview": true,
@@ -999,12 +1223,12 @@
   "question": "Under the PSS Act, 2007, RBI regulates payment systems through the:",
   "options": [
    "Board for Financial Supervision (BFS)",
+   "Monetary Policy Committee",
    "Board for Regulation and Supervision of Payment and Settlement Systems (BPSS)",
-   "Financial Stability and Development Council",
-   "Monetary Policy Committee"
+   "Financial Stability and Development Council"
   ],
   "needsReview": true,
-  "answer": 1,
+  "answer": 2,
   "explanation": "The BPSS, a committee of RBI's Central Board, oversees payment and settlement systems."
  },
  {
@@ -1014,14 +1238,30 @@
   "level": "hard",
   "question": "Card tokenisation replaces actual card details with:",
   "options": [
-   "A unique alternate code called a token",
    "The cardholder's Aadhaar number",
+   "A unique alternate code called a token",
    "A new physical card",
    "The merchant's account number"
   ],
   "needsReview": true,
-  "answer": 0,
+  "answer": 1,
   "explanation": "Tokenisation substitutes card data with a token so merchants need not store actual card details."
+ },
+ {
+  "id": "q0d5795f7cab",
+  "subject": "banking",
+  "topic": "payments",
+  "level": "hard",
+  "question": "In UPI, a 'collect request' means:",
+  "options": [
+   "Payment by cheque",
+   "The bank debits the account without consent",
+   "A transfer that only works abroad",
+   "The payee requests money and the payer approves it"
+  ],
+  "needsReview": true,
+  "answer": 3,
+  "explanation": "In a push payment the payer starts the transfer instead."
  },
  {
   "id": "q0ebbddaa16e",
@@ -1031,12 +1271,12 @@
   "question": "Dishonour of an electronic funds transfer for insufficient funds is made an offence under:",
   "options": [
    "Section 43 of the IT Act, 2000",
-   "Section 13 of the FEMA, 1999",
    "Section 25 of the PSS Act, 2007",
+   "Section 13 of the FEMA, 1999",
    "Section 138 of the NI Act, 1881"
   ],
   "needsReview": true,
-  "answer": 2,
+  "answer": 1,
   "explanation": "Section 25 of the Payment and Settlement Systems Act mirrors Section 138 of the NI Act for electronic transfers."
  },
  {
@@ -1046,13 +1286,13 @@
   "level": "hard",
   "question": "In a 9-digit MICR code on a cheque, the first three digits represent the:",
   "options": [
-   "City",
    "Bank",
+   "City",
    "Branch",
    "Account type"
   ],
   "needsReview": true,
-  "answer": 0,
+  "answer": 1,
   "explanation": "The MICR code is structured as city code, bank code and branch code, three digits each."
  },
  {
@@ -1079,12 +1319,12 @@
   "question": "In a card transaction, the 'interchange fee' is typically paid by:",
   "options": [
    "The issuing bank to the cardholder",
-   "The acquiring bank to the issuing bank",
+   "The cardholder to RBI",
    "RBI to the card network",
-   "The cardholder to RBI"
+   "The acquiring bank to the issuing bank"
   ],
   "needsReview": true,
-  "answer": 1,
+  "answer": 3,
   "explanation": "Interchange is paid by the merchant's acquiring bank to the card-issuing bank."
  },
  {
@@ -1104,19 +1344,35 @@
   "explanation": "MMID is a 7-digit number that, with a mobile number, identifies an account for IMPS."
  },
  {
+  "id": "q1f9402f12d7",
+  "subject": "banking",
+  "topic": "payments",
+  "level": "hard",
+  "question": "RBI's Payments Vision documents are released to:",
+  "options": [
+   "Set interest rates",
+   "Set GST rates",
+   "Set goals for the payments ecosystem over a few years",
+   "Approve bank mergers"
+  ],
+  "needsReview": true,
+  "answer": 2,
+  "explanation": "For example, Payments Vision 2025."
+ },
+ {
   "id": "q20c613671d6",
   "subject": "banking",
   "topic": "payments",
   "level": "hard",
   "question": "RuPay's international acceptance was enabled through partnerships with networks such as:",
   "options": [
-   "NYSE and NASDAQ",
+   "IMF and World Bank",
    "SWIFT and CHIPS",
-   "Discover and JCB",
-   "IMF and World Bank"
+   "NYSE and NASDAQ",
+   "Discover and JCB"
   ],
   "needsReview": true,
-  "answer": 2,
+  "answer": 3,
   "explanation": "NPCI tied up with Discover (including Diners Club) and JCB to extend RuPay acceptance abroad."
  },
  {
@@ -1127,12 +1383,12 @@
   "question": "A key feature of the PSS Act, 2007 is legal recognition of:",
   "options": [
    "Fixed deposit interest rates",
-   "Netting and settlement finality",
    "Priority sector lending targets",
+   "Netting and settlement finality",
    "Bank nationalisation"
   ],
   "needsReview": true,
-  "answer": 1,
+  "answer": 2,
   "explanation": "The PSS Act gives legal backing to multilateral netting and makes settlement final and irrevocable."
  },
  {
@@ -1142,10 +1398,10 @@
   "level": "hard",
   "question": "NDS-OM, for which CCIL provides settlement, is an electronic platform for:",
   "options": [
-   "Retail UPI payments",
+   "Cheque clearing",
    "Secondary market trading in government securities",
    "Equity trading",
-   "Cheque clearing"
+   "Retail UPI payments"
   ],
   "needsReview": true,
   "answer": 1,
@@ -1175,12 +1431,12 @@
   "question": "In card payments, the bank that signs up a merchant and processes card payments on its behalf is the:",
   "options": [
    "Issuing bank",
-   "Acquiring bank",
    "Sponsor bank for ATMs",
+   "Acquiring bank",
    "Clearing bank of RBI"
   ],
   "needsReview": true,
-  "answer": 1,
+  "answer": 2,
   "explanation": "The acquirer provides POS or payment acceptance to merchants; the issuer gives cards to customers."
  },
  {
@@ -1190,13 +1446,13 @@
   "level": "hard",
   "question": "In RTGS, final settlement takes place in banks':",
   "options": [
-   "Current accounts with RBI",
    "Savings accounts with SBI",
    "Accounts with NPCI",
-   "Nostro accounts abroad"
+   "Nostro accounts abroad",
+   "Current accounts with RBI"
   ],
   "needsReview": true,
-  "answer": 0,
+  "answer": 3,
   "explanation": "RTGS settles in central bank money, in participants' current accounts maintained with RBI."
  },
  {
@@ -1207,12 +1463,12 @@
   "question": "Bharat QR, an interoperable QR code standard, was developed jointly by NPCI and:",
   "options": [
    "SEBI and IRDAI",
-   "The World Bank",
+   "International card networks such as Visa, Mastercard and American Express",
    "State governments",
-   "International card networks such as Visa, Mastercard and American Express"
+   "The World Bank"
   ],
   "needsReview": true,
-  "answer": 3,
+  "answer": 1,
   "explanation": "Bharat QR was developed by NPCI along with international card networks for interoperable QR payments."
  },
  {
@@ -1222,13 +1478,13 @@
   "level": "hard",
   "question": "In BBPS, the single authorised entity that sets standards and handles clearing and settlement is the:",
   "options": [
-   "Bharat Bill Payment Central Unit (BBPCU)",
+   "CCIL",
    "Bharat Bill Payment Operating Unit (BBPOU)",
    "National Financial Switch",
-   "CCIL"
+   "Bharat Bill Payment Central Unit (BBPCU)"
   ],
   "needsReview": true,
-  "answer": 0,
+  "answer": 3,
   "explanation": "BBPS has a two-tier structure: one central unit (BBPCU) and multiple operating units (BBPOUs)."
  },
  {
@@ -1238,13 +1494,13 @@
   "level": "hard",
   "question": "Compared with RTGS, a deferred net settlement system such as NEFT exposes participants to more:",
   "options": [
-   "Interest rate risk on deposits",
+   "Settlement risk, since obligations are settled only at batch intervals",
    "Liquidity strain, since every payment needs full funding",
    "Currency exchange risk",
-   "Settlement risk, since obligations are settled only at batch intervals"
+   "Interest rate risk on deposits"
   ],
   "needsReview": true,
-  "answer": 3,
+  "answer": 0,
   "explanation": "In deferred net settlement, exposures build up until the batch settles, so settlement risk is higher than in real-time gross settlement."
  },
  {
@@ -1254,13 +1510,13 @@
   "level": "hard",
   "question": "To smooth RTGS settlements during the day, RBI provides banks with:",
   "options": [
-   "Intraday Liquidity (IDL) against eligible securities",
    "Unsecured interbank loans",
+   "Intraday Liquidity (IDL) against eligible securities",
    "Refinance through NABARD",
    "Marginal Standing Facility only overnight"
   ],
   "needsReview": true,
-  "answer": 0,
+  "answer": 1,
   "explanation": "IDL is collateralised intraday credit from RBI that helps banks avoid payment gridlock in RTGS."
  },
  {
@@ -1270,14 +1526,46 @@
   "level": "hard",
   "question": "Third-party UPI apps (TPAPs) connect to the UPI platform through:",
   "options": [
+   "PSP banks",
    "Directly to RBI",
    "State governments",
-   "PSP banks",
    "Stock exchanges"
   ],
   "needsReview": true,
-  "answer": 2,
+  "answer": 0,
   "explanation": "TPAPs must partner with Payment Service Provider banks to access UPI."
+ },
+ {
+  "id": "q737f70f337d",
+  "subject": "banking",
+  "topic": "payments",
+  "level": "hard",
+  "question": "RBI's wholesale digital rupee pilot (November 2022) first used CBDC to:",
+  "options": [
+   "Send remittances only",
+   "Pay salaries",
+   "Settle secondary-market trades in government securities",
+   "Make retail grocery payments"
+  ],
+  "needsReview": true,
+  "answer": 2,
+  "explanation": "The e₹-W pilot settled G-sec trades."
+ },
+ {
+  "id": "q765b92ceb0d",
+  "subject": "banking",
+  "topic": "payments",
+  "level": "hard",
+  "question": "UPI Lite is designed for:",
+  "options": [
+   "Small-value payments without entering the UPI PIN each time",
+   "Large-value transfers",
+   "International transfers",
+   "Cheque clearing"
+  ],
+  "needsReview": true,
+  "answer": 0,
+  "explanation": "It uses an on-device wallet for small payments."
  },
  {
   "id": "q8afce6ae010",
@@ -1286,14 +1574,30 @@
   "level": "hard",
   "question": "RTGS was introduced in India in which year?",
   "options": [
-   "2001",
+   "2008",
    "1998",
-   "2004",
-   "2008"
+   "2001",
+   "2004"
   ],
   "needsReview": true,
-  "answer": 2,
+  "answer": 3,
   "explanation": "RBI introduced RTGS in March 2004."
+ },
+ {
+  "id": "q9306752ea5e",
+  "subject": "banking",
+  "topic": "payments",
+  "level": "hard",
+  "question": "Under UPI, a VPA (virtual payment address) is:",
+  "options": [
+   "An identifier like name@bank used instead of account details",
+   "A cheque number",
+   "A card number",
+   "A bank branch code"
+  ],
+  "needsReview": true,
+  "answer": 0,
+  "explanation": "Also called a UPI ID."
  },
  {
   "id": "q9947f018d32",
@@ -1303,12 +1607,12 @@
   "question": "NEFT was introduced in India in which year?",
   "options": [
    "2000",
+   "2009",
    "2003",
-   "2005",
-   "2009"
+   "2005"
   ],
   "needsReview": true,
-  "answer": 2,
+  "answer": 3,
   "explanation": "NEFT was launched by RBI in November 2005."
  },
  {
@@ -1319,13 +1623,29 @@
   "question": "In AePS, the customer's bank is identified by:",
   "options": [
    "IIN (Issuer Identification Number)",
-   "IFSC",
    "MICR code",
+   "IFSC",
    "SWIFT code"
   ],
   "needsReview": true,
   "answer": 0,
   "explanation": "An AePS transaction needs the Aadhaar number, the bank's IIN and biometric authentication."
+ },
+ {
+  "id": "qa8ad201c235",
+  "subject": "banking",
+  "topic": "payments",
+  "level": "hard",
+  "question": "NEFT settles transactions:",
+  "options": [
+   "Once a day",
+   "In half-hourly batches",
+   "One by one, in real time",
+   "Once a week"
+  ],
+  "needsReview": true,
+  "answer": 1,
+  "explanation": "NEFT uses deferred net settlement in batches."
  },
  {
   "id": "qaff00f4a8d2",
@@ -1334,14 +1654,30 @@
   "level": "hard",
   "question": "Under the PSS Act, 2007, no person other than RBI may start or operate a payment system without:",
   "options": [
-   "Registration with NPCI",
    "Approval from SEBI",
+   "Authorisation from RBI",
    "A licence from the Ministry of Finance",
-   "Authorisation from RBI"
+   "Registration with NPCI"
+  ],
+  "needsReview": true,
+  "answer": 1,
+  "explanation": "Section 4 of the PSS Act requires RBI authorisation to operate a payment system."
+ },
+ {
+  "id": "qb69ab490b07",
+  "subject": "banking",
+  "topic": "payments",
+  "level": "hard",
+  "question": "Cross-border linking of UPI has been done with which of these countries' fast payment systems?",
+  "options": [
+   "Japan (Zengin)",
+   "Brazil (Pix)",
+   "USA (Fedwire)",
+   "Singapore (PayNow)"
   ],
   "needsReview": true,
   "answer": 3,
-  "explanation": "Section 4 of the PSS Act requires RBI authorisation to operate a payment system."
+  "explanation": "Launched in February 2023."
  },
  {
   "id": "qc373a01e9ea",
@@ -1350,13 +1686,13 @@
   "level": "hard",
   "question": "A Legal Entity Identifier (LEI), required by the RBI for large-value transactions by entities, is a code of:",
   "options": [
-   "16 digits",
    "11 characters",
    "20 characters",
-   "9 digits"
+   "9 digits",
+   "16 digits"
   ],
   "needsReview": true,
-  "answer": 2,
+  "answer": 1,
   "explanation": "The LEI is a 20-character alphanumeric code that uniquely identifies parties to financial transactions."
  },
  {
@@ -1368,11 +1704,11 @@
   "options": [
    "National Financial Switch",
    "Cheque Truncation System",
-   "Bharat QR",
-   "Aadhaar Payment Bridge System (APBS)"
+   "Aadhaar Payment Bridge System (APBS)",
+   "Bharat QR"
   ],
   "needsReview": true,
-  "answer": 3,
+  "answer": 2,
   "explanation": "APBS uses the Aadhaar number as the financial address to route government benefit payments."
  },
  {
@@ -1384,12 +1720,28 @@
   "options": [
    "Only records trades without guaranteeing them",
    "Sets interest rates for the market",
-   "Becomes the buyer to every seller and the seller to every buyer",
-   "Issues government securities"
+   "Issues government securities",
+   "Becomes the buyer to every seller and the seller to every buyer"
   ],
   "needsReview": true,
-  "answer": 2,
+  "answer": 3,
   "explanation": "As a CCP, CCIL interposes itself between trading parties and guarantees settlement."
+ },
+ {
+  "id": "qc63fa74d16d",
+  "subject": "banking",
+  "topic": "payments",
+  "level": "hard",
+  "question": "The Payments Infrastructure Development Fund aims to:",
+  "options": [
+   "Pay deposit insurance",
+   "Expand card and digital acceptance infrastructure in smaller towns",
+   "Open bank branches abroad",
+   "Write off NPAs"
+  ],
+  "needsReview": true,
+  "answer": 1,
+  "explanation": "PIDF subsidises acceptance devices in tier 3-6 centres."
  },
  {
   "id": "qcad64e2e042",
@@ -1400,8 +1752,8 @@
   "options": [
    "Pay interest on current accounts",
    "Re-confirm key details of a cheque before payment to prevent fraud",
-   "Allow cheques to be paid in cash only",
-   "Convert cheques into demand drafts"
+   "Convert cheques into demand drafts",
+   "Allow cheques to be paid in cash only"
   ],
   "needsReview": true,
   "answer": 1,
@@ -1416,11 +1768,11 @@
   "options": [
    "Higher settlement risk",
    "Slower final settlement",
-   "Lack of legal finality",
-   "Higher liquidity requirement for participants"
+   "Higher liquidity requirement for participants",
+   "Lack of legal finality"
   ],
   "needsReview": true,
-  "answer": 3,
+  "answer": 2,
   "explanation": "Gross settlement reduces settlement risk but requires banks to fund each payment in full."
  },
  {
@@ -1430,13 +1782,13 @@
   "level": "hard",
   "question": "In a UPI 'collect request', who initiates the transaction?",
   "options": [
-   "The payee",
    "The payer",
+   "The RBI",
    "NPCI",
-   "The RBI"
+   "The payee"
   ],
   "needsReview": true,
-  "answer": 0,
+  "answer": 3,
   "explanation": "In a collect (pull) request, the payee requests money and the payer approves it with the UPI PIN."
  },
  {
@@ -1446,14 +1798,30 @@
   "level": "hard",
   "question": "Entities that let e-commerce merchants accept payments by pooling customer funds and passing them on to merchants are regulated by RBI as:",
   "options": [
-   "Asset Reconstruction Companies",
    "Payment Aggregators",
+   "Primary Dealers",
    "Credit Information Companies",
-   "Primary Dealers"
+   "Asset Reconstruction Companies"
   ],
   "needsReview": true,
-  "answer": 1,
+  "answer": 0,
   "explanation": "Payment Aggregators collect funds from customers and settle them to merchants under RBI regulation."
+ },
+ {
+  "id": "qdcdbf366930",
+  "subject": "banking",
+  "topic": "payments",
+  "level": "hard",
+  "question": "In RTGS, transactions are settled:",
+  "options": [
+   "One by one, in real time",
+   "At the end of the day",
+   "Weekly",
+   "In half-hourly batches"
+  ],
+  "needsReview": true,
+  "answer": 0,
+  "explanation": "Gross settlement means each transaction separately."
  },
  {
   "id": "qddbb8593757",
@@ -1464,12 +1832,28 @@
   "options": [
    "Mumbai",
    "Kolkata",
-   "Chennai",
-   "National Capital Region (New Delhi)"
+   "National Capital Region (New Delhi)",
+   "Chennai"
+  ],
+  "needsReview": true,
+  "answer": 2,
+  "explanation": "CTS was first implemented in the NCR in 2008."
+ },
+ {
+  "id": "qeb9fd9282b0",
+  "subject": "banking",
+  "topic": "payments",
+  "level": "hard",
+  "question": "Payment system operators in India are authorised under the:",
+  "options": [
+   "Banking Regulation Act, 1949",
+   "IT Act, 2000",
+   "FEMA, 1999",
+   "Payment and Settlement Systems Act, 2007"
   ],
   "needsReview": true,
   "answer": 3,
-  "explanation": "CTS was first implemented in the NCR in 2008."
+  "explanation": "RBI authorises them under the PSS Act."
  },
  {
   "id": "qf4d9296668b",

@@ -46,7 +46,10 @@ public class SecurityConfig {
                 .csrfTokenRepository(CookieCsrfTokenRepository.withHttpOnlyFalse())
                 .csrfTokenRequestHandler(csrfHandler)
                 // One-click unsubscribe from mail apps (RFC 8058) can't carry a CSRF token; the link's secret token is the check.
-                .ignoringRequestMatchers("/api/email/unsubscribe"))
+                .ignoringRequestMatchers("/api/email/unsubscribe")
+                // The MCP server ignores cookies and authenticates only by bearer token (McpController), so a forged
+                // cross-site request carries no credentials; it checks Origin itself.
+                .ignoringRequestMatchers("/mcp", "/mcp/**"))
             .securityContext(ctx -> ctx.securityContextRepository(securityContextRepository()))
             .exceptionHandling(ex -> ex.authenticationEntryPoint(new HttpStatusEntryPoint(HttpStatus.UNAUTHORIZED)))
             .formLogin(AbstractHttpConfigurer::disable)

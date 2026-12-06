@@ -640,3 +640,20 @@ a:focus-visible, button:focus-visible, .option:focus-visible {
 
 /* Visually hidden but read by screen readers (announcements). */
 .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+
+/* Non-verbal question figures (js/figures.js): drawn in the text colour, so they follow the theme. */
+.fig { display: inline-block; vertical-align: middle; margin: 4px 6px; color: var(--text); max-width: 100%; height: auto; }
+.fig .fig-grid { stroke: var(--border-strong); stroke-width: 1; fill: none; }
+.fig .fig-frame { stroke: currentColor; stroke-width: 1.5; fill: none; }
+.fig .fig-fill { fill: currentColor; }
+.fig .fig-line { stroke: currentColor; stroke-width: 2; fill: none; stroke-linecap: round; }
+.fig .fig-unknown { fill: var(--surface-soft); stroke: var(--text-muted); stroke-dasharray: 3 2; }
+.fig-blank { display: inline-flex; align-items: center; justify-content: center; vertical-align: middle; width: 62px; height: 62px;
+    margin: 4px 6px; border: 2px dashed var(--text-muted); border-radius: 6px; font-weight: 700; font-size: 1.4rem; color: var(--text-muted); }
+.option .fig, .review-q .fig { margin: 2px 4px; }
+
+/* Profile: AI assistant (MCP) tokens. */
+.mcp-secret { display: block; word-break: break-all; background: var(--surface-soft); border: 1px solid var(--border); border-radius: 8px; padding: 8px 10px; margin: 6px 0; font-size: 0.85rem; user-select: all; }
+.mcp-new { margin-top: 12px; }
+.mcp-list { list-style: none; padding: 0; margin: 10px 0 0; }
+.mcp-list li { display: flex; gap: 10px; align-items: center; justify-content: space-between; flex-wrap: wrap; padding: 8px 0; border-top: 1px solid var(--border); font-size: 0.9rem; }

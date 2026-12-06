@@ -7,12 +7,12 @@
   "question": "India's Central Bank Digital Currency is called:",
   "options": [
    "Bharat Coin",
-   "e-Rupee (e₹)",
    "RuPay Digital",
+   "e-Rupee (e₹)",
    "UPI Lite"
   ],
   "needsReview": true,
-  "answer": 1,
+  "answer": 2,
   "explanation": "RBI's CBDC is the digital rupee, written as e₹."
  },
  {
@@ -22,13 +22,13 @@
   "level": "easy",
   "question": "What does 'PPI' stand for in digital payments?",
   "options": [
-   "Prepaid Payment Instrument",
    "Personal Payment Interface",
+   "Prepaid Payment Instrument",
    "Primary Payment Index",
    "Public Payment Infrastructure"
   ],
   "needsReview": true,
-  "answer": 0,
+  "answer": 1,
   "explanation": "PPIs, such as wallets and prepaid cards, store value that can be used for purchases and transfers."
  },
  {
@@ -54,13 +54,13 @@
   "level": "easy",
   "question": "Fraudulent emails or messages that trick people into revealing passwords or card details are known as:",
   "options": [
-   "Phishing",
-   "Hedging",
    "Skimming",
-   "Netting"
+   "Hedging",
+   "Netting",
+   "Phishing"
   ],
   "needsReview": true,
-  "answer": 0,
+  "answer": 3,
   "explanation": "Phishing uses fake messages or websites that imitate genuine organisations."
  },
  {
@@ -70,13 +70,13 @@
   "level": "easy",
   "question": "Fraud carried out through phone calls in which callers pose as bank officials to extract details is called:",
   "options": [
-   "Skimming",
    "Vishing",
+   "Skimming",
    "Spoofing",
    "Smishing"
   ],
   "needsReview": true,
-  "answer": 1,
+  "answer": 0,
   "explanation": "Vishing (voice phishing) uses phone calls to trick victims into revealing sensitive details."
  },
  {
@@ -86,13 +86,13 @@
   "level": "easy",
   "question": "NPCI's USSD-based mobile banking service, usable on basic feature phones, is accessed by dialling:",
   "options": [
-   "*123#",
+   "*99#",
    "*121#",
    "*100#",
-   "*99#"
+   "*123#"
   ],
   "needsReview": true,
-  "answer": 3,
+  "answer": 0,
   "explanation": "The *99# service lets feature-phone users access banking services over USSD without internet."
  },
  {
@@ -103,12 +103,12 @@
   "question": "In banking, what does 'CBS' stand for?",
   "options": [
    "Central Banking System",
+   "Core Banking Solution",
    "Cheque Banking Service",
-   "Customer Balance Statement",
-   "Core Banking Solution"
+   "Customer Balance Statement"
   ],
   "needsReview": true,
-  "answer": 3,
+  "answer": 1,
   "explanation": "A Core Banking Solution links branches to a central server so customers can bank from any branch."
  },
  {
@@ -118,13 +118,13 @@
   "level": "easy",
   "question": "The term 'fintech' is short for:",
   "options": [
-   "Financial technology",
    "Financial techniques",
    "Finance and telecom",
+   "Financial technology",
    "Fiscal technology"
   ],
   "needsReview": true,
-  "answer": 0,
+  "answer": 2,
   "explanation": "Fintech refers to the use of technology to deliver financial services."
  },
  {
@@ -151,12 +151,12 @@
   "question": "In online banking, what does 'OTP' stand for?",
   "options": [
    "Online Transaction Protocol",
-   "Open Token Process",
+   "One Time Password",
    "Official Transfer PIN",
-   "One Time Password"
+   "Open Token Process"
   ],
   "needsReview": true,
-  "answer": 3,
+  "answer": 1,
   "explanation": "An OTP is a single-use code used as an extra authentication factor."
  },
  {
@@ -166,13 +166,13 @@
   "level": "easy",
   "question": "Which institution issues India's digital rupee?",
   "options": [
+   "NPCI",
    "Reserve Bank of India",
-   "State Bank of India",
    "Ministry of Finance",
-   "NPCI"
+   "State Bank of India"
   ],
   "needsReview": true,
-  "answer": 0,
+  "answer": 1,
   "explanation": "The e-rupee is issued by the RBI, just like physical currency notes."
  },
  {
@@ -182,14 +182,30 @@
   "level": "easy",
   "question": "Internet banking is also commonly called:",
   "options": [
-   "Net banking",
    "Core banking",
+   "Wholesale banking",
    "Branch banking",
-   "Wholesale banking"
+   "Net banking"
+  ],
+  "needsReview": true,
+  "answer": 3,
+  "explanation": "Internet banking, or net banking, lets customers operate their accounts online."
+ },
+ {
+  "id": "qa2cd5c5a9cf",
+  "subject": "banking",
+  "topic": "digital-banking",
+  "level": "easy",
+  "question": "BHIM is:",
+  "options": [
+   "A UPI-based payment app",
+   "A bank",
+   "A credit card",
+   "An insurance scheme"
   ],
   "needsReview": true,
   "answer": 0,
-  "explanation": "Internet banking, or net banking, lets customers operate their accounts online."
+  "explanation": "BHIM is NPCI's UPI app, launched in 2016."
  },
  {
   "id": "qac467bc7713",
@@ -198,13 +214,13 @@
   "level": "easy",
   "question": "Paying a shopkeeper by scanning their UPI QR code is an example of which type of transaction?",
   "options": [
-   "Person-to-Person (P2P)",
-   "Bank-to-Bank (B2B)",
    "Person-to-Merchant (P2M)",
-   "Government-to-Person (G2P)"
+   "Bank-to-Bank (B2B)",
+   "Government-to-Person (G2P)",
+   "Person-to-Person (P2P)"
   ],
   "needsReview": true,
-  "answer": 2,
+  "answer": 0,
   "explanation": "A payment from a customer to a merchant is a P2M transaction."
  },
  {
@@ -214,13 +230,13 @@
   "level": "easy",
   "question": "Requiring both a password and an OTP sent to the phone to log in is an example of:",
   "options": [
-   "Single sign-on access",
-   "Two-factor authentication",
+   "Card tokenisation method",
    "End-to-end encryption",
-   "Card tokenisation method"
+   "Single sign-on access",
+   "Two-factor authentication"
   ],
   "needsReview": true,
-  "answer": 1,
+  "answer": 3,
   "explanation": "Two-factor authentication combines two independent proofs of identity."
  },
  {
@@ -248,8 +264,8 @@
   "options": [
    "Commercial Bank Deposit Certificate",
    "Central Bank Digital Currency",
-   "Central Banking Data Centre",
-   "Certified Bank Debit Card"
+   "Certified Bank Debit Card",
+   "Central Banking Data Centre"
   ],
   "needsReview": true,
   "answer": 1,
@@ -262,13 +278,13 @@
   "level": "medium",
   "question": "The use of technology by financial supervisors to improve supervision is called:",
   "options": [
-   "InsurTech",
    "SupTech",
+   "InsurTech",
    "RegTech",
    "WealthTech"
   ],
   "needsReview": true,
-  "answer": 1,
+  "answer": 0,
   "explanation": "SupTech is supervisory technology; RegTech is used by regulated entities for compliance."
  },
  {
@@ -294,13 +310,13 @@
   "level": "medium",
   "question": "The digital rupee is a liability on the balance sheet of:",
   "options": [
-   "Government of India's Consolidated Fund",
-   "The commercial bank distributing it",
    "NPCI",
-   "Reserve Bank of India"
+   "The commercial bank distributing it",
+   "Reserve Bank of India",
+   "Government of India's Consolidated Fund"
   ],
   "needsReview": true,
-  "answer": 3,
+  "answer": 2,
   "explanation": "Like physical currency, the e-rupee is a direct liability of the RBI."
  },
  {
@@ -318,6 +334,22 @@
   "needsReview": true,
   "answer": 1,
   "explanation": "Semi-closed PPIs are accepted at merchants that have specific agreements with the issuer."
+ },
+ {
+  "id": "q57cab383d5b",
+  "subject": "banking",
+  "topic": "digital-banking",
+  "level": "medium",
+  "question": "RBI's regulatory sandbox, launched in 2019, lets fintech firms:",
+  "options": [
+   "Issue currency",
+   "Get bank licences automatically",
+   "Test new products live with limited customers under relaxed rules",
+   "Avoid KYC rules permanently"
+  ],
+  "needsReview": true,
+  "answer": 2,
+  "explanation": "Run in cohorts by theme."
  },
  {
   "id": "q5f651d39710",
@@ -342,13 +374,13 @@
   "level": "medium",
   "question": "The two broad variants of India's CBDC are:",
   "options": [
-   "Retail (e₹-R) and Wholesale (e₹-W)",
    "Savings and Current",
+   "Retail (e₹-R) and Wholesale (e₹-W)",
    "Public and Private",
    "Domestic and International"
   ],
   "needsReview": true,
-  "answer": 0,
+  "answer": 1,
   "explanation": "RBI's digital rupee comes in retail and wholesale forms."
  },
  {
@@ -391,13 +423,29 @@
   "question": "Video-based Customer Identification Process (V-CIP) allows banks to:",
   "options": [
    "Monitor staff attendance through video",
-   "Replace all ATMs with video banking kiosks",
    "Record every branch transaction on video",
+   "Replace all ATMs with video banking kiosks",
    "Complete KYC through a live video interaction"
   ],
   "needsReview": true,
   "answer": 3,
   "explanation": "V-CIP is an RBI-permitted method of consent-based, real-time video KYC."
+ },
+ {
+  "id": "q99f2b4b0144",
+  "subject": "banking",
+  "topic": "digital-banking",
+  "level": "medium",
+  "question": "Account Aggregators in India are regulated by:",
+  "options": [
+   "UIDAI",
+   "RBI, as a category of NBFC",
+   "SEBI",
+   "NPCI"
+  ],
+  "needsReview": true,
+  "answer": 1,
+  "explanation": "They share financial data with the customer's consent."
  },
  {
   "id": "qcde8c8cdbfa",
@@ -406,13 +454,13 @@
   "level": "medium",
   "question": "In which year did RBI begin pilots of the digital rupee?",
   "options": [
-   "2022",
    "2018",
    "2020",
-   "2016"
+   "2016",
+   "2022"
   ],
   "needsReview": true,
-  "answer": 0,
+  "answer": 3,
   "explanation": "RBI started the wholesale e-rupee pilot in November 2022 and the retail pilot in December 2022."
  },
  {
@@ -422,13 +470,13 @@
   "level": "medium",
   "question": "A gift card that can be used only at the issuing company's own outlets is which type of PPI?",
   "options": [
-   "Closed system PPI",
+   "Full-KYC interoperable PPI",
    "Semi-closed system PPI",
    "Open system PPI",
-   "Full-KYC interoperable PPI"
+   "Closed system PPI"
   ],
   "needsReview": true,
-  "answer": 0,
+  "answer": 3,
   "explanation": "Closed system PPIs are issued by an entity for buying its own goods and services only."
  },
  {
@@ -438,13 +486,13 @@
   "level": "medium",
   "question": "A 'regulatory sandbox' in financial services allows:",
   "options": [
-   "Live testing of new financial products with limited customers under relaxed regulatory conditions",
+   "Banks to avoid all regulation permanently",
    "Customers to trade in unregulated assets",
-   "The RBI to print notes digitally",
-   "Banks to avoid all regulation permanently"
+   "Live testing of new financial products with limited customers under relaxed regulatory conditions",
+   "The RBI to print notes digitally"
   ],
   "needsReview": true,
-  "answer": 0,
+  "answer": 2,
   "explanation": "Sandboxes let fintechs test innovations in a controlled environment under regulator supervision."
  },
  {
@@ -454,13 +502,13 @@
   "level": "hard",
   "question": "Under RBI's digital lending guidelines (2022), loan disbursals must be made:",
   "options": [
-   "Directly into the borrower's bank account",
-   "Into the lending service provider's wallet",
    "Only in cash at a branch",
+   "Into the lending service provider's wallet",
+   "Directly into the borrower's bank account",
    "Through the lending app's pooled account"
   ],
   "needsReview": true,
-  "answer": 0,
+  "answer": 2,
   "explanation": "Disbursement and repayment must flow directly between the borrower's and lender's accounts, without third-party pass-through."
  },
  {
@@ -470,13 +518,13 @@
   "level": "hard",
   "question": "'Pharming' as a cyber fraud involves:",
   "options": [
-   "Redirecting users from a genuine website to a fake one without their knowledge",
-   "Installing devices on ATMs",
    "Calling customers to obtain OTPs",
-   "Sending bulk SMS offering prizes"
+   "Redirecting users from a genuine website to a fake one without their knowledge",
+   "Sending bulk SMS offering prizes",
+   "Installing devices on ATMs"
   ],
   "needsReview": true,
-  "answer": 0,
+  "answer": 1,
   "explanation": "Pharming manipulates DNS or host settings so that typing a correct address still leads to a fraudulent site."
  },
  {
@@ -487,12 +535,12 @@
   "question": "According to RBI's concept note, the retail digital rupee is designed as:",
   "options": [
    "Account-based only",
-   "Interest-bearing deposit",
    "Token-based",
-   "Commodity-backed"
+   "Commodity-backed",
+   "Interest-bearing deposit"
   ],
   "needsReview": true,
-  "answer": 2,
+  "answer": 1,
   "explanation": "Retail e₹ works like a digital token, similar to banknotes, while wholesale CBDC is account-based."
  },
  {
@@ -502,13 +550,13 @@
   "level": "hard",
   "question": "Under the RBI's 2017 customer protection norms, a customer has zero liability for an unauthorised electronic transaction caused by a third-party breach if it is reported within:",
   "options": [
-   "One month",
-   "Fifteen days",
    "Three working days",
+   "Fifteen days",
+   "One month",
    "Seven working days"
   ],
   "needsReview": true,
-  "answer": 2,
+  "answer": 0,
   "explanation": "Zero liability applies when neither bank nor customer is at fault and the customer reports within three working days."
  },
  {
@@ -518,13 +566,13 @@
   "level": "hard",
   "question": "The Payments Infrastructure Development Fund (PIDF) was set up by RBI mainly to:",
   "options": [
-   "Recapitalise public sector banks",
+   "Encourage deployment of payment acceptance devices in smaller centres",
    "Fund NPCI's salaries",
    "Insure bank deposits",
-   "Encourage deployment of payment acceptance devices in smaller centres"
+   "Recapitalise public sector banks"
   ],
   "needsReview": true,
-  "answer": 3,
+  "answer": 0,
   "explanation": "PIDF subsidises PoS and QR deployment in tier-3 to tier-6 centres and the North-East."
  },
  {
@@ -534,13 +582,13 @@
   "level": "hard",
   "question": "Like cash, the digital rupee is:",
   "options": [
-   "Interest-bearing at the savings rate",
-   "Interest-bearing at the repo rate",
    "Non-interest-bearing",
+   "Interest-bearing at the repo rate",
+   "Interest-bearing at the savings rate",
    "A tradable security"
   ],
   "needsReview": true,
-  "answer": 2,
+  "answer": 0,
   "explanation": "RBI designed the e-rupee as a non-remunerated form of money, like physical cash."
  },
  {
@@ -566,13 +614,13 @@
   "level": "hard",
   "question": "The RBI issued a comprehensive Cyber Security Framework for banks in:",
   "options": [
-   "2008",
    "2016",
+   "2008",
    "2012",
    "2021"
   ],
   "needsReview": true,
-  "answer": 1,
+  "answer": 0,
   "explanation": "The June 2016 framework required banks to have a board-approved cyber security policy and a cyber crisis management plan."
  },
  {
@@ -582,13 +630,13 @@
   "level": "hard",
   "question": "The legal basis for RBI to issue CBDC came through an amendment to the:",
   "options": [
-   "Banking Regulation Act, 1949",
    "RBI Act, 1934",
+   "Banking Regulation Act, 1949",
    "Coinage Act, 2011",
    "PSS Act, 2007"
   ],
   "needsReview": true,
-  "answer": 1,
+  "answer": 0,
   "explanation": "The Finance Act, 2022 amended the RBI Act to include digital form in the definition of bank note."
  },
  {
@@ -598,13 +646,13 @@
   "level": "hard",
   "question": "e-RUPI is:",
   "options": [
+   "A cryptocurrency",
    "India's retail CBDC",
    "A credit card scheme",
-   "A person- and purpose-specific prepaid digital voucher",
-   "A cryptocurrency"
+   "A person- and purpose-specific prepaid digital voucher"
   ],
   "needsReview": true,
-  "answer": 2,
+  "answer": 3,
   "explanation": "e-RUPI is a cashless voucher delivered by SMS or QR code that can be redeemed only for its specified purpose."
  }
 ]

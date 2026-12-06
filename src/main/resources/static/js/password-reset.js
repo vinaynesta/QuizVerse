@@ -2,6 +2,12 @@
 // (reset-password.html?token=...).
 import { confirmPasswordReset, requestPasswordReset } from "./api.js";
 
+/** Escapes text for HTML element content and attribute values (& < > " '). */
+function escapeHtml(text) {
+  return String(text ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;").replace(/'/g, "&#39;");
+}
+
 function wire(form, submit) {
   const errorBox = form.querySelector(".form-error");
   const successBox = form.querySelector(".form-success");
@@ -30,9 +36,7 @@ const forgot = document.getElementById("forgot-form");
 if (forgot) {
   wire(forgot, async ({ email }) => {
     const { message } = await requestPasswordReset(email);
-    const div = document.createElement("div");
-    div.textContent = message;
-    return div.innerHTML;
+    return escapeHtml(message);
   });
 }
 

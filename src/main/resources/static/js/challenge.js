@@ -5,10 +5,10 @@ import { currentUser, getChallenge } from "./api.js";
 const $ = (id) => document.getElementById(id);
 const code = (new URLSearchParams(window.location.search).get("code") || "").toUpperCase();
 
+/** Escapes text for HTML element content and attribute values (& < > " '). */
 function escapeHtml(text) {
-  const div = document.createElement("div");
-  div.textContent = text;
-  return div.innerHTML;
+  return String(text ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;").replace(/'/g, "&#39;");
 }
 
 const fmt = (n) => Number(n.toFixed(2));

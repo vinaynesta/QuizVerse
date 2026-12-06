@@ -4,20 +4,21 @@ import {
   currentUser, discardQuestionEdit, openReports, questionEdits, resolveReport, saveQuestionEdit,
 } from "./api.js";
 import { questionsById } from "./questions.js";
+import { richTextHtml } from "./figures.js";
 
 const $ = (id) => document.getElementById(id);
 const REASONS = { "wrong-answer": "Wrong answer", typo: "Typo", unclear: "Unclear", other: "Other" };
 
+/** Escapes text for HTML element content and attribute values (& < > " '). */
 function escapeHtml(text) {
-  const div = document.createElement("div");
-  div.textContent = text;
-  return div.innerHTML;
+  return String(text ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;").replace(/'/g, "&#39;");
 }
 
 function card(report, q) {
   const when = new Date(report.createdAt).toLocaleString(undefined, { dateStyle: "medium", timeStyle: "short" });
   const body = q
-    ? `<p class="review-q">${escapeHtml(q.question)}</p>
+    ? `<p class="review-q">${richTextHtml(q.question)}</p>
        <ol class="report-options" type="A">${q.options
          .map((o, i) => `<li${i === q.answer ? ' class="is-answer"' : ""}>${escapeHtml(o)}${i === q.answer ? " ✓" : ""}</li>`)
          .join("")}</ol>
@@ -32,7 +33,7 @@ function card(report, q) {
       </div>
       ${report.note ? `<p class="report-note-text">“${escapeHtml(report.note)}”</p>` : ""}
       ${body}
-      ${q ? `<button type="button" class="btn-edit" data-qid="${q.id}">Edit</button>` : ""}
+      ${q ? `<button type="button" class="btn-edit" data-qid="${escapeHtml(q.id)}">Edit</button>` : ""}
       <button type="button" class="btn-resolve">Mark resolved</button>
     </article>`;
 }
@@ -92,8 +93,8 @@ async function renderEdits() {
           <span class="history-meta">${escapeHtml(e.editedBy)} &middot; ${new Date(e.updatedAt).toLocaleString()}</span></div>
         ${e.note ? `<p class="report-note-text">“${escapeHtml(e.note)}”</p>` : ""}
         <p class="history-meta">Changes: ${["question", "options", "explanation"].filter((k) => e[k] !== null).join(", ") || (e.hidden ? "hidden" : "none")}</p>
-        <button type="button" class="btn-edit" data-qid="${e.questionId}">Edit</button>
-        <button type="button" class="btn-discard" data-qid="${e.questionId}">Discard edit</button>
+        <button type="button" class="btn-edit" data-qid="${escapeHtml(e.questionId)}">Edit</button>
+        <button type="button" class="btn-discard" data-qid="${escapeHtml(e.questionId)}">Discard edit</button>
       </article>`).join("")
     : '<p class="history-empty history-card">No saved edits.</p>';
   $("edit-list").querySelectorAll(".btn-edit").forEach((b) => b.addEventListener("click", () => openEditor(b.dataset.qid)));

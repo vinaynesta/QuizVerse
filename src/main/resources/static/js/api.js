@@ -116,6 +116,10 @@ export const quizLeaderboard = (key) => api(`/api/leaderboards/quiz?key=${encode
 export const quizStanding = (key) => api(`/api/leaderboards/standing?key=${encodeURIComponent(key)}`);
 export const weeklyLeaderboard = () => api("/api/leaderboards/weekly");
 export const setLeaderboardHidden = (hidden) => api("/api/me/leaderboard", { method: "PUT", body: { hidden } });
+// Personal access tokens for the MCP server (/mcp); the secret is returned only by createMcpToken.
+export const listMcpTokens = () => api("/api/me/mcp-tokens");
+export const createMcpToken = (name, scopes, days) => api("/api/me/mcp-tokens", { method: "POST", body: { name, scopes, days } });
+export const revokeMcpToken = (id) => api(`/api/me/mcp-tokens/${id}`, { method: "DELETE" });
 export const listContests = () => api("/api/contests");
 export const contest = (id) => api(`/api/contests/${id}`);
 export const registerContest = (id) => api(`/api/contests/${id}/register`, { method: "POST" });

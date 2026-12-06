@@ -1,7 +1,8 @@
-// Profile page: edit name and email, email settings, connect Google, change (or first set) the password, delete the account.
+// Profile page: edit name and email, email settings, connect Google, AI assistant (MCP) tokens, change (or first set)
+// the password, delete the account.
 import {
-  changePassword, currentUser, deleteAccount, linkGoogle, setEmailPreferences, setLeaderboardHidden, unlinkGoogle,
-  updateProfile,
+  changePassword, createMcpToken, currentUser, deleteAccount, linkGoogle, listMcpTokens, revokeMcpToken,
+  setEmailPreferences, setLeaderboardHidden, unlinkGoogle, updateProfile,
 } from "./api.js";
 import { renderGoogleButton } from "./google.js";
 
@@ -62,6 +63,8 @@ async function init() {
     await setEmailPreferences(emailForm.elements.reminders.checked, emailForm.elements.weekly.checked);
     return "Saved.";
   });
+
+  initMcp(user);
 
   const boardForm = $("board-form");
   boardForm.elements.hidden.checked = user.leaderboardHidden;
@@ -152,3 +155,66 @@ async function init() {
 }
 
 init();
+
+/** AI assistants (MCP): create, list and revoke personal access tokens. Names are user text: set with textContent. */
+function initMcp(user) {
+  const endpoint = `${window.location.origin}/mcp`;
+  $("mcp-endpoint").textContent = `Server address: ${endpoint}`;
+  $("mcp-admin-row").hidden = !user.admin;
+  const list = $("mcp-list");
+  const dateText = (iso) => (iso ? new Date(iso).toLocaleDateString() : "never");
+
+  async function refresh() {
+    let tokens = [];
+    try {
+      tokens = await listMcpTokens();
+    } catch {
+      list.replaceChildren();
+      return;
+    }
+    list.replaceChildren(...tokens.map((t) => {
+      const item = document.createElement("li");
+      const label = document.createElement("span");
+      label.textContent = `${t.name} · ${t.scopes.join(", ")} · expires ${dateText(t.expiresAt)} · last used ${dateText(t.lastUsedAt)}`;
+      const revoke = document.createElement("button");
+      revoke.type = "button";
+      revoke.className = "btn-secondary";
+      revoke.textContent = "Revoke";
+      revoke.setAttribute("aria-label", `Revoke token ${t.name}`);
+      revoke.addEventListener("click", async () => {
+        if (!window.confirm(`Revoke "${t.name}"? Assistants using it stop working at once.`)) return;
+        revoke.disabled = true;
+        try {
+          await revokeMcpToken(t.id);
+        } finally {
+          refresh();
+        }
+      });
+      item.append(label, revoke);
+      return item;
+    }));
+  }
+
+  handle($("mcp-form"), async (values) => {
+    const scopes = ["read"];
+    if (values.write) scopes.push("write");
+    if (values.admin) scopes.push("admin");
+    const created = await createMcpToken(values.name.trim(), scopes, Number(values.days));
+    $("mcp-new-token").textContent = created.token;
+    const command = `claude mcp add --transport http quizverse ${endpoint} --header "Authorization: Bearer ${created.token}"`;
+    $("mcp-new-command").textContent = command;
+    $("mcp-copy").onclick = async () => {
+      try {
+        await navigator.clipboard.writeText(command);
+        $("mcp-copy").textContent = "Copied";
+      } catch {
+        $("mcp-copy").textContent = "Select and copy the command above";
+      }
+    };
+    $("mcp-new").hidden = false;
+    $("mcp-form").reset();
+    refresh();
+    return null;
+  });
+  refresh();
+}

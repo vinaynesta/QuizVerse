@@ -42,6 +42,18 @@ FIFTH_GENERATED = {"quant": 2000, "reasoning": 1500}
 # 21-35 (600 questions, the rest is spare).
 SIXTH_POOLS = {"quant": 3, "reasoning": 3}
 SIXTH_GENERATED = {"quant": 2400, "reasoning": 1800}
+# Seventh banks (<name>_<level>_7.json), from an eighth seed: two slices per level for RBI Grade A (slice 0 gives its
+# quizzes 1-5, slice 1 its quizzes 6-10; "pool" and "extraPool" as ("_7", n) in build_exams.py EXAMS).
+SEVENTH_POOLS = {"quant": 2, "reasoning": 2}
+SEVENTH_GENERATED = {"quant": 2400, "reasoning": 1500}  # 2000 runs out of Reasoning templates (alphabet, easy)
+# Eighth banks (<name>_<level>_8.json), from a ninth seed: three slices per level for RBI Grade A, its quizzes 11-15,
+# 16-20 and 21-25 ("generatedBlocks" entries in build_exams.py EXAMS). A later slice only takes more from the same
+# stream, so the earlier slices stay as they were. (A fourth slice runs out of easy Reasoning; see the ninth bank.)
+EIGHTH_POOLS = {"quant": 3, "reasoning": 3}
+EIGHTH_GENERATED = {"quant": 2400, "reasoning": 1500}
+# Ninth banks (<name>_<level>_9.json), from a tenth seed: one slice per level for RBI Grade A's quizzes 26-30.
+NINTH_POOLS = {"quant": 1, "reasoning": 1}
+NINTH_GENERATED = {"quant": 2400, "reasoning": 1500}
 NAMES = ["Amit", "Bhavna", "Chetan", "Deepa", "Eshan", "Farah", "Gautam", "Hema",
          "Imran", "Jaya", "Kiran", "Lata", "Manoj", "Neha", "Omkar", "Priya",
          "Rahul", "Sneha", "Tarun", "Usha", "Varun", "Wasim", "Yash", "Zoya"]
@@ -1291,3 +1303,18 @@ if __name__ == "__main__":
             validate(sixth, f"{name}/{level} sixth bank", SIXTH_POOLS[name] * QUANT_PER_LEVEL)
             (out / f"{name}_{level}_6.json").write_text(json.dumps(sixth, indent=1, ensure_ascii=False) + "\n")
             print(f"{name}_{level}_6: {len(sixth)} questions")
+            seventh = build_more(fn, level, i, bank + more + third + fourth + fifth + sixth, SEVENTH_POOLS[name], 8000,
+                                 SEVENTH_GENERATED[name])
+            validate(seventh, f"{name}/{level} seventh bank", SEVENTH_POOLS[name] * QUANT_PER_LEVEL)
+            (out / f"{name}_{level}_7.json").write_text(json.dumps(seventh, indent=1, ensure_ascii=False) + "\n")
+            print(f"{name}_{level}_7: {len(seventh)} questions")
+            eighth = build_more(fn, level, i, bank + more + third + fourth + fifth + sixth + seventh, EIGHTH_POOLS[name],
+                                9000, EIGHTH_GENERATED[name])
+            validate(eighth, f"{name}/{level} eighth bank", EIGHTH_POOLS[name] * QUANT_PER_LEVEL)
+            (out / f"{name}_{level}_8.json").write_text(json.dumps(eighth, indent=1, ensure_ascii=False) + "\n")
+            print(f"{name}_{level}_8: {len(eighth)} questions")
+            ninth = build_more(fn, level, i, bank + more + third + fourth + fifth + sixth + seventh + eighth,
+                               NINTH_POOLS[name], 10000, NINTH_GENERATED[name])
+            validate(ninth, f"{name}/{level} ninth bank", NINTH_POOLS[name] * QUANT_PER_LEVEL)
+            (out / f"{name}_{level}_9.json").write_text(json.dumps(ninth, indent=1, ensure_ascii=False) + "\n")
+            print(f"{name}_{level}_9: {len(ninth)} questions")

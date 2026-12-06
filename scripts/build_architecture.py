@@ -11,6 +11,7 @@ Reads:
   src/main/resources/db/migration/V*.sql   database schema (Flyway migrations replayed in order)
   src/main/java/com/quizverse/**.java      controllers, endpoints, repositories, entities, services
   config/SecurityConfig.java               who may call each endpoint
+  mcp/*.java                               MCP server: class diagram, tools, resources and prompts
   src/main/resources/static/*.html, js/    pages and the scripts they load
   src/main/resources/static/data/index.json  question content
   src/main/resources/application*.properties  environment variables
@@ -178,6 +179,14 @@ def java_files(folder):
     return sorted((JAVA / folder).glob("*.java"))
 
 
+# Packages whose @RestController classes serve HTTP: the JSON API and the MCP server (/mcp, tokens).
+CONTROLLER_PACKAGES = ("controller", "mcp")
+
+
+def controller_files():
+    return [p for d in CONTROLLER_PACKAGES for p in java_files(d)]
+
+
 def class_name(path):
     return path.stem
 
@@ -216,7 +225,7 @@ MAPPING = re.compile(r"@(Get|Post|Put|Delete|Patch)Mapping(?:\((?:value\s*=\s*)?
 def endpoints():
     rules = security_rules()
     out = []
-    for path in java_files("controller"):
+    for path in controller_files():
         text = path.read_text()
         if not re.search(r"@RestController\b", text):
             continue
@@ -269,9 +278,10 @@ def repo_entity(path):
 
 
 def component_diagram():
-    controllers = [p for p in java_files("controller") if re.search(r"@RestController\b", p.read_text())]
+    controllers = [p for p in controller_files() if re.search(r"@RestController\b", p.read_text())]
     repos = {p.stem: repo_entity(p) for p in java_files("repository")}
-    services = {p.stem for d in ("security", "service", "config") for p in java_files(d)} - {"SecurityConfig"}
+    services = ({p.stem for d in ("security", "service", "config", "mcp") for p in java_files(d)}
+                - {"SecurityConfig"} - {p.stem for p in controllers})
     entities = entity_tables()
 
     lines = ["```mermaid", "flowchart LR",
@@ -394,6 +404,158 @@ def entity_diagram():
     return "\n".join(lines)
 
 
+# ---------- MCP server ----------
+
+MCP = JAVA / "mcp"
+PARENS = r"\(((?:[^()]|\([^()]*\))*)\)"  # an argument list, allowing one level of nested brackets (annotations)
+METHOD = re.compile(r"\n    (public|private) (?!record |class |interface |static class )(?:static )?([\w<>\[\], ?.]+?) (\w+)"
+                    + PARENS + r"\s*(?:throws [\w, .]+)?\s*\{")
+NESTED = re.compile(r"\n    public (?:static )?(record|class|interface) (\w+)(?:" + PARENS + r")?([^{]*)\{")
+# Classes whose private methods are worth showing: the steps of handling one MCP request.
+SHOW_PRIVATE = {"McpController"}
+ANNOTATION_KIND = (("@RestController", "controller"), ("@Service", "service"), ("@Component", "component"),
+                   ("@Entity", "entity"), ("JpaRepository<", "repository"))
+
+
+def _uml_type(t):
+    t = re.sub(r"@\w+(\([^)]*\))?\s*", "", t).strip()
+    return t.replace("<", "~").replace(">", "~").replace("? extends ", "")
+
+
+def _params(params):
+    out = []
+    for part in split_top_level(params) if params.strip() else []:
+        bits = re.sub(r"@\w+(\([^)]*\))?\s*", "", part).split()
+        if len(bits) >= 2:
+            out.append(_uml_type(" ".join(bits[:-1])))
+    return ", ".join(out)
+
+
+def _record_fields(header):
+    fields = []
+    for part in split_top_level(header.strip()[1:-1]) if header and header.strip() != "()" else []:
+        bits = re.sub(r"@\w+(\([^)]*\))?\s*", "", part).split()
+        if len(bits) >= 2:
+            fields.append(f"+{_uml_type(' '.join(bits[:-1]))} {bits[-1]}")
+    return fields
+
+
+def mcp_class_diagram():
+    """UML class diagram of the MCP server: its classes, their public operations, nested types and dependencies."""
+    files = sorted(MCP.glob("*.java")) + [JAVA / "model/McpToken.java", JAVA / "repository/McpTokenRepository.java"]
+    names = {f.stem for f in files}
+    lines = ["```mermaid", "classDiagram", "    direction LR"]
+    links = []
+    for path in files:
+        text = path.read_text()
+        kind = next((k for marker, k in ANNOTATION_KIND if marker in text), None)
+        head = re.search(rf"public (record|class|interface) {path.stem}\b(?:{PARENS})?", text)
+        if head and head.group(1) == "record":
+            kind = "record"
+        lines.append(f"    class {path.stem} {{")
+        if kind:
+            lines.append(f"        <<{kind}>>")
+        if head and head.group(2) is not None:
+            lines += [f"        {f}" for f in _record_fields("(" + head.group(2) + ")")]
+        if kind == "entity":
+            related = {m.group(4) for m in RELATION.finditer(text)}
+            for m in FIELD.finditer(text):
+                if m.group(2) not in related:
+                    lines.append(f"        -{_uml_type(m.group(1))} {m.group(2)}")
+        body = text[head.end():] if head else text
+        if kind == "repository":
+            for m in re.finditer(r"\n    ([\w<>, ]+?) (\w+)\(([^)]*)\);", body):
+                lines.append(f"        +{m.group(2)}({_params(m.group(3))}) {_uml_type(m.group(1))}")
+        for m in METHOD.finditer(body):
+            visibility, ret, name, params = m.groups()
+            if name == path.stem or (visibility == "private" and path.stem not in SHOW_PRIVATE):
+                continue
+            if kind == "entity" and re.match(r"(get|set|is)[A-Z]", name):
+                continue  # accessors: the fields above say enough
+            lines.append(f"        {'+' if visibility == 'public' else '-'}{name}({_params(params)}) {_uml_type(ret)}")
+        lines.append("    }")
+        for m in NESTED.finditer(body):
+            nested_kind, nested, header, rest = m.groups()
+            stereotype = ("exception" if "Exception" in (rest or "") else "interface" if nested_kind == "interface"
+                          else "record" if nested_kind == "record" else "class")
+            lines.append(f"    class {nested} {{")
+            lines.append(f"        <<{stereotype}>>")
+            if header is not None:
+                lines += [f"        {f}" for f in _record_fields("(" + header + ")")]
+            if nested_kind == "interface":
+                inner = body[m.end():body.find("\n    }", m.end())]
+                for im in re.finditer(r"\n        ([\w<>]+) (\w+)" + PARENS + r"[^;]*;", inner):
+                    lines.append(f"        +{im.group(2)}({_params(im.group(3))}) {_uml_type(im.group(1))}")
+            lines.append("    }")
+            links.append(f"    {path.stem} *-- {nested}")
+        for dep in constructor_deps(path):
+            if dep in names or dep.endswith(("Controller", "Repository", "Service", "Limiter", "Catalog")):
+                links.append(f"    {path.stem} --> {dep}")
+        for m in RELATION.finditer(text):
+            links.append(f'    {path.stem} "*" --> "1" {m.group(3)} : {m.group(4)}')
+        if kind == "repository" and repo_entity(path):
+            links.append(f"    {path.stem} ..> {repo_entity(path)} : stores")
+    lines += sorted(set(links), key=links.index)
+    lines.append("```")
+    return "\n".join(lines)
+
+
+def _java_strings(chunk):
+    """The concatenated value of Java string literals at the start of chunk ("a" + "b")."""
+    m = re.match(r'\s*((?:"(?:[^"\\]|\\.)*"\s*\+?\s*)+)', chunk)
+    if not m:
+        return ""
+    return "".join(json.loads(lit) for lit in re.findall(r'"(?:[^"\\]|\\.)*"', m.group(1)))
+
+
+def mcp_surface():
+    """Tables of the MCP tools, resources and prompts with their access, read from McpTools, McpResources, McpPrompts."""
+    text = (MCP / "McpTools.java").read_text()
+    sections = [(m.start(), m.group(1)) for m in re.finditer(r"private void register(Public|Personal|Admin)\(\)", text)]
+    regs = list(re.finditer(r'\b(add|addWrite)\(\s*"(\w+)",\s*"([^"]+)",', text))
+    rows = ["| Tool | Title | Access | Kind | What it does |", "|---|---|---|---|---|"]
+    for i, m in enumerate(regs):
+        section = next((name for pos, name in reversed(sections) if pos < m.start()), None)
+        if section is None:
+            continue
+        end = regs[i + 1].start() if i + 1 < len(regs) else len(text)
+        segment = text[m.end():end]
+        write = m.group(1) == "addWrite"
+        access = {"Public": "public", "Admin": "admin"}.get(section) or ("token: write" if write else "token: read")
+        destructive = bool(re.search(r"\},\s*true\);", segment.split("private void")[0]))
+        kind = "write, destructive" if destructive else "write" if write else "read-only"
+        summary = re.split(r"(?<=[.!?])\s", _java_strings(segment))[0].replace("|", "\\|")
+        rows.append(f"| `{m.group(2)}` | {m.group(3)} | {access} | {kind} | {summary} |")
+
+    res_text = (MCP / "McpResources.java").read_text()
+    res_rows = ["| URI | Title | Access | What it holds |", "|---|---|---|---|"]
+    for m in re.finditer(r'\b(resource|template)\("([^"]+)",\s*"[^"]+",\s*"([^"]+)",\s*', res_text):
+        uri = m.group(2)
+        if not uri.startswith("quizverse://"):
+            continue
+        access = "token: read" if "/me/" in uri else "public"
+        res_rows.append(f"| `{uri}` | {m.group(3)} | {access} | {_java_strings(res_text[m.end():]).rstrip('.') + '.'} |")
+
+    pr_text = (MCP / "McpPrompts.java").read_text()
+    pr_rows = ["| Prompt | Title | Access | Arguments | What it does |", "|---|---|---|---|---|"]
+    for m in re.finditer(r'new Prompt\("([\w-]+)",\s*"([^"]+)",\s*', pr_text):
+        rest = pr_text[m.end():]
+        desc = _java_strings(rest)
+        after = rest[re.match(r'\s*((?:"(?:[^"\\]|\\.)*"\s*\+?\s*)+)', rest).end():]
+        scope = re.match(r",?\s*(null|McpPrincipal\.(\w+))", after)
+        access = "public" if scope.group(1) == "null" else {"READ": "token: read", "ADMIN": "admin"}.get(scope.group(2), scope.group(2))
+        args_block = after[:after.find("))")]
+        args = ", ".join(f"{a}{'' if req == 'true' else '?'}" for a, req in re.findall(r'new Arg\("(\w+)",\s*"[^"]*",\s*(true|false)\)', args_block))
+        pr_rows.append(f"| `{m.group(1)}` | {m.group(2)} | {access} | {args} | {desc} |")
+
+    count = len(rows) - 2
+    return (f"**{count} tools.** *public* works with no token; *token: read* / *token: write* need a personal access "
+            "token with that scope; *admin* needs a token with the admin scope **and** a user listed in "
+            "`QUIZVERSE_ADMIN_USERNAMES` (checked on every call). `tools/list` shows only what the caller may use.\n\n"
+            + "\n".join(rows) + "\n\n**Resources**\n\n" + "\n".join(res_rows)
+            + "\n\n**Prompts** (`?` marks an optional argument)\n\n" + "\n".join(pr_rows))
+
+
 # ---------- Configuration ----------
 
 def config_table():
@@ -475,6 +637,8 @@ def blocks():
         "schema-notes": schema_notes(tables, files),
         "endpoints": endpoint_table(),
         "content": content_table(),
+        "mcp-classes": mcp_class_diagram(),
+        "mcp-surface": mcp_surface(),
     }
 
 

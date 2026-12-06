@@ -16,6 +16,22 @@
   "explanation": "A pay order or banker's cheque is drawn by a bank on itself, usually for local payment."
  },
  {
+  "id": "q0d07d7ad2c2",
+  "subject": "banking",
+  "topic": "banking-terms",
+  "level": "easy",
+  "question": "Unclaimed deposits are moved to the Depositor Education and Awareness Fund after:",
+  "options": [
+   "20 years",
+   "2 years",
+   "10 years",
+   "5 years"
+  ],
+  "answer": 2,
+  "explanation": "Customers can still claim them later.",
+  "needsReview": true
+ },
+ {
   "id": "q1a315f632ee",
   "subject": "banking",
   "topic": "banking-terms",
@@ -38,13 +54,13 @@
   "level": "easy",
   "question": "The person named in a cheque to receive the money is the:",
   "options": [
+   "Drawer",
    "Payee",
    "Drawee",
-   "Guarantor",
-   "Drawer"
+   "Guarantor"
   ],
   "needsReview": true,
-  "answer": 0,
+  "answer": 1,
   "explanation": "The payee is the person to whom the cheque amount is payable."
  },
  {
@@ -54,13 +70,13 @@
   "level": "easy",
   "question": "Two parallel transverse lines drawn across the face of a cheque, without any bank's name between them, make it a:",
   "options": [
-   "Specially crossed cheque",
-   "Stale cheque",
    "Bearer cheque",
-   "Generally crossed cheque"
+   "Specially crossed cheque",
+   "Generally crossed cheque",
+   "Stale cheque"
   ],
   "needsReview": true,
-  "answer": 3,
+  "answer": 2,
   "explanation": "General crossing means the cheque can be paid only through a bank account, not over the counter."
  },
  {
@@ -86,13 +102,13 @@
   "level": "easy",
   "question": "In a cheque, the bank on which the cheque is drawn is called the:",
   "options": [
-   "Drawee",
-   "Payee",
    "Drawer",
-   "Holder in due course"
+   "Payee",
+   "Holder in due course",
+   "Drawee"
   ],
   "needsReview": true,
-  "answer": 0,
+  "answer": 3,
   "explanation": "The drawee is the bank directed to pay the amount of the cheque."
  },
  {
@@ -103,12 +119,12 @@
   "question": "On a cheque, what does 'MICR' stand for?",
   "options": [
    "Machine Integrated Cheque Reader",
-   "Magnetic Ink Character Recognition",
    "Magnetic Integrated Code Reader",
-   "Micro Ink Cheque Recognition"
+   "Micro Ink Cheque Recognition",
+   "Magnetic Ink Character Recognition"
   ],
   "needsReview": true,
-  "answer": 1,
+  "answer": 3,
   "explanation": "MICR codes printed in magnetic ink allow machines to read cheque details quickly."
  },
  {
@@ -118,14 +134,30 @@
   "level": "easy",
   "question": "In banking, what does 'ALM' stand for?",
   "options": [
-   "Average Loan Maturity",
-   "Automated Ledger Management",
    "Advance Limit Monitoring",
-   "Asset Liability Management"
+   "Automated Ledger Management",
+   "Asset Liability Management",
+   "Average Loan Maturity"
   ],
   "needsReview": true,
-  "answer": 3,
+  "answer": 2,
   "explanation": "ALM is the management of mismatches between a bank's assets and liabilities in maturity and interest rates."
+ },
+ {
+  "id": "q2de1e33f1be",
+  "subject": "banking",
+  "topic": "banking-terms",
+  "level": "easy",
+  "question": "ATM stands for:",
+  "options": [
+   "Any Time Money",
+   "Account Transaction Machine",
+   "Automated Teller Machine",
+   "Automatic Transfer Mode"
+  ],
+  "needsReview": true,
+  "answer": 2,
+  "explanation": "An ATM dispenses cash and other services."
  },
  {
   "id": "q3403a5c718d",
@@ -134,10 +166,10 @@
   "level": "easy",
   "question": "A cheque that bears a date later than the date on which it is issued is called a:",
   "options": [
-   "Stale cheque",
+   "Mutilated cheque",
    "Post-dated cheque",
-   "Ante-dated cheque",
-   "Mutilated cheque"
+   "Stale cheque",
+   "Ante-dated cheque"
   ],
   "needsReview": true,
   "answer": 1,
@@ -150,13 +182,13 @@
   "level": "easy",
   "question": "What does 'ATM' stand for?",
   "options": [
-   "Automated Teller Machine",
    "Any Time Money",
+   "Account Transfer Mode",
    "Automatic Transfer Machine",
-   "Account Transfer Mode"
+   "Automated Teller Machine"
   ],
   "needsReview": true,
-  "answer": 0,
+  "answer": 3,
   "explanation": "ATM stands for Automated Teller Machine."
  },
  {
@@ -176,6 +208,54 @@
   "explanation": "Current and savings deposits pay little or no interest, so a higher CASA share lowers the bank's cost of funds."
  },
  {
+  "id": "q3d061fe21c4",
+  "subject": "banking",
+  "topic": "banking-terms",
+  "level": "easy",
+  "question": "In a recurring deposit, the customer:",
+  "options": [
+   "Deposits a fixed amount every month for a fixed term",
+   "Withdraws freely",
+   "Deposits once for a fixed term",
+   "Pays no interest"
+  ],
+  "answer": 0,
+  "explanation": "Interest is paid at maturity.",
+  "needsReview": true
+ },
+ {
+  "id": "q4246a09197a",
+  "subject": "banking",
+  "topic": "banking-terms",
+  "level": "easy",
+  "question": "A POS terminal is a:",
+  "options": [
+   "Point of Service terminal",
+   "Payment on Sale terminal",
+   "Point of Sale terminal",
+   "Post Office Service terminal"
+  ],
+  "needsReview": true,
+  "answer": 2,
+  "explanation": "Used to accept card payments at shops."
+ },
+ {
+  "id": "q4bf4c4d7075",
+  "subject": "banking",
+  "topic": "banking-terms",
+  "level": "easy",
+  "question": "EMI stands for:",
+  "options": [
+   "Estimated Monthly Interest",
+   "Equated Monthly Instalment",
+   "Easy Monthly Investment",
+   "Equal Money Interest"
+  ],
+  "needsReview": true,
+  "answer": 1,
+  "explanation": "An EMI repays a loan in equal monthly amounts."
+ },
+ {
   "id": "q4cefae679b4",
   "subject": "banking",
   "topic": "banking-terms",
@@ -183,13 +263,61 @@
   "question": "The person who writes and signs a cheque is called the:",
   "options": [
    "Drawee",
-   "Drawer",
+   "Endorsee",
    "Payee",
-   "Endorsee"
+   "Drawer"
   ],
   "needsReview": true,
-  "answer": 1,
+  "answer": 3,
   "explanation": "The drawer is the account holder who draws (issues) the cheque."
+ },
+ {
+  "id": "q68bf9a6f547",
+  "subject": "banking",
+  "topic": "banking-terms",
+  "level": "easy",
+  "question": "An overdraft allows a customer to:",
+  "options": [
+   "Deposit cash only",
+   "Close the account",
+   "Withdraw more than the account balance, up to a limit",
+   "Earn extra interest"
+  ],
+  "needsReview": true,
+  "answer": 2,
+  "explanation": "Interest is charged on the overdrawn amount."
+ },
+ {
+  "id": "q6b336557d05",
+  "subject": "banking",
+  "topic": "banking-terms",
+  "level": "easy",
+  "question": "Credit information scores such as the CIBIL score range from:",
+  "options": [
+   "100 to 1,000",
+   "0 to 100",
+   "300 to 900",
+   "1 to 10"
+  ],
+  "needsReview": true,
+  "answer": 2,
+  "explanation": "Higher scores mean a better credit history."
+ },
+ {
+  "id": "q6d52887bc6b",
+  "subject": "banking",
+  "topic": "banking-terms",
+  "level": "easy",
+  "question": "KYC stands for:",
+  "options": [
+   "Know Your Customer",
+   "Key Yearly Check",
+   "Keep Your Cash",
+   "Know Your Credit"
+  ],
+  "needsReview": true,
+  "answer": 0,
+  "explanation": "KYC norms verify a customer's identity and address."
  },
  {
   "id": "q6d9bb798bda",
@@ -198,13 +326,13 @@
   "level": "easy",
   "question": "The difference between the interest rate a bank charges on loans and the rate it pays on deposits is called the:",
   "options": [
-   "Premium",
+   "Haircut",
    "Margin money",
-   "Spread",
-   "Haircut"
+   "Premium",
+   "Spread"
   ],
   "needsReview": true,
-  "answer": 2,
+  "answer": 3,
   "explanation": "The spread is the gap between lending and deposit rates and is a key source of bank income."
  },
  {
@@ -214,14 +342,62 @@
   "level": "easy",
   "question": "The term 'Bancassurance' refers to:",
   "options": [
+   "Banks selling insurance products to their customers",
    "Insurance companies accepting bank deposits",
-   "Banks reinsuring their own loans",
    "The RBI insuring commercial banks",
-   "Banks selling insurance products to their customers"
+   "Banks reinsuring their own loans"
   ],
   "needsReview": true,
-  "answer": 3,
+  "answer": 0,
   "explanation": "In bancassurance, banks distribute insurance policies through their branch network."
+ },
+ {
+  "id": "q8af1d4ed3e7",
+  "subject": "banking",
+  "topic": "banking-terms",
+  "level": "easy",
+  "question": "NACH stands for:",
+  "options": [
+   "New Automated Cheque House",
+   "National Automated Clearing House",
+   "National ATM Clearing House",
+   "National Account Clearing Hub"
+  ],
+  "needsReview": true,
+  "answer": 1,
+  "explanation": "Run by NPCI."
+ },
+ {
+  "id": "q917f6708438",
+  "subject": "banking",
+  "topic": "banking-terms",
+  "level": "easy",
+  "question": "The fifth character of an IFSC code is always:",
+  "options": [
+   "0 (zero)",
+   "A",
+   "1",
+   "The branch's state code"
+  ],
+  "needsReview": true,
+  "answer": 0,
+  "explanation": "The fifth character is kept as zero for future use."
+ },
+ {
+  "id": "q9ab0f2a6ca8",
+  "subject": "banking",
+  "topic": "banking-terms",
+  "level": "easy",
+  "question": "An account with no customer-initiated transaction for over two years is classified as:",
+  "options": [
+   "Closed",
+   "Inoperative",
+   "NPA",
+   "Frozen"
+  ],
+  "needsReview": true,
+  "answer": 1,
+  "explanation": "RBI rules classify it as inoperative."
  },
  {
   "id": "q9edb87577f6",
@@ -230,13 +406,13 @@
   "level": "easy",
   "question": "A cheque bearing a date earlier than the date on which it is actually issued is called a:",
   "options": [
-   "Mutilated cheque",
-   "Post-dated cheque",
    "Stale cheque",
-   "Ante-dated cheque"
+   "Post-dated cheque",
+   "Ante-dated cheque",
+   "Mutilated cheque"
   ],
   "needsReview": true,
-  "answer": 3,
+  "answer": 2,
   "explanation": "An ante-dated cheque carries a date before its issue; it is valid if presented within the validity period."
  },
  {
@@ -247,13 +423,29 @@
   "question": "In banking, what does 'NDTL' stand for?",
   "options": [
    "Net Debt and Total Liabilities",
-   "Net Demand and Time Liabilities",
    "National Deposit and Trade Liabilities",
+   "Net Demand and Time Liabilities",
    "Net Deposit and Term Loans"
   ],
   "needsReview": true,
-  "answer": 1,
+  "answer": 2,
   "explanation": "NDTL is the base on which CRR and SLR are calculated."
+ },
+ {
+  "id": "qb37a323779c",
+  "subject": "banking",
+  "topic": "banking-terms",
+  "level": "easy",
+  "question": "NBFC stands for:",
+  "options": [
+   "Non-Banking Financial Company",
+   "New Bank Finance Corporation",
+   "Non-Budget Financial Committee",
+   "National Bank for Financial Credit"
+  ],
+  "needsReview": true,
+  "answer": 0,
+  "explanation": "NBFCs lend and invest but are not banks."
  },
  {
   "id": "qb753453c4ee",
@@ -262,13 +454,13 @@
   "level": "easy",
   "question": "An endorsement consisting of only the endorser's signature, without naming anyone, is called a:",
   "options": [
+   "Special endorsement",
    "Conditional endorsement",
    "Blank endorsement",
-   "Restrictive endorsement",
-   "Special endorsement"
+   "Restrictive endorsement"
   ],
   "needsReview": true,
-  "answer": 1,
+  "answer": 2,
   "explanation": "A blank (general) endorsement has only the signature and makes the instrument payable to bearer."
  },
  {
@@ -279,13 +471,61 @@
   "question": "A cheque that is payable to whoever presents it at the bank counter is a:",
   "options": [
    "Order cheque",
-   "Bearer cheque",
    "Account payee cheque",
-   "Specially crossed cheque"
+   "Specially crossed cheque",
+   "Bearer cheque"
   ],
   "needsReview": true,
-  "answer": 1,
+  "answer": 3,
   "explanation": "A bearer cheque is payable to the person holding and presenting it."
+ },
+ {
+  "id": "qc05bcf27569",
+  "subject": "banking",
+  "topic": "banking-terms",
+  "level": "easy",
+  "question": "A debit card draws money from:",
+  "options": [
+   "The merchant's account",
+   "RBI",
+   "The cardholder's own bank account",
+   "A credit limit given by the bank"
+  ],
+  "needsReview": true,
+  "answer": 2,
+  "explanation": "A credit card spends borrowed money instead."
+ },
+ {
+  "id": "qc5139698476",
+  "subject": "banking",
+  "topic": "banking-terms",
+  "level": "easy",
+  "question": "CASA stands for:",
+  "options": [
+   "Current Account Savings Account",
+   "Credit and Savings Account",
+   "Cash and Savings Account",
+   "Current Asset Savings Account"
+  ],
+  "needsReview": true,
+  "answer": 0,
+  "explanation": "Low-cost deposits for banks."
+ },
+ {
+  "id": "qc847bd1a152",
+  "subject": "banking",
+  "topic": "banking-terms",
+  "level": "easy",
+  "question": "How many characters does a PAN have?",
+  "options": [
+   "11",
+   "9",
+   "12",
+   "10"
+  ],
+  "needsReview": true,
+  "answer": 3,
+  "explanation": "PAN is a 10-character alphanumeric number."
  },
  {
   "id": "qcc2bbf8f686",
@@ -294,13 +534,13 @@
   "level": "easy",
   "question": "In cheque clearing, what does 'CTS' stand for?",
   "options": [
-   "Cheque Transfer Service",
-   "Clearing Transaction System",
    "Central Truncation Scheme",
-   "Cheque Truncation System"
+   "Clearing Transaction System",
+   "Cheque Truncation System",
+   "Cheque Transfer Service"
   ],
   "needsReview": true,
-  "answer": 3,
+  "answer": 2,
   "explanation": "Under the Cheque Truncation System, an electronic image of the cheque is sent for clearing instead of the physical cheque."
  },
  {
@@ -310,13 +550,13 @@
   "level": "easy",
   "question": "A Demand Draft is best described as a negotiable instrument that is:",
   "options": [
-   "Issued by a post office for money orders",
-   "Issued by a customer on his own savings account",
    "Issued only by the Reserve Bank of India",
-   "Issued by a bank, directing its own branch or correspondent to pay"
+   "Issued by a customer on his own savings account",
+   "Issued by a bank, directing its own branch or correspondent to pay",
+   "Issued by a post office for money orders"
   ],
   "needsReview": true,
-  "answer": 3,
+  "answer": 2,
   "explanation": "A demand draft is drawn by a bank on itself (another branch or correspondent), so it is not dishonoured for lack of funds."
  },
  {
@@ -326,14 +566,78 @@
   "level": "easy",
   "question": "What does 'IFSC' stand for?",
   "options": [
-   "International Funds Settlement Code",
-   "Indian Financial System Code",
    "Inter-bank Financial Service Code",
-   "Indian Fund Security Code"
+   "Indian Fund Security Code",
+   "Indian Financial System Code",
+   "International Funds Settlement Code"
+  ],
+  "needsReview": true,
+  "answer": 2,
+  "explanation": "The IFSC is an 11-character code identifying a bank branch for electronic fund transfers."
+ },
+ {
+  "id": "qd9db284892a",
+  "subject": "banking",
+  "topic": "banking-terms",
+  "level": "easy",
+  "question": "A demand draft is:",
+  "options": [
+   "A post-dated cheque",
+   "A prepaid instrument issued by a bank, payable to a named person",
+   "A loan",
+   "A credit card bill"
   ],
   "needsReview": true,
   "answer": 1,
-  "explanation": "The IFSC is an 11-character code identifying a bank branch for electronic fund transfers."
+  "explanation": "It cannot bounce."
+ },
+ {
+  "id": "qe40492c1b77",
+  "subject": "banking",
+  "topic": "banking-terms",
+  "level": "easy",
+  "question": "ECS stands for:",
+  "options": [
+   "Electronic Cash System",
+   "Electronic Credit Scheme",
+   "Easy Cheque System",
+   "Electronic Clearing Service"
+  ],
+  "needsReview": true,
+  "answer": 3,
+  "explanation": "Used for bulk payments."
+ },
+ {
+  "id": "qe8894417ddd",
+  "subject": "banking",
+  "topic": "banking-terms",
+  "level": "easy",
+  "question": "AePS stands for:",
+  "options": [
+   "Aadhaar e-Pay Scheme",
+   "Automated electronic Payment Service",
+   "Account e-Payment System",
+   "Aadhaar enabled Payment System"
+  ],
+  "needsReview": true,
+  "answer": 3,
+  "explanation": "Banking through Aadhaar authentication."
+ },
+ {
+  "id": "qeb7f69aa47b",
+  "subject": "banking",
+  "topic": "banking-terms",
+  "level": "easy",
+  "question": "A nominee on a bank account is the person who:",
+  "options": [
+   "Owns the account jointly",
+   "Audits the account",
+   "Guarantees the loan",
+   "Receives the money after the account holder's death"
+  ],
+  "needsReview": true,
+  "answer": 3,
+  "explanation": "Nomination makes settling the claim easier."
  },
  {
   "id": "qf256d9654b4",
@@ -343,13 +647,29 @@
   "question": "A cheque presented for payment after its validity period has expired is called a:",
   "options": [
    "Post-dated cheque",
-   "Bearer cheque",
    "Crossed cheque",
-   "Stale cheque"
+   "Stale cheque",
+   "Bearer cheque"
   ],
   "needsReview": true,
-  "answer": 3,
+  "answer": 2,
   "explanation": "A cheque presented after its validity period is stale and the bank will not pay it."
+ },
+ {
+  "id": "qf71041e87c5",
+  "subject": "banking",
+  "topic": "banking-terms",
+  "level": "easy",
+  "question": "A cheque with two parallel lines drawn across its face is a:",
+  "options": [
+   "Stale cheque",
+   "Post-dated cheque",
+   "Crossed cheque",
+   "Bearer cheque"
+  ],
+  "needsReview": true,
+  "answer": 2,
+  "explanation": "A crossed cheque can only be paid into a bank account."
  },
  {
   "id": "q060a0d65e1c",
@@ -360,8 +680,8 @@
   "options": [
    "Insures a firm's export cargo against loss",
    "Buys a firm's short-term trade receivables",
-   "Lends against the mortgage of a firm's land",
-   "Underwrites a firm's public issue of shares"
+   "Underwrites a firm's public issue of shares",
+   "Lends against the mortgage of a firm's land"
   ],
   "needsReview": true,
   "answer": 1,
@@ -390,13 +710,13 @@
   "level": "medium",
   "question": "A cheque crossed 'Account Payee' should be:",
   "options": [
+   "Credited only to the account of the named payee",
    "Paid in cash to the bearer",
    "Paid only through a specified bank branch",
-   "Credited only to the account of the named payee",
    "Transferred freely by endorsement"
   ],
   "needsReview": true,
-  "answer": 2,
+  "answer": 0,
   "explanation": "An account payee crossing directs the collecting bank to credit only the payee's account."
  },
  {
@@ -406,13 +726,13 @@
   "level": "medium",
   "question": "A foreign bank's rupee account maintained with an Indian bank is, from the Indian bank's view, a:",
   "options": [
+   "Loro account",
    "Nostro account",
-   "Vostro account",
    "Escrow account",
-   "Loro account"
+   "Vostro account"
   ],
   "needsReview": true,
-  "answer": 1,
+  "answer": 3,
   "explanation": "Vostro means 'your account with us'; nostro means 'our account with you'."
  },
  {
@@ -424,11 +744,11 @@
   "options": [
    "Repo rate",
    "Reverse repo rate",
-   "Bank rate",
-   "Base rate"
+   "Base rate",
+   "Bank rate"
   ],
   "needsReview": true,
-  "answer": 2,
+  "answer": 3,
   "explanation": "Section 49 of the RBI Act defines the bank rate as the standard rate at which the RBI buys or rediscounts bills."
  },
  {
@@ -438,10 +758,10 @@
   "level": "medium",
   "question": "Dishonour of a cheque for insufficient funds is an offence under which section of the Negotiable Instruments Act?",
   "options": [
-   "Section 6",
+   "Section 13",
    "Section 124",
    "Section 138",
-   "Section 13"
+   "Section 6"
   ],
   "needsReview": true,
   "answer": 2,
@@ -454,13 +774,13 @@
   "level": "medium",
   "question": "A loan account generally becomes a Non-Performing Asset (NPA) when interest or principal is overdue for more than:",
   "options": [
-   "90 days",
    "60 days",
+   "90 days",
    "30 days",
    "180 days"
   ],
   "needsReview": true,
-  "answer": 0,
+  "answer": 1,
   "explanation": "Under RBI norms, a term loan becomes an NPA when dues stay unpaid for more than 90 days."
  },
  {
@@ -472,12 +792,28 @@
   "options": [
    "1 month",
    "1 year",
-   "6 months",
-   "3 months"
+   "3 months",
+   "6 months"
   ],
   "needsReview": true,
-  "answer": 3,
+  "answer": 2,
   "explanation": "Since 1 April 2012, cheques are valid for 3 months from their date; after that they are stale."
+ },
+ {
+  "id": "q5b93ad7e0e1",
+  "subject": "banking",
+  "topic": "banking-terms",
+  "level": "medium",
+  "question": "A Legal Entity Identifier is a code of:",
+  "options": [
+   "11 characters",
+   "20 characters",
+   "10 characters",
+   "16 characters"
+  ],
+  "answer": 1,
+  "explanation": "Required for large corporate borrowers.",
+  "needsReview": true
  },
  {
   "id": "q5df0118c75e",
@@ -487,12 +823,12 @@
   "question": "Bank deposits are insured by DICGC up to what amount per depositor per bank?",
   "options": [
    "₹1 lakh",
+   "₹5 lakh",
    "₹2 lakh",
-   "₹10 lakh",
-   "₹5 lakh"
+   "₹10 lakh"
   ],
   "needsReview": true,
-  "answer": 3,
+  "answer": 1,
   "explanation": "Since 4 February 2020 the limit is ₹5 lakh, covering principal and interest. Check for any later change."
  },
  {
@@ -503,12 +839,12 @@
   "question": "'Shadow banking' refers to:",
   "options": [
    "Unlicensed moneylending carried out by bank staff",
-   "Banking services meant only for foreign embassies",
    "Bank-like lending by entities outside the banking system",
-   "Banking services offered only during night hours"
+   "Banking services offered only during night hours",
+   "Banking services meant only for foreign embassies"
   ],
   "needsReview": true,
-  "answer": 2,
+  "answer": 1,
   "explanation": "Shadow banking covers lenders such as non-bank financial firms that perform bank-like functions."
  },
  {
@@ -518,14 +854,30 @@
   "level": "medium",
   "question": "An order cheque is transferred from one person to another by:",
   "options": [
+   "Mere delivery",
    "Endorsement and delivery",
    "Registration with the drawee bank",
-   "Mere delivery",
    "It cannot be transferred"
   ],
   "needsReview": true,
-  "answer": 0,
+  "answer": 1,
   "explanation": "An order cheque needs the payee's endorsement followed by delivery; a bearer cheque passes by mere delivery."
+ },
+ {
+  "id": "q8b6fc7eebb5",
+  "subject": "banking",
+  "topic": "banking-terms",
+  "level": "medium",
+  "question": "Dishonour of a cheque for insufficient funds is an offence under section:",
+  "options": [
+   "420 of the Indian Penal Code",
+   "24 of the Banking Regulation Act",
+   "138 of the Negotiable Instruments Act",
+   "42 of the RBI Act"
+  ],
+  "needsReview": true,
+  "answer": 2,
+  "explanation": "Section 138 NI Act."
  },
  {
   "id": "q8e5cbb7aa92",
@@ -550,13 +902,13 @@
   "level": "medium",
   "question": "A cheque crossing that contains the name of a particular bank between the lines is called:",
   "options": [
-   "General crossing",
-   "Special crossing",
+   "Not negotiable crossing",
    "Account payee crossing",
-   "Not negotiable crossing"
+   "Special crossing",
+   "General crossing"
   ],
   "needsReview": true,
-  "answer": 1,
+  "answer": 2,
   "explanation": "In special crossing, the cheque is paid only through the bank named in the crossing."
  },
  {
@@ -582,13 +934,13 @@
   "level": "medium",
   "question": "The Basel norms for banks are mainly about:",
   "options": [
-   "Interest rates",
-   "Priority-sector lending",
+   "Capital adequacy and risk",
    "Branch expansion",
-   "Capital adequacy and risk"
+   "Interest rates",
+   "Priority-sector lending"
   ],
   "needsReview": true,
-  "answer": 3,
+  "answer": 0,
   "explanation": "The Basel Accords set minimum capital and risk-management standards for banks."
  },
  {
@@ -598,14 +950,78 @@
   "level": "hard",
   "question": "A bill drawn and accepted without any trade transaction, only to help a party raise funds, is an:",
   "options": [
-   "Accommodation bill",
    "Usance bill",
+   "Documentary bill",
    "Demand bill",
-   "Documentary bill"
+   "Accommodation bill"
+  ],
+  "needsReview": true,
+  "answer": 3,
+  "explanation": "Accommodation bills lack consideration and are drawn to provide finance."
+ },
+ {
+  "id": "q0bcba500dd2",
+  "subject": "banking",
+  "topic": "banking-terms",
+  "level": "hard",
+  "question": "A bank's operating expenses are ₹360 crore and its total operating income ₹800 crore. Its cost-to-income ratio is:",
+  "options": [
+   "22.5%",
+   "55%",
+   "222.22%",
+   "45%"
+  ],
+  "needsReview": true,
+  "answer": 3,
+  "explanation": "Operating expenses / operating income = 45%."
+ },
+ {
+  "id": "q14ab6743c0d",
+  "subject": "banking",
+  "topic": "banking-terms",
+  "level": "hard",
+  "question": "A bank's current and savings deposits are ₹2,100 crore out of total deposits of ₹5,000 crore. Its CASA ratio is:",
+  "options": [
+   "42%",
+   "58%",
+   "21%",
+   "238.1%"
   ],
   "needsReview": true,
   "answer": 0,
-  "explanation": "Accommodation bills lack consideration and are drawn to provide finance."
+  "explanation": "CASA / total deposits = 42%."
+ },
+ {
+  "id": "q1c84afed5ee",
+  "subject": "banking",
+  "topic": "banking-terms",
+  "level": "hard",
+  "question": "A bank's operating expenses are ₹520 crore and its total operating income ₹1,300 crore. Its cost-to-income ratio is:",
+  "options": [
+   "250%",
+   "20%",
+   "40%",
+   "60%"
+  ],
+  "needsReview": true,
+  "answer": 2,
+  "explanation": "Operating expenses / operating income = 40%."
+ },
+ {
+  "id": "q1dfe7a55958",
+  "subject": "banking",
+  "topic": "banking-terms",
+  "level": "hard",
+  "question": "A bank earns a net profit of ₹210 crore on average assets of ₹15,000 crore. Its return on assets is:",
+  "options": [
+   "1.4%",
+   "2.4%",
+   "14%",
+   "0.7%"
+  ],
+  "needsReview": true,
+  "answer": 0,
+  "explanation": "Net profit / average assets = 1.4%."
  },
  {
   "id": "q1ed0dfaae6b",
@@ -615,13 +1031,29 @@
   "question": "The rule that, in a running account, the first amount paid in is appropriated against the first amount drawn out is known as:",
   "options": [
    "Garner v Murray rule",
-   "Rule in Foss v Harbottle",
    "Rule in Clayton's case",
-   "Doctrine of indoor management"
+   "Doctrine of indoor management",
+   "Rule in Foss v Harbottle"
   ],
   "needsReview": true,
-  "answer": 2,
+  "answer": 1,
   "explanation": "Clayton's case (Devaynes v Noble, 1816) established the first-in first-out appropriation rule."
+ },
+ {
+  "id": "q1f0e5ff4743",
+  "subject": "banking",
+  "topic": "banking-terms",
+  "level": "hard",
+  "question": "A bank has advances of ₹6,300 crore and deposits of ₹9,000 crore. Its credit-deposit ratio is:",
+  "options": [
+   "35%",
+   "70%",
+   "30%",
+   "142.86%"
+  ],
+  "needsReview": true,
+  "answer": 1,
+  "explanation": "Advances / deposits = 70%."
  },
  {
   "id": "q2822262a092",
@@ -631,13 +1063,29 @@
   "question": "Under the Negotiable Instruments Act, 1881, a 'holder in due course' is defined in:",
   "options": [
    "Section 4",
-   "Section 138",
    "Section 9",
+   "Section 138",
    "Section 131"
   ],
   "needsReview": true,
-  "answer": 2,
+  "answer": 1,
   "explanation": "Section 9 defines a holder in due course as one who obtains the instrument for consideration, in good faith, before maturity."
+ },
+ {
+  "id": "q2c12a72b1d3",
+  "subject": "banking",
+  "topic": "banking-terms",
+  "level": "hard",
+  "question": "A bank earns a net profit of ₹240 crore on shareholders' equity of ₹1,600 crore. Its return on equity is:",
+  "options": [
+   "30%",
+   "15%",
+   "85%",
+   "1.5%"
+  ],
+  "needsReview": true,
+  "answer": 1,
+  "explanation": "Net profit / equity = 15%."
  },
  {
   "id": "q2f6bee508fa",
@@ -646,14 +1094,30 @@
   "level": "hard",
   "question": "After receiving notice of a dishonoured cheque under Section 138 of the NI Act, how many days does the drawer have to pay before the offence is complete?",
   "options": [
+   "7 days",
    "30 days",
-   "15 days",
    "60 days",
-   "7 days"
+   "15 days"
   ],
   "needsReview": true,
-  "answer": 1,
+  "answer": 3,
   "explanation": "The payee must send notice within 30 days of learning of dishonour, and the drawer then has 15 days to pay."
+ },
+ {
+  "id": "q31b8fcc5eff",
+  "subject": "banking",
+  "topic": "banking-terms",
+  "level": "hard",
+  "question": "A bank earns a net profit of ₹360 crore on shareholders' equity of ₹2,000 crore. Its return on equity is:",
+  "options": [
+   "18%",
+   "1.8%",
+   "36%",
+   "82%"
+  ],
+  "needsReview": true,
+  "answer": 0,
+  "explanation": "Net profit / equity = 18%."
  },
  {
   "id": "q337f1b17fe7",
@@ -662,14 +1126,30 @@
   "level": "hard",
   "question": "For a bill of exchange payable after a fixed period, how many days of grace are allowed under the NI Act?",
   "options": [
+   "Fifteen days",
    "Seven days",
    "Three days",
-   "Fifteen days",
    "No days of grace"
   ],
   "needsReview": true,
-  "answer": 1,
+  "answer": 2,
   "explanation": "Section 22 of the NI Act adds three days of grace to instruments not payable on demand."
+ },
+ {
+  "id": "q3991b3dfc5c",
+  "subject": "banking",
+  "topic": "banking-terms",
+  "level": "hard",
+  "question": "A bank's current and savings deposits are ₹400 crore out of total deposits of ₹1,000 crore. Its CASA ratio is:",
+  "options": [
+   "40%",
+   "250%",
+   "60%",
+   "20%"
+  ],
+  "needsReview": true,
+  "answer": 0,
+  "explanation": "CASA / total deposits = 40%."
  },
  {
   "id": "q4019a8269cf",
@@ -678,14 +1158,30 @@
   "level": "hard",
   "question": "An endorsement marked 'sans recourse' means that the endorser:",
   "options": [
-   "Excludes his own liability to subsequent holders",
    "Restricts further negotiation of the instrument",
    "Makes payment conditional on an event",
-   "Transfers the instrument to a bank only"
+   "Transfers the instrument to a bank only",
+   "Excludes his own liability to subsequent holders"
+  ],
+  "needsReview": true,
+  "answer": 3,
+  "explanation": "A sans recourse endorsement relieves the endorser of liability if the instrument is dishonoured."
+ },
+ {
+  "id": "q419c2077475",
+  "subject": "banking",
+  "topic": "banking-terms",
+  "level": "hard",
+  "question": "A bank earns a net profit of ₹120 crore on average assets of ₹10,000 crore. Its return on assets is:",
+  "options": [
+   "1.2%",
+   "12%",
+   "0.6%",
+   "2.2%"
   ],
   "needsReview": true,
   "answer": 0,
-  "explanation": "A sans recourse endorsement relieves the endorser of liability if the instrument is dishonoured."
+  "explanation": "Net profit / average assets = 1.2%."
  },
  {
   "id": "q4a0b9a2b9bc",
@@ -712,12 +1208,60 @@
   "options": [
    "Right of subrogation",
    "Garnishee right",
-   "Right of set-off",
-   "Right of appropriation"
+   "Right of appropriation",
+   "Right of set-off"
   ],
   "needsReview": true,
-  "answer": 2,
+  "answer": 3,
   "explanation": "Set-off lets the banker adjust a credit balance against a debit balance of the same customer in the same right."
+ },
+ {
+  "id": "q52896ade959",
+  "subject": "banking",
+  "topic": "banking-terms",
+  "level": "hard",
+  "question": "A bank's net interest income is ₹400 crore on average earning assets of ₹10,000 crore. Its net interest margin is:",
+  "options": [
+   "4%",
+   "40%",
+   "2%",
+   "5%"
+  ],
+  "needsReview": true,
+  "answer": 0,
+  "explanation": "NII / average earning assets = 4%."
+ },
+ {
+  "id": "q57a5f36bdbe",
+  "subject": "banking",
+  "topic": "banking-terms",
+  "level": "hard",
+  "question": "A bank has advances of ₹8,400 crore and deposits of ₹12,000 crore. Its credit-deposit ratio is:",
+  "options": [
+   "70%",
+   "35%",
+   "142.86%",
+   "30%"
+  ],
+  "answer": 0,
+  "explanation": "Advances / deposits = 70%.",
+  "needsReview": true
+ },
+ {
+  "id": "q5ed4daa6fb6",
+  "subject": "banking",
+  "topic": "banking-terms",
+  "level": "hard",
+  "question": "A bank has advances of ₹750 crore and deposits of ₹1,000 crore. Its credit-deposit ratio is:",
+  "options": [
+   "75%",
+   "37.5%",
+   "25%",
+   "133.33%"
+  ],
+  "needsReview": true,
+  "answer": 0,
+  "explanation": "Advances / deposits = 75%."
  },
  {
   "id": "q6112c35492e",
@@ -727,13 +1271,93 @@
   "question": "Under the Negotiable Instruments Act, 1881, a 'cheque' is defined in:",
   "options": [
    "Section 4",
-   "Section 13",
+   "Section 6",
    "Section 5",
-   "Section 6"
+   "Section 13"
+  ],
+  "needsReview": true,
+  "answer": 1,
+  "explanation": "Section 4 defines a promissory note, Section 5 a bill of exchange and Section 6 a cheque."
+ },
+ {
+  "id": "q70f34b7a255",
+  "subject": "banking",
+  "topic": "banking-terms",
+  "level": "hard",
+  "question": "A bank's net interest income is ₹540 crore on average earning assets of ₹15,000 crore. Its net interest margin is:",
+  "options": [
+   "4.6%",
+   "1.8%",
+   "36%",
+   "3.6%"
   ],
   "needsReview": true,
   "answer": 3,
-  "explanation": "Section 4 defines a promissory note, Section 5 a bill of exchange and Section 6 a cheque."
+  "explanation": "NII / average earning assets = 3.6%."
+ },
+ {
+  "id": "q773122191a5",
+  "subject": "banking",
+  "topic": "banking-terms",
+  "level": "hard",
+  "question": "A bank's net interest income is ₹275 crore on average earning assets of ₹10,000 crore. Its net interest margin is:",
+  "options": [
+   "3.75%",
+   "2.75%",
+   "1.38%",
+   "27.5%"
+  ],
+  "needsReview": true,
+  "answer": 1,
+  "explanation": "NII / average earning assets = 2.75%."
+ },
+ {
+  "id": "q7a02ee81ad5",
+  "subject": "banking",
+  "topic": "banking-terms",
+  "level": "hard",
+  "question": "A bank's current and savings deposits are ₹3,600 crore out of total deposits of ₹9,000 crore. Its CASA ratio is:",
+  "options": [
+   "40%",
+   "250%",
+   "60%",
+   "20%"
+  ],
+  "needsReview": true,
+  "answer": 0,
+  "explanation": "CASA / total deposits = 40%."
+ },
+ {
+  "id": "q8fd810fbd7d",
+  "subject": "banking",
+  "topic": "banking-terms",
+  "level": "hard",
+  "question": "A bank's net interest income is ₹330 crore on average earning assets of ₹11,000 crore. Its net interest margin is:",
+  "options": [
+   "3%",
+   "30%",
+   "4%",
+   "1.5%"
+  ],
+  "needsReview": true,
+  "answer": 0,
+  "explanation": "NII / average earning assets = 3%."
+ },
+ {
+  "id": "q9bf58aa60ae",
+  "subject": "banking",
+  "topic": "banking-terms",
+  "level": "hard",
+  "question": "A bank's operating expenses are ₹450 crore and its total operating income ₹1,000 crore. Its cost-to-income ratio is:",
+  "options": [
+   "55%",
+   "222.22%",
+   "45%",
+   "22.5%"
+  ],
+  "needsReview": true,
+  "answer": 2,
+  "explanation": "Operating expenses / operating income = 45%."
  },
  {
   "id": "qb3359c968b7",
@@ -742,13 +1366,13 @@
   "level": "hard",
   "question": "When a customer deposits money in a savings account, the bank becomes the customer's:",
   "options": [
-   "Debtor",
    "Creditor",
    "Agent",
+   "Debtor",
    "Trustee"
   ],
   "needsReview": true,
-  "answer": 0,
+  "answer": 2,
   "explanation": "For deposits, the bank owes money to the customer, so the bank is the debtor and the customer the creditor."
  },
  {
@@ -758,13 +1382,13 @@
   "level": "hard",
   "question": "From an Indian bank's point of view, its own foreign-currency account maintained with a bank abroad is called a:",
   "options": [
-   "Nostro account",
-   "Loro account",
    "Vostro account",
+   "Loro account",
+   "Nostro account",
    "Escrow account"
   ],
   "needsReview": true,
-  "answer": 0,
+  "answer": 2,
   "explanation": "Nostro means 'our account with you'; Vostro means 'your account with us'."
  },
  {
@@ -775,13 +1399,93 @@
   "question": "Documentary letters of credit are governed internationally by UCP 600, issued by the:",
   "options": [
    "International Monetary Fund",
-   "International Chamber of Commerce",
    "Bank for International Settlements",
-   "World Trade Organization"
+   "World Trade Organization",
+   "International Chamber of Commerce"
+  ],
+  "needsReview": true,
+  "answer": 3,
+  "explanation": "The Uniform Customs and Practice for Documentary Credits is published by the ICC."
+ },
+ {
+  "id": "qc9a6abb494c",
+  "subject": "banking",
+  "topic": "banking-terms",
+  "level": "hard",
+  "question": "A bank earns a net profit of ₹150 crore on shareholders' equity of ₹1,000 crore. Its return on equity is:",
+  "options": [
+   "85%",
+   "1.5%",
+   "30%",
+   "15%"
+  ],
+  "needsReview": true,
+  "answer": 3,
+  "explanation": "Net profit / equity = 15%."
+ },
+ {
+  "id": "qc9ed02a0665",
+  "subject": "banking",
+  "topic": "banking-terms",
+  "level": "hard",
+  "question": "A bank earns a net profit of ₹99 crore on shareholders' equity of ₹900 crore. Its return on equity is:",
+  "options": [
+   "22%",
+   "1.1%",
+   "11%",
+   "89%"
+  ],
+  "answer": 2,
+  "explanation": "Net profit / equity = 11%.",
+  "needsReview": true
+ },
+ {
+  "id": "qcb72fad0797",
+  "subject": "banking",
+  "topic": "banking-terms",
+  "level": "hard",
+  "question": "A bank's operating expenses are ₹300 crore and its total operating income ₹600 crore. Its cost-to-income ratio is:",
+  "options": [
+   "60%",
+   "200%",
+   "50%",
+   "25%"
+  ],
+  "needsReview": true,
+  "answer": 2,
+  "explanation": "Operating expenses / operating income = 50%."
+ },
+ {
+  "id": "qcb900eee193",
+  "subject": "banking",
+  "topic": "banking-terms",
+  "level": "hard",
+  "question": "A bank has advances of ₹1,640 crore and deposits of ₹2,000 crore. Its credit-deposit ratio is:",
+  "options": [
+   "82%",
+   "121.95%",
+   "18%",
+   "41%"
+  ],
+  "needsReview": true,
+  "answer": 0,
+  "explanation": "Advances / deposits = 82%."
+ },
+ {
+  "id": "qd1ee9e0d226",
+  "subject": "banking",
+  "topic": "banking-terms",
+  "level": "hard",
+  "question": "A bank earns a net profit of ₹300 crore on average assets of ₹20,000 crore. Its return on assets is:",
+  "options": [
+   "0.75%",
+   "1.5%",
+   "2.5%",
+   "15%"
   ],
   "needsReview": true,
   "answer": 1,
-  "explanation": "The Uniform Customs and Practice for Documentary Credits is published by the ICC."
+  "explanation": "Net profit / average assets = 1.5%."
  },
  {
   "id": "qdb8d709923e",
@@ -790,14 +1494,46 @@
   "level": "hard",
   "question": "In the case of a safe deposit locker, the relationship between the bank and the customer is that of:",
   "options": [
-   "Lessor and lessee",
+   "Principal and agent",
    "Debtor and creditor",
    "Trustee and beneficiary",
-   "Principal and agent"
+   "Lessor and lessee"
   ],
   "needsReview": true,
-  "answer": 0,
+  "answer": 3,
   "explanation": "The bank leases the locker to the customer, so the relationship is lessor-lessee."
+ },
+ {
+  "id": "qe0a4828d69f",
+  "subject": "banking",
+  "topic": "banking-terms",
+  "level": "hard",
+  "question": "A bank's current and savings deposits are ₹1,350 crore out of total deposits of ₹3,000 crore. Its CASA ratio is:",
+  "options": [
+   "222.22%",
+   "45%",
+   "55%",
+   "22.5%"
+  ],
+  "needsReview": true,
+  "answer": 1,
+  "explanation": "CASA / total deposits = 45%."
+ },
+ {
+  "id": "qe3309ae76ef",
+  "subject": "banking",
+  "topic": "banking-terms",
+  "level": "hard",
+  "question": "A bank earns a net profit of ₹90 crore on average assets of ₹6,000 crore. Its return on assets is:",
+  "options": [
+   "15%",
+   "0.75%",
+   "1.5%",
+   "2.5%"
+  ],
+  "needsReview": true,
+  "answer": 2,
+  "explanation": "Net profit / average assets = 1.5%."
  },
  {
   "id": "qe446b86bf11",
@@ -822,13 +1558,13 @@
   "level": "hard",
   "question": "Adding 'Not Negotiable' to a crossed cheque means that:",
   "options": [
+   "Only the drawer himself can encash the cheque",
    "The cheque must be paid in cash across the counter",
    "The transferee gets no better title than the transferor",
-   "Only the drawer himself can encash the cheque",
    "The cheque cannot be transferred to anyone at all"
   ],
   "needsReview": true,
-  "answer": 1,
+  "answer": 2,
   "explanation": "Under Section 130, the holder of a 'not negotiable' cheque takes it subject to defects in the transferor's title."
  }
 ]

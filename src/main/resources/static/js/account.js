@@ -3,10 +3,10 @@
 import { currentPageLink, currentUser, logout, saveAttempt, serverStatus } from "./api.js";
 import { flushOfflineAttempts } from "./pending.js";
 
+/** Escapes text for HTML element content and attribute values (& < > " '). */
 function escapeHtml(text) {
-  const div = document.createElement("div");
-  div.textContent = text;
-  return div.innerHTML;
+  return String(text ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;").replace(/'/g, "&#39;");
 }
 
 const THEME_BUTTON = '<button type="button" id="theme-button" class="theme-button"></button>';

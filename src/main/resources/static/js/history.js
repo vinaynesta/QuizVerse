@@ -5,10 +5,10 @@ import { loadTopics, topicName } from "./questions.js";
 const $ = (id) => document.getElementById(id);
 const MIN_ANSWERS = 10; // below this, a topic's accuracy is shown but not ranked
 
+/** Escapes text for HTML element content and attribute values (& < > " '). */
 function escapeHtml(text) {
-  const div = document.createElement("div");
-  div.textContent = text;
-  return div.innerHTML;
+  return String(text ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;").replace(/'/g, "&#39;");
 }
 
 const pct = (a) => (a.maxMarks > 0 ? Math.max(0, (a.score / a.maxMarks) * 100) : 0);
